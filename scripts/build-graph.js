@@ -81,6 +81,7 @@ const searchIndex = [
     tier: v.legitimacy_tier,
     frames: v.narrative_frames.join(", "),
     bio: v.bio || "",
+    claims: (v.claims || []).map((c) => `${c.claim} ${c.evidence_detail || ""}`).join(" "),
   })),
   ...countries.map((c) => ({
     id: c.id,

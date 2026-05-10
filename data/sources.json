@@ -2,6 +2,7 @@
   {
     "id": "nyt-aatip-2017",
     "title": "Glowing Auras and Black Money: The Pentagon's Mysterious U.F.O. Program",
+    "url": "https://www.nytimes.com/2017/12/16/us/politics/pentagon-program-ufo-harry-reid.html",
     "source_type": "journalism",
     "author": "Helene Cooper, Ralph Blumenthal, Leslie Kean",
     "year": 2017,
@@ -10,6 +11,7 @@
   {
     "id": "dod-ig-2023-109",
     "title": "DoD Inspector General Report DODIG-2023-109: Evaluation of DoD's Actions Regarding UAP",
+    "url": "https://www.dodig.mil/reports.html/Article/3452783/evaluation-of-the-department-of-defenses-actions-regarding-unidentified-anomalous-phenomena/",
     "source_type": "government",
     "author": "DoD Inspector General",
     "year": 2023,
@@ -26,6 +28,7 @@
   {
     "id": "ttsa-sec-filings",
     "title": "To The Stars Academy SEC Form 1-A filings",
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=to+the+stars&CIK=&type=1-A&dateb=&owner=include&count=40&search_text=&action=getcompany",
     "source_type": "government",
     "author": "TTSA / SEC",
     "year": 2017,
@@ -34,6 +37,7 @@
   {
     "id": "elizondo-imminent-2024",
     "title": "Imminent: Inside the Pentagon's Hunt for UFOs",
+    "url": "https://www.harpercollins.com/products/imminent-luis-elizondo",
     "source_type": "book",
     "author": "Luis Elizondo",
     "year": 2024,
@@ -42,6 +46,7 @@
   {
     "id": "dod-video-authentication",
     "title": "DoD authentication of Navy UAP videos (FLIR1, Gimbal, GoFast)",
+    "url": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
     "source_type": "government",
     "author": "Department of Defense",
     "year": 2020,
@@ -50,6 +55,7 @@
   {
     "id": "house-oversight-uap-2023",
     "title": "House Oversight Committee UAP Hearing, July 26, 2023",
+    "url": "https://oversight.house.gov/hearing/unidentified-anomalous-phenomena-implications-on-national-security-public-safety-and-government-transparency/",
     "source_type": "congressional",
     "author": "House Oversight Committee",
     "year": 2023,
@@ -58,6 +64,7 @@
   {
     "id": "debrief-grusch-2023",
     "title": "Intelligence Officials Say U.S. Has Retrieved Craft of Non-Human Origin",
+    "url": "https://thedebrief.org/intelligence-officials-say-u-s-has-retrieved-craft-of-non-human-origin/",
     "source_type": "journalism",
     "author": "Leslie Kean, Ralph Blumenthal",
     "year": 2023,
@@ -74,6 +81,7 @@
   {
     "id": "uapda-schumer-2023",
     "title": "Unidentified Anomalous Phenomena Disclosure Act (Schumer-Rounds amendment)",
+    "url": "https://www.congress.gov/amendment/118th-congress/senate-amendment/797",
     "source_type": "congressional",
     "author": "Sen. Chuck Schumer, Sen. Mike Rounds",
     "year": 2023,
@@ -82,6 +90,7 @@
   {
     "id": "cia-puthoff-bio-foia",
     "title": "CIA FOIA Biography: Harold E. Puthoff (CIA-RDP96-00788R001200300004-3)",
+    "url": "https://www.cia.gov/readingroom/",
     "source_type": "foia",
     "author": "CIA",
     "year": null,
@@ -90,6 +99,7 @@
   {
     "id": "cia-stargate-foia",
     "title": "CIA Stargate Program FOIA Collection (12,000+ documents)",
+    "url": "https://www.cia.gov/readingroom/collection/stargate",
     "source_type": "foia",
     "author": "CIA",
     "year": 2017,
@@ -106,6 +116,7 @@
   {
     "id": "aawsap-dirds",
     "title": "AAWSAP Defense Intelligence Reference Documents (DIRDs)",
+    "url": "https://www.dia.mil/FOIA/FOIA-Electronic-Reading-Room/",
     "source_type": "foia",
     "author": "Various (including Eric Davis, Hal Puthoff)",
     "year": 2009,
@@ -114,6 +125,7 @@
   {
     "id": "earthtech-pubs",
     "title": "EarthTech International publications (Puthoff zero-point energy papers)",
+    "url": "https://earthtech.org/publications/",
     "source_type": "academic",
     "author": "Harold E. Puthoff",
     "year": null,
@@ -122,6 +134,7 @@
   {
     "id": "aaro-metamaterials-2024",
     "title": "AARO Metamaterials Testing Results (Oak Ridge National Lab)",
+    "url": "https://www.aaro.mil/UAP-Records/",
     "source_type": "government",
     "author": "AARO / Oak Ridge National Lab",
     "year": 2024,
@@ -138,6 +151,7 @@
   {
     "id": "npc-2001-disclosure",
     "title": "Disclosure Project National Press Club Event, May 9, 2001",
+    "url": "https://www.youtube.com/watch?v=4DrcG7VGgQU",
     "source_type": "testimony",
     "author": "Steven Greer / Disclosure Project",
     "year": 2001,
@@ -146,6 +160,7 @@
   {
     "id": "nolan-atacama-2018",
     "title": "Whole-genome sequencing of the Atacama skeleton (Genome Research)",
+    "url": "https://genome.cshlp.org/content/28/4/423",
     "source_type": "academic",
     "author": "Bhatt et al. (including Garry Nolan)",
     "year": 2018,
@@ -154,6 +169,7 @@
   {
     "id": "mellon-blog",
     "title": "Christopher Mellon personal blog (christophermellon.net)",
+    "url": "https://www.christophermellon.net/",
     "source_type": "other",
     "author": "Christopher Mellon",
     "year": null,
@@ -186,6 +202,7 @@
   {
     "id": "nolan-vallee-pas-2022",
     "title": "Improved Instrumental Techniques for UFO Materials Analysis (Progress in Aerospace Sciences)",
+    "url": "https://doi.org/10.1016/j.paerosci.2022.100876",
     "source_type": "academic",
     "author": "Garry Nolan, Jacques Vallée",
     "year": 2022,
@@ -202,6 +219,7 @@
   {
     "id": "corbell-lazar-doc-2018",
     "title": "Bob Lazar: Area 51 & Flying Saucers (documentary)",
+    "url": "https://www.imdb.com/title/tt9107368/",
     "source_type": "documentary",
     "author": "Jeremy Corbell",
     "year": 2018,
@@ -218,6 +236,7 @@
   {
     "id": "podesta-emails-delonge",
     "title": "WikiLeaks Podesta Emails — Tom DeLonge correspondence",
+    "url": "https://wikileaks.org/podesta-emails/?q=delonge",
     "source_type": "leaked",
     "author": "Tom DeLonge / John Podesta",
     "year": 2016,
@@ -226,6 +245,7 @@
   {
     "id": "mirage-men-2013",
     "title": "Mirage Men (documentary)",
+    "url": "https://www.imdb.com/title/tt2254010/",
     "source_type": "documentary",
     "author": "Mark Pilkington, John Lundberg, Roland Denning, Kypros Kyprianou",
     "year": 2013,
@@ -242,6 +262,7 @@
   {
     "id": "west-gofast-analysis",
     "title": "Mick West GoFast video trigonometric analysis (Metabunk)",
+    "url": "https://www.metabunk.org/threads/go-fast-tracking-and-speed-analysis-of-the-the-gimbal-encounter-go-fast-ufo.9567/",
     "source_type": "other",
     "author": "Mick West",
     "year": 2018,
@@ -250,6 +271,7 @@
   {
     "id": "west-gimbal-analysis",
     "title": "Mick West Gimbal video rotation analysis (Metabunk)",
+    "url": "https://www.metabunk.org/threads/nyt-gimbal-video-of-u-s-navy-jet-encounter-with-unknown-object.9470/",
     "source_type": "other",
     "author": "Mick West",
     "year": 2018,
@@ -290,6 +312,7 @@
   {
     "id": "war-gov-pursue-2026",
     "title": "PURSUE Release: 162 UAP files at war.gov/UFO",
+    "url": "https://www.war.gov/ufo/",
     "source_type": "government",
     "author": "Department of Defense / PURSUE Program",
     "year": 2026,
@@ -298,6 +321,7 @@
   {
     "id": "aaro-historical-vol1-2024",
     "title": "AARO Historical Record Report Volume I",
+    "url": "https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR-2024-0263-AARO-HISTORICAL-RECORD-REPORT-VOLUME-1-2024.PDF",
     "source_type": "government",
     "author": "AARO / Sean Kirkpatrick",
     "year": 2024,
@@ -306,6 +330,7 @@
   {
     "id": "aaro-fy24-report-2024",
     "title": "AARO FY24 Consolidated Annual Report",
+    "url": "https://www.aaro.mil/UAP-Records/",
     "source_type": "government",
     "author": "AARO / Jon Kosloski",
     "year": 2024,
@@ -314,6 +339,7 @@
   {
     "id": "house-oversight-uap-2025",
     "title": "House Oversight Hearing: Restoring Public Trust Through UAP Transparency and Whistleblower Protection",
+    "url": "https://oversight.house.gov/hearing/restoring-public-trust-through-uap-transparency-and-whistleblower-protection/",
     "source_type": "congressional",
     "author": "House Oversight Committee",
     "year": 2025,
@@ -322,6 +348,7 @@
   {
     "id": "odni-foia-ic-2025",
     "title": "ODNI FOIA Response DF-2025-00021: Immaculate Constellation",
+    "url": "https://www.dni.gov/files/documents/FOIA/DF-2025-00021-Immaculate-Constellation-descrp-from-UNCLASS-Press-22-Oct-2024.pdf",
     "source_type": "foia",
     "author": "Office of the Director of National Intelligence",
     "year": 2025,
@@ -338,6 +365,7 @@
   {
     "id": "sol-foundation-seti-uap-2025",
     "title": "Sol Foundation Declaration on SETI and UAP Research",
+    "url": "https://thesolfoundation.org/",
     "source_type": "academic",
     "author": "Sol Foundation / Garry Nolan, Peter Skafish",
     "year": 2025,
@@ -346,6 +374,7 @@
   {
     "id": "age-of-disclosure-2025",
     "title": "The Age of Disclosure (documentary)",
+    "url": "https://www.imdb.com/title/tt35520315/",
     "source_type": "documentary",
     "author": "Dan Farah (director), Luis Elizondo (executive producer)",
     "year": 2025,
@@ -354,6 +383,7 @@
   {
     "id": "sleeping-dog-2026",
     "title": "Sleeping Dog (documentary)",
+    "url": "https://www.imdb.com/title/tt33420736/",
     "source_type": "documentary",
     "author": "Michael Lazovsky (director), Jeremy Corbell (subject)",
     "year": 2026,
@@ -362,6 +392,7 @@
   {
     "id": "burlison-grusch-appointment-2025",
     "title": "Rep. Burlison hires David Grusch as Special Advisor",
+    "url": "https://burlison.house.gov/media/press-releases/rep-burlison-welcomes-former-us-air-force-officer-david-grusch-special-advisor",
     "source_type": "government",
     "author": "Rep. Eric Burlison",
     "year": 2025,
@@ -370,6 +401,7 @@
   {
     "id": "whistlebloweraid-gabbard-2026",
     "title": "WhistleblowerAid statement on DNI Gabbard blocking UAP intelligence from Congress",
+    "url": "https://whistlebloweraid.org/",
     "source_type": "other",
     "author": "WhistleblowerAid.org",
     "year": 2026,
@@ -378,6 +410,7 @@
   {
     "id": "ndaa-fy2026-uap",
     "title": "FY2026 NDAA UAP Provisions",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2296",
     "source_type": "congressional",
     "author": "U.S. Congress",
     "year": 2025,
@@ -386,6 +419,7 @@
   {
     "id": "pasulka-american-cosmic-2019",
     "title": "American Cosmic: UFOs, Religion, Technology",
+    "url": "https://global.oup.com/academic/product/american-cosmic-9780190692889",
     "source_type": "book",
     "author": "Diana Walsh Pasulka",
     "year": 2019,

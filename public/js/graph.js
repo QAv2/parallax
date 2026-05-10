@@ -121,6 +121,31 @@ function render() {
     .attr("stroke", (d) => EVIDENCE_COLORS[d.evidence] || "#444")
     .attr("stroke-dasharray", (d) => d.evidence === "speculative" || d.evidence === "inference" ? "4,3" : null);
 
+  allLinks
+    .on("mouseover", (e, d) => {
+      const sid = typeof d.source === "object" ? d.source.id : d.source;
+      const tid = typeof d.target === "object" ? d.target.id : d.target;
+      const sNode = allNodes.find((n) => n.id === sid);
+      const tNode = allNodes.find((n) => n.id === tid);
+      const sName = sNode ? sNode.name : sid;
+      const tName = tNode ? tNode.name : tid;
+      const tt = document.getElementById("tooltip");
+      tt.style.display = "block";
+      tt.style.maxWidth = "350px";
+      tt.innerHTML = `<div class="tt-name">${sName} → ${tName}</div><div class="tt-tier">${(d.relationship || "").replace(/_/g, " ")} · ${d.evidence}</div>${d.description ? `<div style="margin-top:0.3rem;font-size:0.7rem;color:#ccc;line-height:1.35">${d.description}</div>` : ""}`;
+    })
+    .on("mousemove", (e) => {
+      const tt = document.getElementById("tooltip");
+      tt.style.left = e.clientX + 12 + "px";
+      tt.style.top = e.clientY - 10 + "px";
+    })
+    .on("mouseout", () => {
+      document.getElementById("tooltip").style.display = "none";
+      document.getElementById("tooltip").style.maxWidth = "250px";
+    });
+
+  allLinks.style("pointer-events", "stroke");
+
   // Nodes
   const nodes = nodeGroup.selectAll("g.node").data(visibleNodes, (d) => d.id);
   nodes.exit().remove();

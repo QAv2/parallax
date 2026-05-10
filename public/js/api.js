@@ -53,6 +53,31 @@ const API = {
     );
   },
 
+  async getAllSources() {
+    await this._load();
+    return Object.values(this._sources);
+  },
+
+  async getVoicesForSource(sourceId) {
+    await this._load();
+    const results = [];
+    for (const v of Object.values(this._voices)) {
+      if (v.source_ids && v.source_ids.includes(sourceId)) {
+        results.push({ id: v.id, name: v.name, tier: v.legitimacy_tier });
+        continue;
+      }
+      if (v.claims) {
+        for (const c of v.claims) {
+          if (c.source_ids && c.source_ids.includes(sourceId)) {
+            results.push({ id: v.id, name: v.name, tier: v.legitimacy_tier });
+            break;
+          }
+        }
+      }
+    }
+    return results;
+  },
+
   async search(query) {
     await this._load();
     const q = query.toLowerCase().trim();
@@ -61,7 +86,8 @@ const API = {
       (item) =>
         item.name.toLowerCase().includes(q) ||
         (item.aliases && item.aliases.toLowerCase().includes(q)) ||
-        item.bio.toLowerCase().includes(q)
+        item.bio.toLowerCase().includes(q) ||
+        (item.claims && item.claims.toLowerCase().includes(q))
     );
   },
 

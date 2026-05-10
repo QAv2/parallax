@@ -454,6 +454,435 @@ main {
 #tooltip .tt-name { font-weight: 600; }
 #tooltip .tt-tier { color: var(--text-dim); font-size: 0.65rem; }
 
+/* ---- Sources Button ---- */
+
+#sources-btn {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text-dim);
+  padding: 0.3rem 0.7rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  cursor: pointer;
+  transition: all 0.15s;
+  letter-spacing: 0.03em;
+  margin-left: auto;
+}
+
+#sources-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+#search-container {
+  margin-left: 0.5rem;
+}
+
+/* ---- Source Cards (inline in claims) ---- */
+
+.source-cards {
+  margin-top: 0.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.source-card {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 0.5rem;
+  font-size: 0.75rem;
+  display: block;
+}
+
+a.source-card-linked {
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+a.source-card-linked:hover {
+  border-color: var(--accent);
+  background: rgba(110, 142, 251, 0.05);
+}
+
+a.source-card-linked:hover .source-card-title {
+  color: var(--accent);
+}
+
+.source-link-icon {
+  margin-left: auto;
+  font-size: 0.8rem;
+  color: var(--accent);
+  opacity: 0.6;
+  transition: opacity 0.15s;
+}
+
+a.source-card-linked:hover .source-link-icon,
+.source-explorer-link:hover .source-link-icon {
+  opacity: 1;
+}
+
+.source-type-badge {
+  font-size: 0.6rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 0.1rem 0.35rem;
+  border-radius: 2px;
+  background: var(--surface-2);
+  color: var(--accent);
+  border: 1px solid var(--border);
+  font-weight: 600;
+}
+
+.source-year {
+  font-size: 0.65rem;
+  color: var(--text-dim);
+}
+
+.source-card-title {
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 0.2rem;
+  line-height: 1.3;
+}
+
+.source-card-author {
+  font-size: 0.7rem;
+  color: var(--text-dim);
+  margin-bottom: 0.2rem;
+}
+
+.source-card-reliability {
+  font-size: 0.7rem;
+  color: var(--text-dim);
+  line-height: 1.4;
+  padding: 0.3rem 0.4rem;
+  background: var(--surface-2);
+  border-radius: 3px;
+  margin-top: 0.25rem;
+  border-left: 2px solid var(--accent);
+}
+
+/* Sources explorer linked cards */
+
+.source-explorer-link {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+  transition: background 0.15s;
+  border-radius: 3px;
+}
+
+.source-explorer-link:hover {
+  background: rgba(110, 142, 251, 0.05);
+}
+
+.source-explorer-link:hover .source-explorer-title {
+  color: var(--accent);
+}
+
+.source-id-missing {
+  font-size: 0.65rem;
+  color: var(--text-dim);
+  font-style: italic;
+}
+
+/* ---- Connection Descriptions ---- */
+
+.connection-block {
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.3rem;
+  margin-bottom: 0.2rem;
+}
+
+.connection-block:last-child {
+  border-bottom: none;
+}
+
+.connection-description {
+  font-size: 0.75rem;
+  color: var(--text-dim);
+  line-height: 1.45;
+  padding: 0.4rem 0.5rem;
+  background: var(--surface-2);
+  border-radius: 3px;
+  margin-top: 0.25rem;
+  margin-left: 1.2rem;
+  border-left: 2px solid var(--border);
+  transition: max-height 0.2s ease, opacity 0.2s ease;
+}
+
+.connection-description.collapsed {
+  display: none;
+}
+
+.conn-toggle {
+  background: none;
+  border: none;
+  color: var(--text-dim);
+  font-size: 0.7rem;
+  cursor: pointer;
+  padding: 0 0.2rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.conn-toggle:hover {
+  color: var(--accent);
+}
+
+/* ---- Campaign Funding ---- */
+
+.campaign-funding {
+  font-size: 0.8rem;
+}
+
+.funding-total {
+  margin-bottom: 0.4rem;
+}
+
+.funding-label {
+  color: var(--text-dim);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.funding-donors {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  margin-bottom: 0.4rem;
+}
+
+.donor-item {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  padding: 0.25rem 0.4rem;
+  background: var(--surface-2);
+  border-radius: 3px;
+  flex-wrap: wrap;
+}
+
+.donor-name {
+  font-weight: 600;
+  font-size: 0.8rem;
+}
+
+.donor-amount {
+  color: var(--frame-threat);
+  font-weight: 600;
+  font-size: 0.8rem;
+}
+
+.donor-cycle {
+  font-size: 0.65rem;
+  color: var(--text-dim);
+}
+
+.donor-notes {
+  width: 100%;
+  font-size: 0.7rem;
+  color: var(--text-dim);
+  margin-top: 0.15rem;
+}
+
+.funding-conflict {
+  font-size: 0.75rem;
+  color: var(--text-dim);
+  padding: 0.4rem;
+  background: var(--surface-2);
+  border-radius: 3px;
+  border-left: 3px solid var(--frame-threat);
+  line-height: 1.4;
+}
+
+/* ---- Sources Explorer Overlay ---- */
+
+#sources-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.75);
+  z-index: 500;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+}
+
+#sources-overlay.hidden {
+  display: none;
+}
+
+#sources-panel {
+  width: 100%;
+  max-width: 800px;
+  background: var(--surface);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+#sources-header {
+  padding: 1.25rem 1.5rem 0.75rem;
+  border-bottom: 1px solid var(--border);
+  position: relative;
+  flex-shrink: 0;
+}
+
+#sources-header h2 {
+  font-size: 1.1rem;
+  color: var(--accent);
+  letter-spacing: 0.03em;
+}
+
+.sources-subtitle {
+  font-size: 0.75rem;
+  color: var(--text-dim);
+  margin-top: 0.25rem;
+}
+
+#sources-toolbar {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  margin-top: 0.75rem;
+  flex-wrap: wrap;
+}
+
+#sources-search {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 0.35rem 0.75rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  width: 200px;
+  outline: none;
+}
+
+#sources-search:focus {
+  border-color: var(--accent);
+}
+
+#sources-toolbar .filter-group {
+  flex-wrap: wrap;
+}
+
+#sources-close {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  background: none;
+  border: none;
+  color: var(--text-dim);
+  font-size: 1.25rem;
+  cursor: pointer;
+  padding: 0.25rem;
+  line-height: 1;
+}
+
+#sources-close:hover {
+  color: var(--text);
+}
+
+#sources-list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1rem 1.5rem;
+}
+
+.source-group {
+  margin-bottom: 1.5rem;
+}
+
+.source-group-heading {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  margin-bottom: 0.5rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var(--border);
+  font-weight: 600;
+}
+
+.source-group-count {
+  color: var(--text-dim);
+  font-weight: 400;
+}
+
+.source-explorer-card {
+  padding: 0.65rem 0.75rem;
+  margin-bottom: 0.5rem;
+  background: var(--surface-2);
+  border-radius: 4px;
+  border: 1px solid var(--border);
+}
+
+.source-explorer-header,
+.source-card-header {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: 0.25rem;
+}
+
+.source-explorer-title {
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: var(--text);
+  margin-bottom: 0.2rem;
+  line-height: 1.35;
+}
+
+.source-explorer-author {
+  font-size: 0.75rem;
+  color: var(--text-dim);
+  margin-bottom: 0.2rem;
+}
+
+.source-explorer-reliability {
+  font-size: 0.73rem;
+  color: var(--text-dim);
+  line-height: 1.45;
+  padding: 0.35rem 0.5rem;
+  background: var(--bg);
+  border-radius: 3px;
+  margin-top: 0.3rem;
+  border-left: 2px solid var(--accent);
+}
+
+.source-explorer-voices {
+  margin-top: 0.35rem;
+  font-size: 0.7rem;
+}
+
+.source-voices-label {
+  color: var(--text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.6rem;
+}
+
+.source-voice-link {
+  color: var(--accent);
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.source-voice-link:hover {
+  opacity: 0.8;
+  text-decoration: underline;
+}
+
 /* ---- Responsive ---- */
 
 @media (max-width: 768px) {

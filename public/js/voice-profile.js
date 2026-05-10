@@ -14,12 +14,56 @@ const FRAME_COLORS = {
   commercial: "var(--frame-commercial)",
 };
 
+const SOURCE_TYPE_LABELS = {
+  congressional: "Congressional",
+  court: "Court",
+  foia: "FOIA",
+  government: "Government",
+  journalism: "Journalism",
+  academic: "Academic",
+  archive: "Archive",
+  documentary: "Documentary",
+  book: "Book",
+  podcast: "Podcast",
+  testimony: "Testimony",
+  leaked: "Leaked",
+  other: "Other",
+};
+
 function formatTier(t) {
   return t.replace(/_/g, " ");
 }
 
 function formatDepth(d) {
   return d.replace(/_/g, " ");
+}
+
+async function renderSourceCards(sourceIds) {
+  if (!sourceIds || !sourceIds.length) return "";
+  let html = `<div class="source-cards">`;
+  for (const sid of sourceIds) {
+    const src = await API.getSource(sid);
+    if (!src) {
+      html += `<span class="source-id-missing">${esc(sid)}</span>`;
+      continue;
+    }
+    if (src.url) {
+      html += `<a class="source-card source-card-linked" href="${esc(src.url)}" target="_blank" rel="noopener" data-source-id="${esc(sid)}">`;
+    } else {
+      html += `<div class="source-card" data-source-id="${esc(sid)}">`;
+    }
+    html += `<div class="source-card-header">`;
+    html += `<span class="source-type-badge">${SOURCE_TYPE_LABELS[src.source_type] || src.source_type}</span>`;
+    if (src.year) html += `<span class="source-year">${src.year}</span>`;
+    if (src.url) html += `<span class="source-link-icon">&#8599;</span>`;
+    html += `</div>`;
+    html += `<div class="source-card-title">${esc(src.title)}</div>`;
+    if (src.author) html += `<div class="source-card-author">${esc(src.author)}</div>`;
+    if (src.reliability_note) html += `<div class="source-card-reliability">${esc(src.reliability_note)}</div>`;
+    html += src.url ? `</a>` : `</div>`;
+  }
+  html += `</div>`;
+  return html;
 }
 
 export async function showVoice(id, onNavigate) {
@@ -75,7 +119,7 @@ export async function showVoice(id, onNavigate) {
     html += `<div class="assessment-reasoning">${esc(voice.ic_connection.evidence_basis)}</div>`;
   }
 
-  // Claims
+  // Claims — now with inline source cards
   if (voice.claims && voice.claims.length) {
     html += `<div class="section-heading">Key Claims</div>`;
     for (const claim of voice.claims) {
@@ -85,8 +129,37 @@ export async function showVoice(id, onNavigate) {
       if (claim.evidence_detail) {
         html += `<div class="claim-detail">${esc(claim.evidence_detail)}</div>`;
       }
+      if (claim.source_ids && claim.source_ids.length) {
+        html += await renderSourceCards(claim.source_ids);
+      }
       html += `</div>`;
     }
+  }
+
+  // Campaign Funding (legislators)
+  if (voice.campaign_funding) {
+    const cf = voice.campaign_funding;
+    html += `<div class="section-heading">Campaign Funding</div>`;
+    html += `<div class="campaign-funding">`;
+    if (cf.defense_sector_total) {
+      html += `<div class="funding-total"><span class="funding-label">Defense sector total:</span> ${esc(cf.defense_sector_total)}</div>`;
+    }
+    if (cf.top_defense_donors && cf.top_defense_donors.length) {
+      html += `<div class="funding-donors">`;
+      for (const donor of cf.top_defense_donors) {
+        html += `<div class="donor-item">`;
+        html += `<span class="donor-name">${esc(donor.name)}</span>`;
+        html += `<span class="donor-amount">${esc(donor.amount)}</span>`;
+        if (donor.cycle) html += `<span class="donor-cycle">${esc(donor.cycle)}</span>`;
+        if (donor.notes) html += `<div class="donor-notes">${esc(donor.notes)}</div>`;
+        html += `</div>`;
+      }
+      html += `</div>`;
+    }
+    if (cf.conflict_note) {
+      html += `<div class="funding-conflict">${esc(cf.conflict_note)}</div>`;
+    }
+    html += `</div>`;
   }
 
   // Financial Interests
@@ -112,31 +185,61 @@ export async function showVoice(id, onNavigate) {
     }
   }
 
-  // Connections
+  // Connections — now with expandable descriptions
   const connections = await API.getConnections(id);
   if (connections.length) {
-    html += `<div class="section-heading">Connections</div>`;
+    html += `<div class="section-heading">Connections (${connections.length})</div>`;
     for (const conn of connections) {
       const sourceId = (conn.source && conn.source.id) ? conn.source.id : conn.source;
       const targetId = (conn.target && conn.target.id) ? conn.target.id : conn.target;
       const otherId = sourceId === id ? targetId : sourceId;
       const other = await API.getVoice(otherId);
       const otherName = other ? other.name : otherId;
+      html += `<div class="connection-block">`;
       html += `<div class="connection-item" data-voice-id="${otherId}">`;
       html += `<span class="connection-type">${conn.relationship.replace(/_/g, " ")}</span>`;
       html += `<span class="connection-name">${esc(otherName)}</span>`;
       html += `<span class="connection-evidence" data-tier="${conn.evidence}">${conn.evidence}</span>`;
       html += `</div>`;
+      if (conn.description) {
+        html += `<div class="connection-description">${esc(conn.description)}</div>`;
+      }
+      html += `</div>`;
     }
+  }
+
+  // Referenced Sources (all unique sources for this voice)
+  if (voice.source_ids && voice.source_ids.length) {
+    html += `<div class="section-heading">Referenced Sources (${voice.source_ids.length})</div>`;
+    html += await renderSourceCards(voice.source_ids);
   }
 
   content.innerHTML = html;
 
   content.querySelectorAll(".connection-item").forEach((el) => {
-    el.addEventListener("click", () => {
+    el.addEventListener("click", (e) => {
+      e.stopPropagation();
       const vid = el.dataset.voiceId;
       if (vid && onNavigate) onNavigate(vid);
     });
+  });
+
+  content.querySelectorAll(".connection-block").forEach((block) => {
+    const desc = block.querySelector(".connection-description");
+    if (desc) {
+      const item = block.querySelector(".connection-item");
+      const toggle = document.createElement("button");
+      toggle.className = "conn-toggle";
+      toggle.textContent = "▸";
+      toggle.title = "Show details";
+      item.prepend(toggle);
+      desc.classList.add("collapsed");
+      toggle.addEventListener("click", (e) => {
+        e.stopPropagation();
+        desc.classList.toggle("collapsed");
+        toggle.textContent = desc.classList.contains("collapsed") ? "▸" : "▾";
+      });
+    }
   });
 }
 

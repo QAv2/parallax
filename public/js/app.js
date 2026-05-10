@@ -2,6 +2,7 @@ import API from "./api.js";
 import { initGraph, setOnNodeClick, updateFilters, focusNode } from "./graph.js";
 import { showVoice, hideVoice } from "./voice-profile.js";
 import { initSearch } from "./search.js";
+import { initSourcesExplorer, toggleSourcesExplorer } from "./sources-explorer.js";
 
 const FRAMES = [
   "threat", "consciousness", "scientific", "spiritual", "whistleblower",
@@ -43,6 +44,10 @@ async function init() {
 
   // Search
   initSearch(navigateToVoice);
+
+  // Sources explorer
+  initSourcesExplorer(navigateToVoice);
+  document.getElementById("sources-btn").addEventListener("click", toggleSourcesExplorer);
 
   // Close panel
   document.getElementById("panel-close").addEventListener("click", () => {
