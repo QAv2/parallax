@@ -1,0 +1,47 @@
+{
+  "id": "matthew-brown",
+  "name": "Matthew Brown",
+  "aliases": "",
+  "status": "active",
+  "bio": "Former DoD/State Department analyst who publicly identified himself as the author of the Immaculate Constellation summary document. Claims he stumbled upon an unacknowledged SAP while performing routine file management on a shared Pentagon server, encountering a misplaced file labeled '2018 Schriever War Game.' Authored an 11-page report based on a claimed four-year investigation. Says he followed whistleblower protocols but was told to delete the files.",
+  "credentials": {
+    "academic": [],
+    "military": [],
+    "intelligence": [],
+    "private_sector": [],
+    "government": ["Former analyst, Department of Defense", "Former analyst, Department of State"]
+  },
+  "ic_connection": {
+    "depth": "moderate",
+    "evidence_basis": "Self-identified as DoD/State Department analyst with access to classified Pentagon servers. Identity confirmed but specific employment details and clearance level not independently verified beyond his public statements.",
+    "agencies": ["DoD", "State Department"]
+  },
+  "legitimacy_tier": "whistleblower",
+  "narrative_frames": ["whistleblower"],
+  "claims": [
+    {
+      "claim": "An unacknowledged SAP called 'Immaculate Constellation' exists and uses AI to locate and quarantine UAP images/videos on classified military servers",
+      "evidence_quality": "testimony_only",
+      "evidence_detail": "Authored 11-page report detailing the alleged program. Claims it was created in 2017 after the NYT exposed AATIP. Pentagon officially denies: 'The Department of Defense has no record, present or historical, of any type of SAP called Immaculate Constellation.' Single-source claim.",
+      "source_ids": ["shellenberger-ic-2024", "odni-foia-ic-2025"]
+    },
+    {
+      "claim": "Thousands of UAP photos and videos are stored within the program",
+      "evidence_quality": "testimony_only",
+      "evidence_detail": "Claims based on his review of files during routine server maintenance. No independent verification. The ODNI FOIA response (DF-2025-00021) neither confirms nor denies the program's existence.",
+      "source_ids": ["odni-foia-ic-2025"]
+    }
+  ],
+  "financial_interests": {
+    "capture_level": "low",
+    "details": [
+      { "type": "speaking", "description": "Podcast appearances discussing his claims. No book deal or commercial enterprise identified." }
+    ]
+  },
+  "assessment": {
+    "summary": "Self-identified whistleblower behind the Immaculate Constellation report. Single-source claim with Pentagon categorical denial. His public identification adds accountability but does not independently verify the program's existence.",
+    "reasoning": "Brown went public at personal risk, which is meaningful. But the core claim rests on his testimony alone. The Pentagon denial is categorical, though categorical denials of classified programs are also how classification works. The ODNI FOIA response is a non-denial non-confirmation — standard bureaucratic handling that neither validates nor invalidates. Multiple members of Congress have referenced the claims in official contexts, suggesting some institutional attention, but no independent verification has emerged. The Shellenberger-Brown journalist-source pipeline is single-channel, which is a reliability concern.",
+    "last_updated": "2026-05-10"
+  },
+  "source_ids": ["shellenberger-ic-2024", "odni-foia-ic-2025"]
+}

@@ -26,10 +26,16 @@
       "source_ids": []
     },
     {
-      "claim": "Will 'address information of nonhuman origin'",
+      "claim": "Viewed evidence in a SCIF of 'nonhuman origin and creation' and described 'interdimensional beings'",
       "evidence_quality": "testimony_only",
-      "evidence_detail": "Public statement suggesting she has received or expects to receive evidence of NHI. The statement's specificity is notable but no evidence has been produced publicly.",
-      "source_ids": []
+      "evidence_detail": "February-April 2026 public statements. Claims she viewed classified evidence of nonhuman origin in a SCIF. Described 'interdimensional beings' capable of operating 'outside of time and space.' These are extraordinary claims from someone with verified SCIF access, but no corroborating evidence has been produced publicly. Her specific language about 'interdimensional beings' goes further than any other sitting legislator.",
+      "source_ids": ["house-oversight-uap-2025"]
+    },
+    {
+      "claim": "Pentagon missed her April 14, 2026 deadline to deliver 46 UAP video files",
+      "evidence_quality": "documented",
+      "evidence_detail": "Formal request to Defense Secretary Hegseth for 46 specific UAP videos. Deadline was April 14, 2026. Pentagon did not comply. The institutional resistance is the data point — whether it reflects classification constraints or deliberate obstruction.",
+      "source_ids": ["war-gov-pursue-2026"]
     }
   ],
   "financial_interests": {
@@ -42,9 +48,9 @@
     "conflict_note": "FL-13 (Pinellas County) is not a major defense contractor hub. Low defense sector funding means low structural conflict of interest — she can push disclosure without threatening her donor base."
   },
   "assessment": {
-    "summary": "Most aggressive House advocate for UAP transparency. Chairs the declassification task force, organized multiple hearings, and directly confronted the Pentagon on video releases. Low defense sector funding means low conflict of interest.",
-    "reasoning": "Luna's position as declassification task force chair gives her institutional authority beyond individual advocacy. She has organized three UAP hearings and directly challenged the Pentagon with specific document demands — a level of operational pressure that most congressional advocates haven't matched. Her low defense sector funding is significant: she can push for disclosure without threatening her campaign finance. Her district is not a defense contractor hub. The question is whether her pressure will produce results or whether the Pentagon's institutional resistance (as demonstrated by missing her video deadline) will outlast congressional attention spans.",
-    "last_updated": "2026-05-09"
+    "summary": "Most aggressive House advocate for UAP transparency. Chairs the declassification task force, organized multiple hearings, and directly confronted the Pentagon on video releases. Low defense sector funding means low conflict of interest. Her 2026 SCIF claims about 'nonhuman origin' and 'interdimensional beings' go further than any other sitting legislator.",
+    "reasoning": "Luna's position as declassification task force chair gives her institutional authority beyond individual advocacy. She has organized three UAP hearings and directly challenged the Pentagon with specific document demands — a level of operational pressure that most congressional advocates haven't matched. Her low defense sector funding is significant: she can push for disclosure without threatening her campaign finance. Her 2026 SCIF claims are the most extraordinary statements any sitting legislator has made — claiming direct viewing of 'nonhuman origin' evidence and describing 'interdimensional beings.' This either represents genuine access to classified material that exceeds what other legislators have described, or a departure from the careful evidentiary language most congressional advocates use. The Pentagon missing her April 2026 video deadline demonstrates the institutional resistance she faces.",
+    "last_updated": "2026-05-10"
   },
-  "source_ids": []
+  "source_ids": ["house-oversight-uap-2025", "war-gov-pursue-2026"]
 }

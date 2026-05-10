@@ -1,0 +1,47 @@
+{
+  "id": "jon-kosloski",
+  "name": "Jon Kosloski",
+  "aliases": "Jon T. Kosloski",
+  "status": "active",
+  "bio": "Current director of the All-domain Anomaly Resolution Office (AARO), succeeding Sean Kirkpatrick in 2024. Adopted a more collaborative posture with Congress and the public than his predecessor. Oversaw deployment of the Gremlin sensor system, AARO's first purpose-built UAP detection infrastructure. Under his leadership, AARO's caseload exceeded 2,000 reports.",
+  "credentials": {
+    "academic": [],
+    "military": [],
+    "intelligence": [],
+    "private_sector": [],
+    "government": ["Director, All-domain Anomaly Resolution Office (AARO), 2024-present", "Inherited office from Sean Kirkpatrick"]
+  },
+  "ic_connection": {
+    "depth": "deep",
+    "evidence_basis": "Runs the Pentagon's official UAP investigation office. Direct institutional access to classified UAP data, military reporting channels, and intelligence community liaison. AARO sits under the Office of the Under Secretary of Defense for Intelligence and Security.",
+    "agencies": ["DoD", "AARO"]
+  },
+  "legitimacy_tier": "credentialed_insider",
+  "narrative_frames": ["scientific", "controlled_disclosure"],
+  "claims": [
+    {
+      "claim": "AARO's caseload exceeds 2,000 reports dating to 1945",
+      "evidence_quality": "documented",
+      "evidence_detail": "Published in AARO FY24 Consolidated Annual Report (November 2024). 757 new reports (May 2023-June 2024), 21 flagged for detailed study.",
+      "source_ids": ["aaro-fy24-report-2024"]
+    },
+    {
+      "claim": "Gremlin sensor system successfully collected UAP data at undisclosed national security site",
+      "evidence_quality": "documented",
+      "evidence_detail": "Developed by Georgia Tech Research Institute. 2D/3D radar plus long-range electro-optical and infrared telescopes. 90-day pattern-of-life collection deployed at undisclosed site. Kosloski refused to reveal location to prevent deliberate flyovers.",
+      "source_ids": ["aaro-fy24-report-2024"]
+    }
+  ],
+  "financial_interests": {
+    "capture_level": "none",
+    "details": [
+      { "type": "other", "description": "Government employee. No commercial UAP interests identified." }
+    ]
+  },
+  "assessment": {
+    "summary": "AARO's second director, representing the institutional investigation pathway. More collaborative than Kirkpatrick but still constrained by the same structural tensions: Congress doesn't trust AARO's self-reporting, and disclosure advocates argue AARO lacks access to legacy programs.",
+    "reasoning": "Kosloski inherits an office that disclosure advocates view as either a genuine investigation or a managed debunking operation. The Gremlin deployment is operationally significant as the first purpose-built UAP sensor system, suggesting AARO under Kosloski is moving beyond analyzing old reports toward active detection. However, the FY2026 NDAA forcing retroactive disclosure of NORAD/NORTHCOM intercepts since 2004 signals that Congress doesn't fully trust AARO to self-disclose. Kosloski's challenge is institutional credibility: AARO needs to produce findings that satisfy both the scientific community and congressional overseers, while navigating classification constraints.",
+    "last_updated": "2026-05-10"
+  },
+  "source_ids": ["aaro-fy24-report-2024"]
+}

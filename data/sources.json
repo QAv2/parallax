@@ -286,5 +286,109 @@
     "author": "James Lacatski",
     "year": 2026,
     "reliability_note": "DoD-cleared for release. Second book by the AAWSAP program manager. Contains on-record craft confirmation. DoD clearance means it doesn't reveal classified info — it does not validate the claims."
+  },
+  {
+    "id": "war-gov-pursue-2026",
+    "title": "PURSUE Release: 162 UAP files at war.gov/UFO",
+    "source_type": "government",
+    "author": "Department of Defense / PURSUE Program",
+    "year": 2026,
+    "reliability_note": "Official government release. 120 PDFs, 28 videos, 14 images spanning 1940s-2025. Multi-agency sourced (FBI, DoD, NASA, State). First executive-directed mass UAP file release. Contains Apollo 12/17 imagery, military encounter footage, internal memos. No files indicate extraterrestrial contact."
+  },
+  {
+    "id": "aaro-historical-vol1-2024",
+    "title": "AARO Historical Record Report Volume I",
+    "source_type": "government",
+    "author": "AARO / Sean Kirkpatrick",
+    "year": 2024,
+    "reliability_note": "Official DoD report released March 8, 2024. Reviewed all USG investigatory efforts since 1945. Found 'no empirical evidence' of alien technology. Contested by whistleblowers who claim AARO lacked access to relevant programs."
+  },
+  {
+    "id": "aaro-fy24-report-2024",
+    "title": "AARO FY24 Consolidated Annual Report",
+    "source_type": "government",
+    "author": "AARO / Jon Kosloski",
+    "year": 2024,
+    "reliability_note": "Official DoD report. 757 new UAP reports (May 2023-June 2024), 21 flagged for detailed study. Total caseload exceeds 2,000."
+  },
+  {
+    "id": "house-oversight-uap-2025",
+    "title": "House Oversight Hearing: Restoring Public Trust Through UAP Transparency and Whistleblower Protection",
+    "source_type": "congressional",
+    "author": "House Oversight Committee",
+    "year": 2025,
+    "reliability_note": "Official congressional hearing, September 9, 2025. Sworn testimony from Jeffrey Nuccetelli, Alexandro Wiggins, and George Knapp."
+  },
+  {
+    "id": "odni-foia-ic-2025",
+    "title": "ODNI FOIA Response DF-2025-00021: Immaculate Constellation",
+    "source_type": "foia",
+    "author": "Office of the Director of National Intelligence",
+    "year": 2025,
+    "reliability_note": "Official FOIA response containing only the unclassified press description from October 22, 2024. Neither confirms nor denies program existence. Standard bureaucratic handling."
+  },
+  {
+    "id": "shellenberger-ic-2024",
+    "title": "Michael Shellenberger report naming 'Immaculate Constellation'",
+    "source_type": "journalism",
+    "author": "Michael Shellenberger",
+    "year": 2024,
+    "reliability_note": "Single-source reporting based on anonymous whistleblower complaint (later identified as Matthew Brown). Pentagon categorically denies program existence. No independent corroboration."
+  },
+  {
+    "id": "sol-foundation-seti-uap-2025",
+    "title": "Sol Foundation Declaration on SETI and UAP Research",
+    "source_type": "academic",
+    "author": "Sol Foundation / Garry Nolan, Peter Skafish",
+    "year": 2025,
+    "reliability_note": "Academic declaration adopted April 24, 2025. 440+ signatories, translated into 20 languages. Bridges traditionally separate SETI and UAP research communities. Advocacy position from a legitimate academic organization."
+  },
+  {
+    "id": "age-of-disclosure-2025",
+    "title": "The Age of Disclosure (documentary)",
+    "source_type": "documentary",
+    "author": "Dan Farah (director), Luis Elizondo (executive producer)",
+    "year": 2025,
+    "reliability_note": "SXSW premiere March 2025, Amazon Prime November 2025. Highest-grossing documentary on Amazon Prime. 34 senior government/military/intelligence officials. Advocacy filmmaking with genuine credentials. Elizondo as exec producer = conflict of interest."
+  },
+  {
+    "id": "sleeping-dog-2026",
+    "title": "Sleeping Dog (documentary)",
+    "source_type": "documentary",
+    "author": "Michael Lazovsky (director), Jeremy Corbell (subject)",
+    "year": 2026,
+    "reliability_note": "Theatrical release May 8, 2026 — same day as PURSUE release. Features Corbell, Grusch, Fravor, Edgar Mitchell. Advocacy documentary."
+  },
+  {
+    "id": "burlison-grusch-appointment-2025",
+    "title": "Rep. Burlison hires David Grusch as Special Advisor",
+    "source_type": "government",
+    "author": "Rep. Eric Burlison",
+    "year": 2025,
+    "reliability_note": "Official congressional appointment confirmed by Burlison's office press release. Four-month term with security clearance reinstatement."
+  },
+  {
+    "id": "whistlebloweraid-gabbard-2026",
+    "title": "WhistleblowerAid statement on DNI Gabbard blocking UAP intelligence from Congress",
+    "source_type": "other",
+    "author": "WhistleblowerAid.org",
+    "year": 2026,
+    "reliability_note": "Public statement by a legitimate legal organization representing whistleblowers. Accuses DNI Gabbard of blocking classified UAP intel from congressional committees for ~8 months. No formal denial from ODNI addressing the specific allegation."
+  },
+  {
+    "id": "ndaa-fy2026-uap",
+    "title": "FY2026 NDAA UAP Provisions",
+    "source_type": "congressional",
+    "author": "U.S. Congress",
+    "year": 2025,
+    "reliability_note": "Enacted December 2025 (House 312-112). Requires Pentagon briefings on every NORAD/NORTHCOM UAP intercept since 2004. Most expansive UAP-disclosure provision ever enacted. Signals congressional distrust of AARO's self-reporting."
+  },
+  {
+    "id": "pasulka-american-cosmic-2019",
+    "title": "American Cosmic: UFOs, Religion, Technology",
+    "source_type": "book",
+    "author": "Diana Walsh Pasulka",
+    "year": 2019,
+    "reliability_note": "Oxford University Press. Academic religious studies analysis of UAP belief as emergent religion. Includes first-person account of visiting alleged crash site with pseudonymous government-connected scientist ('Tyler D.'). Scholarly framework with unverifiable anecdote."
   }
 ]

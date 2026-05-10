@@ -1,0 +1,41 @@
+{
+  "id": "pete-hegseth",
+  "name": "Pete Hegseth",
+  "aliases": "Secretary Hegseth",
+  "status": "active",
+  "bio": "U.S. Secretary of Defense (renamed Secretary of War under EO 14347). Named by President Trump as point person for the PURSUE program — the first executive-directed UAP file release in U.S. history. Oversaw the May 8, 2026, release of 162 files (120 PDFs, 28 videos, 14 images) spanning encounters from the 1940s through 2025, published at war.gov/UFO.",
+  "credentials": {
+    "academic": [],
+    "military": ["U.S. Army National Guard, infantry officer", "Iraq and Afghanistan veteran", "Bronze Star, Combat Infantryman Badge"],
+    "intelligence": [],
+    "private_sector": ["Former Fox News host"],
+    "government": ["Secretary of Defense / War (2025-present)"]
+  },
+  "ic_connection": {
+    "depth": "deep",
+    "evidence_basis": "Heads the Department of Defense. Controls classification decisions and release authority for military UAP data. The PURSUE release occurred under his authority.",
+    "agencies": ["DoD"]
+  },
+  "legitimacy_tier": "credentialed_insider",
+  "narrative_frames": ["controlled_disclosure"],
+  "claims": [
+    {
+      "claim": "Released 162 UAP files including Apollo mission imagery and military encounter footage",
+      "evidence_quality": "documented",
+      "evidence_detail": "Published at war.gov/UFO on May 8, 2026. Multi-agency sourced (FBI, DoD, NASA, State Department). Files include Apollo 12/17 lunar imagery, 2023 Greece footage, Indo-Pacific encounters, Iraq/Syria memos. No files indicate extraterrestrial contact.",
+      "source_ids": ["war-gov-pursue-2026"]
+    }
+  ],
+  "financial_interests": {
+    "capture_level": "none",
+    "details": [
+      { "type": "other", "description": "Government employee. Former media career is background context, not current financial capture." }
+    ]
+  },
+  "assessment": {
+    "summary": "Executed the first executive-directed mass UAP file release. His significance is institutional — he's the authority under which PURSUE operates — not analytical. The release itself contained no smoking gun, which critics read as either genuine transparency of mundane data or deliberate release of low-value material to satisfy disclosure demands.",
+    "reasoning": "Hegseth's role in the Parallax system is as the executive authority executing Trump's disclosure directive. He didn't initiate the PURSUE program — Trump did via social media directive — but he controls what gets released. The May 2026 batch is the diagnostic: 162 files that include intriguing material (Apollo imagery, military FLIR) but nothing that definitively resolves the core questions. The War Zone called it 'shrug-worthy.' Rep. Massie called it a 'weapon of mass distraction.' Whether this is the start of a genuine pipeline or a controlled release of pre-cleared material designed to satisfy public demand without revealing classified core programs is the open question.",
+    "last_updated": "2026-05-10"
+  },
+  "source_ids": ["war-gov-pursue-2026"]
+}

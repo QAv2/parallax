@@ -1,0 +1,41 @@
+{
+  "id": "tulsi-gabbard",
+  "name": "Tulsi Gabbard",
+  "aliases": "DNI Gabbard",
+  "status": "active",
+  "bio": "Director of National Intelligence (DNI) under the Trump administration. WhistleblowerAid.org publicly accused her of blocking a whistleblower from providing classified UAP-related intelligence to congressional intelligence committees for approximately eight months (through at least April 2026). As DNI, she controls the intelligence pipeline through which UAP whistleblower disclosures must flow to reach Congress.",
+  "credentials": {
+    "academic": [],
+    "military": ["U.S. Army Reserve, Lieutenant Colonel", "Iraq War veteran (2004-2005, 2008-2009)"],
+    "intelligence": [],
+    "private_sector": [],
+    "government": ["Director of National Intelligence (2025-present)", "Former U.S. Representative, HI-2 (2013-2021)"]
+  },
+  "ic_connection": {
+    "depth": "active",
+    "evidence_basis": "Heads the entire U.S. Intelligence Community as DNI. Controls classification decisions, whistleblower access to Congress, and inter-agency intelligence sharing. The most powerful institutional position relevant to UAP disclosure.",
+    "agencies": ["ODNI"]
+  },
+  "legitimacy_tier": "credentialed_insider",
+  "narrative_frames": ["controlled_disclosure"],
+  "claims": [
+    {
+      "claim": "Blocked whistleblower access to congressional intelligence committees",
+      "evidence_quality": "corroborated",
+      "evidence_detail": "WhistleblowerAid.org (a legitimate legal organization) publicly stated Gabbard blocked classified UAP intel from reaching Congress for ~8 months. WhistleblowerAid's public accusations carry institutional weight — they represent whistleblowers legally and would face professional consequences for false public claims. No formal denial from ODNI addressing the specific blocking allegation.",
+      "source_ids": ["whistlebloweraid-gabbard-2026"]
+    }
+  ],
+  "financial_interests": {
+    "capture_level": "none",
+    "details": [
+      { "type": "other", "description": "Government employee. No commercial UAP interests." }
+    ]
+  },
+  "assessment": {
+    "summary": "As DNI, Gabbard is the most structurally powerful figure in the UAP disclosure landscape. Her alleged blocking of whistleblower access to Congress represents a new institutional bottleneck — executive authority used to restrict the congressional oversight pathway that Grusch, Gillibrand, and others built.",
+    "reasoning": "Gabbard is not an advocate or opponent of disclosure in the traditional sense — she's a structural gatekeeper. Her position controls whether classified UAP intelligence reaches the congressional committees that have been demanding it. The WhistleblowerAid accusation, if accurate, means the executive branch is using classification authority to circumvent the legislative oversight mechanisms Congress built into the NDAA. This is the kind of institutional resistance that the UAPDA was designed to overcome. The irony is that Gabbard, as a former congresswoman, understands congressional prerogatives — which makes the blocking, if confirmed, a deliberate choice rather than bureaucratic inertia.",
+    "last_updated": "2026-05-10"
+  },
+  "source_ids": ["whistlebloweraid-gabbard-2026"]
+}

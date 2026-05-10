@@ -1,0 +1,41 @@
+{
+  "id": "jay-stratton",
+  "name": "Jay Stratton",
+  "aliases": "",
+  "status": "active",
+  "bio": "Former Director of the UAP Task Force under the Department of Defense (2020-2021) and former DIA intelligence officer. Succeeded Elizondo in overseeing the institutional UAP investigation pathway. Featured prominently in 'The Age of Disclosure' documentary (2025). Bridges the AATIP era and the AARO era as the institutional link between Elizondo's departure and Kirkpatrick's appointment.",
+  "credentials": {
+    "academic": [],
+    "military": [],
+    "intelligence": ["Director, UAP Task Force (2020-2021)", "DIA intelligence officer"],
+    "private_sector": [],
+    "government": ["Department of Defense"]
+  },
+  "ic_connection": {
+    "depth": "deep",
+    "evidence_basis": "Ran the UAP Task Force, the immediate successor to AATIP. DIA career officer. Direct institutional authority over the classified UAP investigation pipeline between Elizondo's 2017 departure and AARO's 2022 creation.",
+    "agencies": ["DIA", "DoD", "UAP Task Force"]
+  },
+  "legitimacy_tier": "credentialed_insider",
+  "narrative_frames": ["controlled_disclosure", "threat"],
+  "claims": [
+    {
+      "claim": "Oversaw the UAP Task Force's classified briefings to Congress that preceded the 2023 hearing cycle",
+      "evidence_quality": "documented",
+      "evidence_detail": "UAP Task Force existence confirmed by DoD. Stratton identified as director in multiple congressional references and the Age of Disclosure documentary.",
+      "source_ids": ["age-of-disclosure-2025"]
+    }
+  ],
+  "financial_interests": {
+    "capture_level": "low",
+    "details": [
+      { "type": "other", "description": "Featured in The Age of Disclosure documentary. No commercial UAP enterprise identified beyond media appearances." }
+    ]
+  },
+  "assessment": {
+    "summary": "The institutional bridge between AATIP and AARO. Deep DIA credentials and direct UAP Task Force leadership. Low public profile relative to his structural significance.",
+    "reasoning": "Stratton is structurally important but publicly understated. He ran the UAP investigation during the critical 2020-2021 period when the Navy videos were officially authenticated, the ODNI preliminary assessment was drafted, and congressional interest intensified. His DIA background and Task Force directorship give him access claims comparable to Elizondo's but with less public controversy. His appearance in the Age of Disclosure documentary suggests selective public engagement. The question is whether his low profile reflects institutional discipline or limited independent knowledge beyond his official brief.",
+    "last_updated": "2026-05-10"
+  },
+  "source_ids": ["age-of-disclosure-2025"]
+}

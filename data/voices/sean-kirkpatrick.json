@@ -1,0 +1,47 @@
+{
+  "id": "sean-kirkpatrick",
+  "name": "Sean Kirkpatrick",
+  "aliases": "Dr. Sean M. Kirkpatrick",
+  "status": "retired",
+  "bio": "Physicist and first director of AARO (2022-2023). Oversaw the AARO Historical Record Report Volume I, which reviewed all USG UAP investigatory efforts since 1945 and found 'no empirical evidence' of alien technology. Departed amid criticism from the UAP community who argued AARO under his leadership was a debunking operation rather than a genuine investigation. Subsequently published op-eds criticizing 'conspiracy theorists' in the UAP space.",
+  "credentials": {
+    "academic": ["PhD Physics"],
+    "military": [],
+    "intelligence": ["Chief Scientist, Defense Intelligence Agency (prior to AARO)"],
+    "private_sector": [],
+    "government": ["First Director, All-domain Anomaly Resolution Office (AARO), 2022-2023", "Chief Scientist, DIA"]
+  },
+  "ic_connection": {
+    "depth": "deep",
+    "evidence_basis": "Ran the Pentagon's official UAP investigation office. Former DIA Chief Scientist. Direct institutional authority over classified UAP data analysis.",
+    "agencies": ["DoD", "AARO", "DIA"]
+  },
+  "legitimacy_tier": "credentialed_insider",
+  "narrative_frames": ["debunk", "controlled_disclosure"],
+  "claims": [
+    {
+      "claim": "AARO Historical Record Report found no empirical evidence of extraterrestrial technology",
+      "evidence_quality": "documented",
+      "evidence_detail": "Volume I released March 8, 2024. Reviewed ~30 interviews, classified and unclassified archives from Projects SIGN, GRUDGE, BLUE BOOK through AARO. Concluded no verifiable evidence of alien technology or reverse-engineering programs.",
+      "source_ids": ["aaro-historical-vol1-2024"]
+    },
+    {
+      "claim": "Whistleblower claims are driven by 'circular reporting' and conspiracy thinking",
+      "evidence_quality": "testimony_only",
+      "evidence_detail": "Published op-ed in Scientific American (January 2024) after departure. Argued that UAP claims are fueled by a feedback loop between whistleblowers, journalists, and congressional advocates. Contested by Grusch and congressional members who argue AARO lacked access to relevant programs.",
+      "source_ids": []
+    }
+  ],
+  "financial_interests": {
+    "capture_level": "low",
+    "details": [
+      { "type": "other", "description": "Post-departure op-ed writing and public commentary. No commercial UAP enterprise identified." }
+    ]
+  },
+  "assessment": {
+    "summary": "First AARO director whose tenure produced the most definitive institutional denial of UAP evidence. His departure and subsequent public criticism of the UAP community created a sharp institutional split: AARO's official conclusion vs. whistleblower and congressional claims.",
+    "reasoning": "Kirkpatrick occupies a structural role: his AARO was the institutional answer to Grusch's claims, and it concluded 'no evidence.' The central dispute is access — Grusch and congressional advocates argue AARO was not granted access to legacy SAPs, making its negative conclusion an artifact of restricted scope rather than genuine investigation. Kirkpatrick's post-departure commentary (calling the UAP community's epistemology 'circular reporting') suggests either genuine scientific frustration or institutional defensiveness. His DIA Chief Scientist background gives him credibility, but his relationship to the very classification system that may restrict access is the core tension.",
+    "last_updated": "2026-05-10"
+  },
+  "source_ids": ["aaro-historical-vol1-2024"]
+}

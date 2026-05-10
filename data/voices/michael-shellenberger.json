@@ -1,0 +1,42 @@
+{
+  "id": "michael-shellenberger",
+  "name": "Michael Shellenberger",
+  "aliases": "",
+  "status": "active",
+  "bio": "Journalist and author who broke the Immaculate Constellation story in October 2024 based on an anonymous whistleblower complaint (later identified as Matthew Brown). Previously known for environmental and tech policy journalism. His UAP reporting operates through a single-source pipeline with Brown, which is a methodological concern.",
+  "credentials": {
+    "academic": [],
+    "military": [],
+    "intelligence": [],
+    "private_sector": ["Substack author", "Author: San Fransicko (2021), Apocalypse Never (2020)"],
+    "government": []
+  },
+  "ic_connection": {
+    "depth": "none_documented",
+    "evidence_basis": "No IC affiliation. Journalist operating through whistleblower sources.",
+    "agencies": []
+  },
+  "legitimacy_tier": "journalist_investigator",
+  "narrative_frames": ["whistleblower"],
+  "claims": [
+    {
+      "claim": "Named 'Immaculate Constellation' as an alleged SAP based on whistleblower document",
+      "evidence_quality": "testimony_only",
+      "evidence_detail": "Published October 2024 based on anonymous source (later self-identified as Matthew Brown). Single-source reporting. Pentagon denies program existence. No independent corroboration.",
+      "source_ids": ["shellenberger-ic-2024"]
+    }
+  ],
+  "financial_interests": {
+    "capture_level": "moderate",
+    "details": [
+      { "type": "subscription", "description": "Substack newsletter — UAP coverage drives subscriber interest." },
+      { "type": "speaking", "description": "Conference appearances and media commentary." }
+    ]
+  },
+  "assessment": {
+    "summary": "Journalist who broke the Immaculate Constellation story. Legitimate publishing credentials but UAP reporting relies on a single-source pipeline, which is a significant methodological limitation compared to multi-source investigative journalism.",
+    "reasoning": "Shellenberger entered the UAP space from environmental/tech policy journalism with existing public platform. His IC story is structurally different from the Kean/Blumenthal NYT reporting, which had multiple corroborating sources and institutional backing. The single-source dependency means the entire Immaculate Constellation thread rises or falls with Brown's credibility. Shellenberger's Substack model creates subscriber-growth incentives that don't invalidate his reporting but are worth noting as a structural pressure. He hasn't built a UAP commercial empire on the scale of Corbell/Greer, but the subscription model creates ongoing incentive to produce revelations.",
+    "last_updated": "2026-05-10"
+  },
+  "source_ids": ["shellenberger-ic-2024"]
+}

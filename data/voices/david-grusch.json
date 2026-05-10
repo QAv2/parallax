@@ -42,6 +42,12 @@
       "evidence_quality": "mixed",
       "evidence_detail": "Filed formal retaliation complaint with DoD Inspector General. Some corroborating details reported (administrative actions, security clearance threats). Investigation status not fully public.",
       "source_ids": ["debrief-grusch-2023"]
+    },
+    {
+      "claim": "Appointed Special Advisor to Rep. Burlison with security clearance reinstated (March 2025)",
+      "evidence_quality": "documented",
+      "evidence_detail": "Four-month appointment as Special Advisor on UAP transparency and federal-secrets declassification. Critically, the appointment reinstated Grusch's security clearance, which had been severed when he departed federal service in April 2023. This means he can now review classified programs with current access rather than relying on memory.",
+      "source_ids": ["burlison-grusch-appointment-2025"]
     }
   ],
   "financial_interests": {
@@ -56,5 +62,5 @@
     "reasoning": "Grusch occupies a unique position: his IC credentials are verifiable (NGA, NRO, UAP Task Force — none disputed by DoD), and the ICIG determination is the strongest documented procedural credential any UAP whistleblower has achieved. But the specific claims about craft and biologics remain in the testimony_only category. Congressional oath carries legal weight (perjury risk), which is meaningful but is not the same as physical evidence. His emergence was supported by allies within the IC and Congress who sought legislative remedies (the UAPDA), suggesting his disclosure was at least partially managed/coordinated through legal channels rather than a rogue act. Low financial capture — he hasn't built a commercial empire around his claims, which is notable compared to other figures in this space.",
     "last_updated": "2026-05-09"
   },
-  "source_ids": ["house-oversight-uap-2023", "debrief-grusch-2023", "icig-determination-2022", "uapda-schumer-2023"]
+  "source_ids": ["house-oversight-uap-2023", "debrief-grusch-2023", "icig-determination-2022", "uapda-schumer-2023", "burlison-grusch-appointment-2025"]
 }

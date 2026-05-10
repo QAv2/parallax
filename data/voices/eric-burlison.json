@@ -1,0 +1,44 @@
+{
+  "id": "eric-burlison",
+  "name": "Eric Burlison",
+  "aliases": "Rep. Burlison",
+  "status": "active",
+  "bio": "Republican Representative for Missouri's 7th district. Hired David Grusch as a Special Advisor on UAP transparency and federal-secrets declassification in March 2025, critically reinstating Grusch's security clearance. Member of the House Task Force on Declassification of Federal Secrets. His operational contribution is giving Grusch institutional access that was severed when Grusch left federal service.",
+  "credentials": {
+    "academic": [],
+    "military": [],
+    "intelligence": [],
+    "private_sector": [],
+    "government": ["U.S. Representative, MO-7 (2023-present)", "Member, House Task Force on Declassification of Federal Secrets", "Hired Grusch as Special Advisor (March 2025)"]
+  },
+  "ic_connection": {
+    "depth": "none_documented",
+    "evidence_basis": "Elected official with oversight authority. No IC background. His significance is operational: using his congressional authority to restore Grusch's institutional access.",
+    "agencies": []
+  },
+  "legitimacy_tier": "legislator",
+  "narrative_frames": ["whistleblower", "controlled_disclosure"],
+  "claims": [
+    {
+      "claim": "Hired Grusch as Special Advisor and reinstated his security clearance",
+      "evidence_quality": "documented",
+      "evidence_detail": "Confirmed by Burlison's office press release (March 2025). Four-month appointment with security clearance reinstatement. Operationally significant: gives Grusch access to classified programs he could only reference from memory since departing federal service in April 2023.",
+      "source_ids": ["burlison-grusch-appointment-2025"]
+    }
+  ],
+  "financial_interests": {
+    "capture_level": "none",
+    "details": []
+  },
+  "campaign_funding": {
+    "defense_sector_total": "Low — MO-7 is not a defense contractor hub",
+    "top_defense_donors": [],
+    "conflict_note": "Low defense sector funding means low structural conflict of interest on UAP disclosure."
+  },
+  "assessment": {
+    "summary": "Operationally significant legislator who restored Grusch's institutional access. His importance is less about advocacy and more about the specific action of clearance reinstatement.",
+    "reasoning": "Burlison's significance in the Parallax system is narrow but high-impact: he bridged the gap between Grusch's public testimony (which was constrained by lack of clearance to reference classified specifics) and institutional access. The clearance reinstatement means Grusch can now review classified programs with current access rather than relying on memory of what he saw before departing. Whether this produces new disclosures or confirms existing claims will determine whether Burlison's action was operationally significant or symbolic.",
+    "last_updated": "2026-05-10"
+  },
+  "source_ids": ["burlison-grusch-appointment-2025"]
+}

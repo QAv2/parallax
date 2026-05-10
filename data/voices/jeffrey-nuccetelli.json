@@ -1,0 +1,39 @@
+{
+  "id": "jeffrey-nuccetelli",
+  "name": "Jeffrey Nuccetelli",
+  "aliases": "",
+  "status": "active",
+  "bio": "U.S. Air Force veteran who testified under oath at the September 2025 House Oversight hearing on UAP transparency and whistleblower protection. Stated: 'What we saw changed our lives.' His testimony represents the military witness pipeline continuing to produce new voices beyond the original Fravor/Graves cohort.",
+  "credentials": {
+    "academic": [],
+    "military": ["U.S. Air Force veteran"],
+    "intelligence": [],
+    "private_sector": [],
+    "government": []
+  },
+  "ic_connection": {
+    "depth": "none_documented",
+    "evidence_basis": "Military witness, not IC insider. His value is experiential testimony, not institutional access.",
+    "agencies": []
+  },
+  "legitimacy_tier": "military_witness",
+  "narrative_frames": ["threat", "whistleblower"],
+  "claims": [
+    {
+      "claim": "Witnessed UAP during Air Force service",
+      "evidence_quality": "testimony_only",
+      "evidence_detail": "Sworn congressional testimony (September 9, 2025). Under oath with perjury risk. Specific encounter details provided in hearing but no corroborating sensor data made public.",
+      "source_ids": ["house-oversight-uap-2025"]
+    }
+  ],
+  "financial_interests": {
+    "capture_level": "none",
+    "details": []
+  },
+  "assessment": {
+    "summary": "Military witness who testified under oath at the September 2025 hearing. Represents the ongoing pipeline of service members willing to testify publicly — each new witness reduces the 'single witness' vulnerability of the evidentiary chain.",
+    "reasoning": "Nuccetelli's individual testimony is difficult to evaluate without access to specifics and corroborating data. His structural significance is as a data point: the hearing pipeline continues to produce new military witnesses willing to testify under oath. Each additional witness raises the collective statistical improbability of fabrication or misidentification across the entire cohort. Congressional oath carries perjury risk, which is meaningful but not equivalent to physical evidence.",
+    "last_updated": "2026-05-10"
+  },
+  "source_ids": ["house-oversight-uap-2025"]
+}

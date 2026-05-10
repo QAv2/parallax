@@ -57,7 +57,8 @@
       { "type": "book", "description": "Imminent (William Morrow, 2024) — commercial memoir." },
       { "type": "speaking", "description": "Paid conference and podcast appearances; fees undisclosed." },
       { "type": "other", "description": "Unidentified: Inside America's UFO Investigation (History Channel, 2019)." },
-      { "type": "consulting", "description": "Private consulting work acknowledged; specifics undisclosed." }
+      { "type": "consulting", "description": "Private consulting work acknowledged; specifics undisclosed." },
+      { "type": "other", "description": "Executive producer, The Age of Disclosure (2025) — highest-grossing documentary on Amazon Prime. 34 officials interviewed." }
     ]
   },
   "assessment": {
@@ -65,5 +66,5 @@
     "reasoning": "Elizondo's AATIP role is the single most important claim and it's genuinely mixed: the DoD IG confirmed AATIP and his connection to it, Harry Reid and Christopher Mellon corroborate his directorship, but Pentagon spokespeople have given contradictory statements. His subsequent commercial activities (TTSA, book, History Channel) don't invalidate his credentials but do create financial incentives to maintain prominence. He frames UAP primarily as a national security threat and himself as a patriotic whistleblower — this framing aligns with the Pentagon's preferred 'threat' narrative, which raises the question of whether his disclosure is independent or an authorized channel. His later engagement with consciousness themes suggests either genuine evolution in thinking or audience expansion.",
     "last_updated": "2026-05-09"
   },
-  "source_ids": ["nyt-aatip-2017", "dod-ig-2023-109", "reid-letters", "ttsa-sec-filings", "elizondo-imminent-2024", "dod-video-authentication"]
+  "source_ids": ["nyt-aatip-2017", "dod-ig-2023-109", "reid-letters", "ttsa-sec-filings", "elizondo-imminent-2024", "dod-video-authentication", "age-of-disclosure-2025"]
 }

@@ -48,7 +48,7 @@
     "capture_level": "none",
     "details": [
       { "type": "other", "description": "Primary wealth from biotech companies (Rigel IPO, two Roche acquisitions, multiple active companies). Stanford endowed chair salary." },
-      { "type": "organization", "description": "Co-founded Sol Foundation (2023, 501(c)(3) nonprofit) — a think tank, not commercial venture." },
+      { "type": "organization", "description": "Co-founded Sol Foundation (2023, 501(c)(3) nonprofit) — a think tank, not commercial venture. 2025 symposium at Lake Maggiore (Oct 24-27). Published SETI-UAP declaration (April 2025) with 440+ signatories in 20 languages." },
       { "type": "other", "description": "No paid Substack, no book deals identified, no speaking fees as primary income." }
     ]
   },
@@ -57,5 +57,5 @@
     "reasoning": "Nolan's entry point distinguishes him from nearly everyone else: a tenured Stanford professor with a massive publication record and biotech wealth, contacted by the CIA for his analytical expertise. He didn't seek the UFO community — it found him through institutional channels. His Atacama work demonstrated scientific integrity (he published results that debunked the alien hypothesis, even though confirming it would have been more sensational). His metamaterials work with Vallée is published in peer-reviewed aerospace journals. His broader claims about NHI and retrieved materials are testimony-only but carry unusual weight due to his scientific standing and the documented CIA contact. Zero commercial capture — his UAP work generates no income relative to his biotech portfolio. The Sol Foundation is a nonprofit. Main limitation: his expertise is immunology/pathology, not aerospace engineering or physics. His materials analysis is rigorous but outside his primary field.",
     "last_updated": "2026-05-09"
   },
-  "source_ids": ["nolan-atacama-2018", "nolan-vallee-pas-2022"]
+  "source_ids": ["nolan-atacama-2018", "nolan-vallee-pas-2022", "sol-foundation-seti-uap-2025"]
 }

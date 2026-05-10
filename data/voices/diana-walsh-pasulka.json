@@ -1,0 +1,47 @@
+{
+  "id": "diana-walsh-pasulka",
+  "name": "Diana Walsh Pasulka",
+  "aliases": "D.W. Pasulka",
+  "status": "active",
+  "bio": "Professor of Religious Studies at the University of North Carolina Wilmington, later University of Connecticut. Author of 'American Cosmic: UFOs, Religion, Technology' (2019) and 'Encounters: Experiences with Nonhuman Intelligences' (2023). Board member of the Sol Foundation. Her scholarship frames the UFO phenomenon through the lens of religion, technology veneration, and meaning-making — connecting UAP belief systems to historical patterns of sacred encounter narratives.",
+  "credentials": {
+    "academic": ["PhD Religious Studies", "Professor of Religious Studies, UConn (previously UNCW)", "Published by Oxford University Press (American Cosmic)", "Chair, Dept. of Philosophy and Religion, UNCW (former)"],
+    "military": [],
+    "intelligence": [],
+    "private_sector": [],
+    "government": []
+  },
+  "ic_connection": {
+    "depth": "peripheral",
+    "evidence_basis": "In 'American Cosmic,' describes being taken to a crash site by an anonymous scientist with government connections (pseudonymously 'Tyler D.'). Her access is through academic relationships with IC-adjacent figures, not direct institutional affiliation.",
+    "agencies": []
+  },
+  "legitimacy_tier": "academic_researcher",
+  "narrative_frames": ["consciousness", "ancient"],
+  "claims": [
+    {
+      "claim": "UFO belief systems function as emergent religion with technology as sacred object",
+      "evidence_quality": "documented",
+      "evidence_detail": "Scholarly thesis developed across two Oxford University Press books. Peer-reviewed academic framework, not a factual claim about UAP. Applies religious studies methodology to the sociology of UAP belief.",
+      "source_ids": ["pasulka-american-cosmic-2019"]
+    },
+    {
+      "claim": "Visited a purported crash retrieval site with a government-connected scientist",
+      "evidence_quality": "testimony_only",
+      "evidence_detail": "Described in American Cosmic. The scientist is pseudonymous ('Tyler D.'). No independent verification of the site visit or recovered materials. Treat as first-person narrative within an academic framework.",
+      "source_ids": ["pasulka-american-cosmic-2019"]
+    }
+  ],
+  "financial_interests": {
+    "capture_level": "low",
+    "details": [
+      { "type": "book", "description": "American Cosmic (2019) and Encounters (2023), both Oxford University Press. Academic publishing, not mass-market commercial." }
+    ]
+  },
+  "assessment": {
+    "summary": "Serious academic bringing religious studies methodology to the UAP phenomenon. Her work illuminates how belief systems form around UAP rather than making factual claims about craft or beings. Sol Foundation board membership connects her to the institutional legitimacy infrastructure.",
+    "reasoning": "Pasulka is valuable to the Parallax system because she operates at the meta-level: studying how the UAP narrative itself functions as a meaning-making system. This is the pharmacy framework's natural territory — she's diagnosing the same narrative capture dynamics from an academic religious studies perspective. Her Oxford University Press publications distinguish her from popular authors. Her Sol Foundation involvement connects her to Nolan's scientific legitimacy infrastructure. The 'Tyler D.' episode is her weakest point — an unverifiable claim embedded in an otherwise rigorous academic framework.",
+    "last_updated": "2026-05-10"
+  },
+  "source_ids": ["pasulka-american-cosmic-2019"]
+}
