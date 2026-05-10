@@ -1,0 +1,54 @@
+{
+  "id": "christopher-mellon",
+  "name": "Christopher Mellon",
+  "aliases": "Chris Mellon",
+  "status": "active",
+  "bio": "Former Deputy Assistant Secretary of Defense for Intelligence (1999-2004) under Clinton and Bush. Previously served on Senate Select Committee on Intelligence staff. One of the highest-ranking former defense/intelligence officials to publicly advocate for government transparency on UAP. Heir to the Mellon banking fortune — independently wealthy, eliminating the financial incentive structure that captures most disclosure figures.",
+  "credentials": {
+    "academic": ["BA, Colby College", "MA International Relations, Yale University"],
+    "military": [],
+    "intelligence": ["Deputy Assistant Secretary of Defense for Intelligence, OUSD(I) (1999-2004) — Senate-confirmed authority with oversight over Special Access Programs", "Senate Select Committee on Intelligence staff — minority staff director (Sen. Specter), later staff director (Sen. Shelby), 1990s"],
+    "private_sector": ["Advisor, To The Stars Academy (2017-~2020)"],
+    "government": ["DASD for Intelligence under Presidents Clinton and George W. Bush"]
+  },
+  "ic_connection": {
+    "depth": "deep",
+    "evidence_basis": "DASD for Intelligence is a documented, Senate-confirmed DoD position with real SAP oversight responsibilities. Senate Intelligence Committee staff roles documented via Senate records. Access to CIA/DIA communities came through oversight roles, not as officer/analyst — distinction matters: he saw the system from the policy side. No contested claims about his credentials; his government service record is clean.",
+    "agencies": ["DoD", "SSCI"]
+  },
+  "legitimacy_tier": "credentialed_insider",
+  "narrative_frames": ["threat", "controlled_disclosure"],
+  "claims": [
+    {
+      "claim": "Facilitated transfer of Navy UAP videos (FLIR1, Gimbal, GoFast) to the New York Times in 2017",
+      "evidence_quality": "corroborated",
+      "evidence_detail": "Self-reported in interviews and his blog. DoD subsequently confirmed the videos as authentic. Mellon's intermediary role is uncontested — no one has disputed his account of how the videos reached journalists.",
+      "source_ids": ["nyt-aatip-2017", "mellon-blog"]
+    },
+    {
+      "claim": "UAP represent an airspace sovereignty and intelligence failure",
+      "evidence_quality": "mixed",
+      "evidence_detail": "Consistent with his oversight background. Frames UAP as sensor data gaps and bureaucratic dysfunction, not exotic claims. His threat framing aligns with documented military encounters but the question is whether it reflects genuine assessment or internalized institutional perspective.",
+      "source_ids": ["mellon-blog"]
+    },
+    {
+      "claim": "Institutional resistance within DoD to investigating UAP",
+      "evidence_quality": "corroborated",
+      "evidence_detail": "Corroborated by AATIP/AARO dysfunction reporting, Elizondo's resignation letter, Grusch's retaliation complaint, and subsequent congressional frustration with DoD transparency.",
+      "source_ids": ["dod-ig-2023-109"]
+    }
+  ],
+  "financial_interests": {
+    "capture_level": "none",
+    "details": [
+      { "type": "organization", "description": "TTSA advisor (2017-~2020), held equity. TTSA equity is trivial relative to Mellon family net worth." },
+      { "type": "other", "description": "Personal blog (christophermellon.net). Podcast/media appearances. No known paid UAP consulting firm." }
+    ]
+  },
+  "assessment": {
+    "summary": "The disclosure figure with the cleanest incentive structure. Verified senior defense credentials, family wealth eliminates financial need, and consistent institutional-reform framing (not sensationalist). The main question is not whether he is grifting but whether his threat framing serves an institutional agenda he internalized during his oversight career.",
+    "reasoning": "Mellon's combination of documented DASD position, Senate Intel Committee experience, and independent wealth makes him an outlier. He doesn't need disclosure income. He frames UAP as a policy problem (airspace sovereignty, intelligence failure), not as alien contact — this is the Pentagon's preferred framing, which could reflect either genuine national security concern or absorbed institutional perspective. He works through congressional channels rather than media spectacle. He advocated for the UAPDA legislation and supported Grusch's whistleblower process. His credibility rests entirely on verified government service, not unverifiable claims. Whether his 'threat' framing is the correct lens or a limited one (ignoring consciousness/contact dimensions) is an open diagnostic question.",
+    "last_updated": "2026-05-09"
+  },
+  "source_ids": ["nyt-aatip-2017", "ttsa-sec-filings", "mellon-blog", "dod-ig-2023-109"]
+}

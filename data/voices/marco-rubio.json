@@ -1,0 +1,42 @@
+{
+  "id": "marco-rubio",
+  "name": "Marco Rubio",
+  "aliases": "Sen. Marco Rubio",
+  "status": "active",
+  "bio": "Republican Senator from Florida, now Secretary of State (2025). Former Vice Chairman of the Senate Select Committee on Intelligence. Co-led AARO creation with Gillibrand. Co-sponsored the UAPDA. Publicly stated that 'high-level current and former officials' with 'firsthand knowledge' of illicit UAP reverse-engineering programs spoke to the Intelligence Committee. Early advocate who pushed UAP reporting requirements before it was politically safe.",
+  "credentials": {
+    "academic": [],
+    "military": [],
+    "intelligence": [],
+    "private_sector": [],
+    "government": ["U.S. Senator, Florida (2011-2025)", "Secretary of State (2025-present)", "Former Vice Chairman, Senate Select Committee on Intelligence", "Foreign Relations Committee"]
+  },
+  "ic_connection": { "depth": "none_documented", "evidence_basis": "Intel Committee vice-chairmanship gave him access to classified UAP briefings. Oversight role, not IC employment.", "agencies": [] },
+  "legitimacy_tier": "legislator",
+  "narrative_frames": ["threat", "controlled_disclosure"],
+  "claims": [
+    {
+      "claim": "High-level officials with firsthand knowledge of UAP reverse-engineering programs have spoken to the Intelligence Committee",
+      "evidence_quality": "testimony_only",
+      "evidence_detail": "Public statement by a Senate Intel Committee vice-chairman. The classified briefings themselves are not public. His institutional position gives this statement significant weight.",
+      "source_ids": []
+    }
+  ],
+  "financial_interests": { "capture_level": "none", "details": [] },
+  "campaign_funding": {
+    "defense_sector_total": "~$663K career from weapons industry — 4th-largest Senate recipient in 2022",
+    "top_defense_donors": [
+      { "name": "Lockheed Martin", "amount": "Significant career total", "cycle": "career", "notes": "Appears in donor profile" },
+      { "name": "Raytheon/RTX", "amount": "Significant career total", "cycle": "career" },
+      { "name": "Northrop Grumman", "amount": "Significant career total", "cycle": "career" },
+      { "name": "L3Harris", "amount": "Significant career total", "cycle": "career" }
+    ],
+    "conflict_note": "The exception that tests the conflict map: Rubio pushed disclosure DESPITE receiving ~$663K career total from defense contractors. Either his national security framing is genuine conviction overriding donor pressure, or the 'threat' frame (UAP as adversary technology) serves contractor interests by maintaining defense spending justification. Both readings are credible."
+  },
+  "assessment": {
+    "summary": "The most credentialed congressional UAP advocate by committee position (Intel vice-chair). Pushed disclosure before it was politically safe. His $663K in defense sector funding makes him the exception that tests the conflict map — he advocated despite contractor pressure, not because of low exposure to it.",
+    "reasoning": "Rubio's Intel Committee position gave him access to classified briefings that informed his public advocacy. His statement about officials with 'firsthand knowledge' of reverse-engineering programs is the most specific claim any sitting Intel Committee member has made publicly. His career defense funding ($663K, 4th-largest Senate recipient) creates an interesting tension: either he's genuinely prioritizing national security over donor interests, or the threat framing he uses ('adversary technology') actually serves defense contractors by justifying continued spending. His transition to Secretary of State removes him from the legislative fight but preserves his institutional weight as a former Intel Committee leader.",
+    "last_updated": "2026-05-09"
+  },
+  "source_ids": []
+}

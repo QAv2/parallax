@@ -1,0 +1,314 @@
+[
+  {
+    "id": "canada",
+    "name": "Canada",
+    "investigating_body": "Project Magnet (1950-54), Project Second Storey (1952-54), Sky Canada Project (2023-present, Office of Chief Science Advisor)",
+    "disclosure_posture": "cooperative",
+    "disclosure_timeline": [
+      { "year": 1950, "event": "Project Magnet established under engineer Wilbert Smith at Transport Canada — among the first government UAP programs in the world", "evidence_quality": "documented" },
+      { "year": 1952, "event": "Smith's preliminary report concluded UFOs 'likely came from intelligent, extraterrestrial sources' and manipulated magnetism", "evidence_quality": "documented" },
+      { "year": 1952, "event": "Project Second Storey formed under Defence Research Board (6 meetings, ended 1954)", "evidence_quality": "documented" },
+      { "year": 2023, "event": "Sky Canada Project launched under Chief Science Advisor Mona Nemer", "evidence_quality": "documented" },
+      { "year": 2023, "event": "MP Larry Maguire wrote to Defence Minister asserting Canada and Five Eyes allies possess 'recovered UAP' materials", "evidence_quality": "documented" },
+      { "year": 2024, "event": "Maguire launched petition for national UAP task force", "evidence_quality": "documented" }
+    ],
+    "released_documents": [
+      { "title": "Wilbert Smith Project Magnet reports", "year": 1952, "description": "Government engineer's conclusion that UFOs were likely extraterrestrial in origin" }
+    ],
+    "key_voices": ["Wilbert Smith", "MP Larry Maguire", "Mona Nemer"],
+    "narrative_frame": "scientific",
+    "assessment": {
+      "summary": "Earliest mover: investigated UFOs two full years before the US stood up Project Blue Book. Smith's 1952 extraterrestrial conclusion is one of the earliest such statements from any government engineer. 70-year gap between early programs and 2023 reactivation — the gap itself is a signal.",
+      "reasoning": "Canada's early movement (1950) and Smith's explicit extraterrestrial conclusion make it a critical data point against the US narrative that 'we don't know anything.' The 70-year gap between Project Magnet and Sky Canada raises the question: what caused the shutdown, and what caused the reactivation? Maguire's 2023 assertion about Five Eyes recovered materials, if sourced from official channels, would be the most significant non-US government claim about physical evidence.",
+      "last_updated": "2026-05-09"
+    },
+    "source_ids": []
+  },
+  {
+    "id": "france",
+    "name": "France",
+    "investigating_body": "GEPAN (1977) → SEPRA (1988) → GEIPAN (2005, under CNES national space agency)",
+    "disclosure_posture": "transparent",
+    "disclosure_timeline": [
+      { "year": 1977, "event": "GEPAN created within CNES — first dedicated government UAP unit under a space agency", "evidence_quality": "documented" },
+      { "year": 1999, "event": "COMETA report delivered to PM Jospin by General Letty's committee: concluded 'almost certain physical reality' of unknown objects", "evidence_quality": "documented" },
+      { "year": 2005, "event": "GEIPAN established as successor, expanding public access", "evidence_quality": "documented" },
+      { "year": 2007, "event": "GEIPAN published entire case archive online — full public access to all investigated cases", "evidence_quality": "documented" }
+    ],
+    "released_documents": [
+      { "title": "COMETA Report: UFOs and Defense — What Should We Prepare For?", "year": 1999, "description": "90-page report by retired generals and senior officials concluding near-certain physical reality of UAP" },
+      { "title": "GEIPAN full case database", "year": 2007, "description": "Entire archive of investigated cases published online and publicly searchable" }
+    ],
+    "key_voices": ["General Denis Letty (COMETA chair)", "Jean-Jacques Velasco (SEPRA/GEIPAN director)"],
+    "narrative_frame": "scientific",
+    "assessment": {
+      "summary": "Gold standard for government transparency. The only country with a continuously operating, publicly accessible, state-funded UAP unit housed within its national space agency. The COMETA report — generals concluding 'almost certain physical reality' — has no US equivalent.",
+      "reasoning": "France demonstrates what institutional transparency looks like: continuous investigation since 1977, full public database since 2007, senior military officials publishing their conclusions openly. The COMETA report is particularly significant — retired generals and defense officials concluding UAP are physically real, with the extraterrestrial hypothesis as the most likely explanation. No equivalent document exists in US public discourse. France's posture proves that serious government investigation and public transparency are compatible — contradicting the US position that classification is necessary.",
+      "last_updated": "2026-05-09"
+    },
+    "source_ids": []
+  },
+  {
+    "id": "brazil",
+    "name": "Brazil",
+    "investigating_body": "Brazilian Air Force (Operação Prato, 1977-78; subsequent cooperation with civilian researchers)",
+    "disclosure_posture": "mixed",
+    "disclosure_timeline": [
+      { "year": 1977, "event": "Operação Prato deployed Air Force intelligence to Colares island — hundreds of sightings documented with photographs", "evidence_quality": "documented" },
+      { "year": 1997, "event": "Capt. Uyrange Hollanda's deathbed interview confirmed team directly observed and photographed objects", "evidence_quality": "corroborated" },
+      { "year": 2004, "event": "Partial declassification: hundreds of pages of reports, photos, and sketches released", "evidence_quality": "documented" }
+    ],
+    "released_documents": [
+      { "title": "Operação Prato files (partial declassification)", "year": 2004, "description": "Hundreds of pages of Air Force intelligence reports, photographs, and witness sketches from the 1977-78 Colares investigation" }
+    ],
+    "key_voices": ["Capt. Uyrange Hollanda (Operation Prato commander)", "A.J. Gevaerd (Brazilian UFO Magazine)"],
+    "narrative_frame": "scientific",
+    "assessment": {
+      "summary": "Military investigated and documented extensively, classified everything, then partially declassified under pressure. Operação Prato is one of the most thoroughly documented military UAP investigations in history — and the commander's deathbed confirmation adds weight.",
+      "reasoning": "Brazil's pattern — investigate thoroughly, classify completely, release reluctantly — mirrors the US approach but with more eventual transparency. The Colares case is notable because the Air Force deployed intelligence assets specifically to investigate civilian UAP reports, documented the phenomena with photographs, and the commanding officer later confirmed the observations on record. The partial 2004 declassification shows that pressure works.",
+      "last_updated": "2026-05-09"
+    },
+    "source_ids": []
+  },
+  {
+    "id": "chile",
+    "name": "Chile",
+    "investigating_body": "CEFAA (1997-present, under Directorate General of Civil Aeronautics)",
+    "disclosure_posture": "cooperative",
+    "disclosure_timeline": [
+      { "year": 1997, "event": "CEFAA established as standing government body to investigate military and civilian pilot UAP reports", "evidence_quality": "documented" },
+      { "year": 2014, "event": "Released analyzed photos from Collahuasi mine case; concluded object was 'not made by man'", "evidence_quality": "documented" },
+      { "year": 2017, "event": "Declassified 2014 Chilean Navy helicopter infrared video after two-year investigation", "evidence_quality": "documented" }
+    ],
+    "released_documents": [
+      { "title": "Chilean Navy helicopter infrared UAP video", "year": 2017, "description": "Declassified after two-year CEFAA investigation. Shows object releasing material while in flight." }
+    ],
+    "key_voices": ["Gen. Ricardo Bermudez (CEFAA director emeritus)"],
+    "narrative_frame": "scientific",
+    "assessment": {
+      "summary": "Standing government body that openly investigates and periodically releases findings including analyzed video. Cooperative posture with no apparent institutional resistance to transparency.",
+      "reasoning": "CEFAA demonstrates a functional model: a permanent government body that accepts reports, investigates with institutional resources, and releases findings. Their 'not made by man' conclusion on the Collahuasi case and the two-year investigation of the Navy helicopter video show willingness to publish inconvenient conclusions rather than classify them.",
+      "last_updated": "2026-05-09"
+    },
+    "source_ids": []
+  },
+  {
+    "id": "united-kingdom",
+    "name": "United Kingdom",
+    "investigating_body": "Ministry of Defence UFO Desk (early 1950s-2009, closed)",
+    "disclosure_posture": "cooperative",
+    "disclosure_timeline": [
+      { "year": 1950, "event": "MOD begins documenting UAP sightings", "evidence_quality": "documented" },
+      { "year": 1967, "event": "Pre-1967 policy was to destroy UFO files at five-year intervals (since discontinued)", "evidence_quality": "documented" },
+      { "year": 2008, "event": "First batch of 228 files (~60,000 pages) released to National Archives under FOI pressure", "evidence_quality": "documented" },
+      { "year": 2009, "event": "MOD closed UFO Desk permanently, citing no defense value", "evidence_quality": "documented" },
+      { "year": 2020, "event": "Remaining reports released on gov.uk after FOI request", "evidence_quality": "documented" }
+    ],
+    "released_documents": [
+      { "title": "MOD UFO Files (228 files, ~60,000 pages)", "year": 2008, "description": "Released in batches 2008-2019 to National Archives. Cover five decades of sighting reports and investigations." }
+    ],
+    "key_voices": ["Nick Pope (MOD UFO Desk, 1991-94)"],
+    "narrative_frame": "debunk",
+    "assessment": {
+      "summary": "Investigated for 59 years, released files under FOI pressure, then shut the program claiming no defense value. The pre-1967 policy of destroying files every five years is itself a significant data point.",
+      "reasoning": "The UK pattern is instructive: decades of investigation, then closure framed as 'no defense threat found.' The file destruction policy (pre-1967) means the early decades of investigation are permanently lost. Nick Pope's subsequent public advocacy suggests the 'no defense value' closure was political rather than evidence-based. The 60,000 pages released show the scale of investigation while the closure shows institutional willingness to walk away from it.",
+      "last_updated": "2026-05-09"
+    },
+    "source_ids": []
+  },
+  {
+    "id": "belgium",
+    "name": "Belgium",
+    "investigating_body": "Belgian Air Force (in cooperation with SOBEPS civilian scientific body)",
+    "disclosure_posture": "transparent",
+    "disclosure_timeline": [
+      { "year": 1989, "event": "Belgian Wave begins: 13,500+ witnesses including police, military, and ATC report triangular craft (Nov 1989 - Apr 1990)", "evidence_quality": "documented" },
+      { "year": 1990, "event": "Two F-16s scrambled March 30-31; radar locks obtained but objects demonstrated anomalous performance", "evidence_quality": "documented" },
+      { "year": 1990, "event": "Belgian Air Force held public press conference presenting radar data — unprecedented military transparency on a UAP event", "evidence_quality": "documented" },
+      { "year": 1991, "event": "SOBEPS published two-volume, 1,000+ page scientific report in cooperation with the military", "evidence_quality": "documented" }
+    ],
+    "released_documents": [
+      { "title": "SOBEPS Belgian Wave scientific report (2 volumes, 1,000+ pages)", "year": 1991, "description": "Military-civilian cooperative investigation of the 1989-90 wave. Includes radar data, F-16 intercept records, and witness testimony from 13,500+ observers." }
+    ],
+    "key_voices": ["Maj. Gen. Wilfried De Brouwer (Belgian Air Force, gave the public press conference)"],
+    "narrative_frame": "scientific",
+    "assessment": {
+      "summary": "The gold standard for military-civilian cooperation on a UAP event. A major general held a public press conference presenting F-16 radar data. 13,500+ witnesses, 1,000+ page scientific report. Nothing comparable has occurred in the US.",
+      "reasoning": "Belgium demonstrates what happens when a military takes a UAP event seriously AND communicates openly. The Air Force scrambled F-16s, obtained radar locks, failed to intercept, and then held a press conference about it. Gen. De Brouwer presented radar data to the public. SOBEPS produced a rigorous scientific report with full military cooperation. This level of transparency is what the US congressional UAP caucus has been demanding and not receiving from the Pentagon. Belgium proves it's possible.",
+      "last_updated": "2026-05-09"
+    },
+    "source_ids": []
+  },
+  {
+    "id": "uruguay",
+    "name": "Uruguay",
+    "investigating_body": "CRIDOVNI (1979-present, Uruguayan Air Force)",
+    "disclosure_posture": "transparent",
+    "disclosure_timeline": [
+      { "year": 1979, "event": "CRIDOVNI established by presidential decree — one of the oldest continuously operating government UAP programs in the world", "evidence_quality": "documented" }
+    ],
+    "released_documents": [],
+    "key_voices": ["Col. Ariel Sanchez (CRIDOVNI)"],
+    "narrative_frame": "scientific",
+    "assessment": {
+      "summary": "First official UAP body in South America. Operating continuously for 45+ years. Investigators respond in uniform, interview witnesses, collect samples. Openly explores all hypotheses including extraterrestrial origin.",
+      "reasoning": "Uruguay's CRIDOVNI is remarkable for its longevity and institutional normalization. 45+ years of continuous operation by presidential decree, with Air Force personnel conducting investigations as part of their official duties. The program treats UAP investigation as routine government work rather than an embarrassment to be hidden. This normalization is what the US has not achieved.",
+      "last_updated": "2026-05-09"
+    },
+    "source_ids": []
+  },
+  {
+    "id": "united-states",
+    "name": "United States",
+    "investigating_body": "Project Sign (1947), Project Grudge (1949), Project Blue Book (1952-1969), AAWSAP/AATIP (2007-2012), UAPTF (2020), AARO (2022-present)",
+    "disclosure_posture": "reluctant",
+    "disclosure_timeline": [
+      { "year": 1947, "event": "Project Sign established after wave of sightings including Kenneth Arnold. Initial classified estimate concluded extraterrestrial origin — suppressed by leadership.", "evidence_quality": "documented" },
+      { "year": 1952, "event": "Project Blue Book replaces Grudge. Robertson Panel (CIA, 1953) recommends debunking and public ridicule strategy.", "evidence_quality": "documented" },
+      { "year": 1969, "event": "Blue Book closed after Condon Report. Institutional position: no defense threat, no further investigation needed.", "evidence_quality": "documented" },
+      { "year": 2007, "event": "AAWSAP established at DIA ($22M, managed by James Lacatski, contracted to Bigelow's BAASS). Classified.", "evidence_quality": "documented" },
+      { "year": 2017, "event": "NYT reveals AATIP. Pentagon forced to acknowledge program's existence.", "evidence_quality": "documented" },
+      { "year": 2020, "event": "UAP Task Force established after Senate Intelligence Committee pressure.", "evidence_quality": "documented" },
+      { "year": 2022, "event": "AARO (All-domain Anomaly Resolution Office) established. First director Sean Kirkpatrick later criticized the office's mandate.", "evidence_quality": "documented" },
+      { "year": 2023, "event": "David Grusch whistleblower testimony before House Oversight Committee. UAPDA legislation proposed but significantly watered down.", "evidence_quality": "documented" }
+    ],
+    "released_documents": [
+      { "title": "Project Blue Book files", "year": 1969, "description": "12,000+ cases investigated. 701 cases classified 'unidentified.' Released to National Archives." },
+      { "title": "Navy UAP videos (FLIR1, Gimbal, GoFast)", "year": 2020, "description": "Officially released after being leaked through TTSA/NYT. Pentagon confirmed authenticity." }
+    ],
+    "key_voices": ["luis-elizondo", "david-grusch", "christopher-mellon", "hal-puthoff", "james-lacatski"],
+    "narrative_frame": "threat",
+    "assessment": {
+      "summary": "The outlier. 75+ years of investigation paired with heavy classification, institutional denial, active debunking campaigns (Robertson Panel), and only reluctant disclosure under congressional pressure. Every other major investigating country has been more transparent.",
+      "reasoning": "The US pattern is unique in its combination of scale (the largest UAP investigation apparatus in history) and secrecy (the most aggressive classification and debunking regime). The Robertson Panel's 1953 recommendation of public ridicule as policy is documented and shaped decades of institutional culture. The 2017 AATIP revelation, the 2023 Grusch testimony, and the UAPDA legislation represent cracks in this posture — all forced by external pressure (journalists, whistleblowers, congressional allies), not voluntary transparency. Richard Doty's documented AFOSI disinformation operations prove the government has actively manipulated the narrative. The US is not the norm for government UAP investigation — it is the exception in its level of secrecy.",
+      "last_updated": "2026-05-09"
+    },
+    "source_ids": ["nyt-aatip-2017", "dod-ig-2023-109", "house-oversight-uap-2023"]
+  },
+  {
+    "id": "peru",
+    "name": "Peru",
+    "investigating_body": "OIFAA (Oficina de Investigación de Fenómenos Aéreos Anómalos, est. 1999, reactivated 2013, under FAP/DINAE)",
+    "disclosure_posture": "cooperative",
+    "disclosure_timeline": [
+      { "year": 1980, "event": "La Joya Air Base incident — FAP Commander Oscar Santa María Huertas scrambles Su-22 to intercept unknown object, fires 64 rounds of 30mm cannon with no effect, object displays anomalous flight characteristics", "evidence_quality": "documented" },
+      { "year": 1999, "event": "OIFAA established under the Peruvian Air Force to centralize UAP investigation", "evidence_quality": "documented" },
+      { "year": 2013, "event": "OIFAA reactivated under formal FAP directive with civilian researcher participation — structural transparency move most countries have not replicated", "evidence_quality": "documented" },
+      { "year": 2013, "event": "Commander Santa María testifies at Citizen Hearing on Disclosure in Washington, D.C., presenting the 1980 La Joya case internationally", "evidence_quality": "documented" }
+    ],
+    "released_documents": [
+      { "title": "La Joya Air Base encounter records", "year": 1980, "description": "FAP records of Su-22 intercept attempt — 64 rounds fired at unknown object with no effect. One of the best-documented military UAP engagements globally." }
+    ],
+    "key_voices": ["Commander Oscar Santa María Huertas (FAP pilot, 1980 encounter)", "Colonel Julio Chamorro (former OIFAA head)", "Anthony Choy (civilian consultant integrated into OIFAA)"],
+    "narrative_frame": "scientific",
+    "assessment": {
+      "summary": "Upper-tier Latin American transparency. The La Joya 1980 case sits alongside the Nimitz 2004 and Tehran 1976 encounters as one of the best-documented military UAP engagements globally. OIFAA's formal integration of civilian researchers into a military investigation body is structurally unique.",
+      "reasoning": "Peru's significance rests on two pillars: the La Joya case quality (trained fighter pilot, armed engagement, anomalous performance documented) and the OIFAA civilian integration model. Most countries keep UAP investigation either entirely military (US, UK historically) or entirely civilian-academic (France's GEIPAN). Peru's hybrid is distinctive. Peru participates in an informal Latin American cooperation network (Chile, Uruguay, Argentina) that treats UAP as shared aerospace safety concern rather than national security secret — a fundamentally different posture than the US classification-first approach. OIFAA's periods of dormancy highlight institutional fragility — the program exists because of individual champions rather than deep institutional commitment.",
+      "last_updated": "2026-05-09"
+    },
+    "source_ids": []
+  },
+  {
+    "id": "mexico",
+    "name": "Mexico",
+    "investigating_body": "No standing program. Mexican Air Force (FAM) and SEDENA involved operationally. Legislative hearings hosted in 2023 but no institutional follow-up.",
+    "disclosure_posture": "mixed",
+    "disclosure_timeline": [
+      { "year": 2004, "event": "Mexican Air Force C-26A on drug interdiction patrol detects ~11 luminous objects on FLIR and radar over Campeche coast. Objects visible only on sensors, not visually. Crew: Lt. German Marin Ramirez (pilot), Lt. Mario Adrian Vazquez Tellez (radar operator).", "evidence_quality": "documented" },
+      { "year": 2004, "event": "Defense Secretary General Clemente Vega Garcia authorizes release of FLIR footage — routed through journalist Jaime Maussan rather than official channels. Skeptical analysis by Captain Alejandro Franz proposed oil platform flares from Cantarell field as explanation.", "evidence_quality": "documented" },
+      { "year": 2023, "event": "September 12: Mexican congressional hearing (Camara de Diputados) organized by Congressman Sergio Gutierrez Luna (MORENA). Maussan presents alleged non-human bodies from Peru's Nazca region under oath. UNAM clarifies they only carbon-dated samples, did not endorse as non-human. Peruvian government condemns the presentation.", "evidence_quality": "mixed" },
+      { "year": 2023, "event": "November 7: Follow-up hearing in Mexican Senate. Ryan Graves participates remotely. No legislative action results from either hearing.", "evidence_quality": "mixed" }
+    ],
+    "released_documents": [
+      { "title": "2004 Campeche FLIR footage", "year": 2004, "description": "Official Mexican Air Force FLIR recording of ~11 unidentified objects detected during drug interdiction patrol. Released with SEDENA authorization. One of a small number of officially released military FLIR UAP recordings globally." }
+    ],
+    "key_voices": ["General Clemente Vega Garcia (authorized 2004 release)", "Jaime Maussan (TV journalist/ufologist — not a government official)", "Captain Alejandro Franz (skeptical aviation researcher)"],
+    "narrative_frame": "commercial",
+    "assessment": {
+      "summary": "One legitimate military case captured by a commercial promoter. The 2004 Campeche FLIR is a genuine officially-released military UAP recording. The 2023 congressional hearings are a case study in how commercial promotion captures government platforms when no institutional gatekeeping framework exists.",
+      "reasoning": "Mexico's UAP landscape splits cleanly into signal and noise. Signal: the 2004 case is real — military aircrew on official mission, objects on military sensors, footage officially released by a cabinet-level official. Even if the oil-platform explanation holds, the transparency was genuine. Noise: the 2023 hearings featured a television journalist with a documented history of debunked claims (including the 2015 'Roswell Slides' identified as a Native American child mummy) presenting disputed Peruvian specimens on a congressional platform. UNAM distanced itself, Peru's government condemned it, no Mexican agency endorsed the findings, no legislation followed. The contrast is instructive: in countries with standing UAP investigation programs (France, US post-AARO), institutional frameworks distinguish official findings from commercial claims. Mexico lacks that framework, so the commercial promoter fills the vacuum. Maussan is not equivalent to a government voice — the data must make this distinction explicit.",
+      "last_updated": "2026-05-09"
+    },
+    "source_ids": []
+  },
+  {
+    "id": "argentina",
+    "name": "Argentina",
+    "investigating_body": "CIAE (Centro de Identificacion Aeroespacial, est. 2019, Argentine Air Force) — successor to CEFAE (2011). Air Force files go back to 1968.",
+    "disclosure_posture": "cooperative",
+    "disclosure_timeline": [
+      { "year": 1962, "event": "Necochea/La Dulce case — truck driver pursued by object, physical trace evidence (heated metal wire). Argentine Navy later declassified documents.", "evidence_quality": "documented" },
+      { "year": 1963, "event": "Trancas incident (Oct 21) — mass-witness civilian encounter with physical trace evidence (calcium/potassium carbonate residue foreign to local soil). One of the best-documented civilian UAP cases in South America.", "evidence_quality": "documented" },
+      { "year": 1968, "event": "Air Force Aeronautical Intelligence Service begins formal UAP file-keeping. Standardized UFO reporting questionnaire adopted.", "evidence_quality": "documented" },
+      { "year": 1995, "event": "Bariloche case (July 31) — Aerolineas Argentinas pilot Jorge Polanco followed for 17 minutes by luminous object during landing approach, concurrent airport power outage and instrument anomalies. Defense Ministry later declassified documents.", "evidence_quality": "documented" },
+      { "year": 2011, "event": "CEFAE officially established under Argentine Air Force, modeled on France's GEIPAN.", "evidence_quality": "documented" },
+      { "year": 2019, "event": "CEFAE restructured into CIAE, broadening scope from UFO-specific to general aerospace identification. Director: Commodore Ruben Lianza.", "evidence_quality": "documented" }
+    ],
+    "released_documents": [
+      { "title": "Argentine Navy Necochea UFO documents", "year": 1962, "description": "Declassified case files from the La Dulce encounter with physical trace evidence." },
+      { "title": "Bariloche case documents", "year": 1995, "description": "Defense Ministry declassified documentation of 17-minute commercial aviation encounter." },
+      { "title": "CIAE Annual Reports", "year": 2015, "description": "Published continuously since 2015. ~33 cases per year (232 total 2015-2021). Cases classified Type A (conclusive explanation) or Type B (strong technical explanation). 98% resolution rate." }
+    ],
+    "key_voices": ["Commodore Ruben Lianza (CIAE director)", "Pilot Jorge Polanco (Bariloche 1995 witness)", "Rear Admiral Eladio Vazquez (1960s UFO acknowledgment)"],
+    "narrative_frame": "scientific",
+    "assessment": {
+      "summary": "Middle of the Latin American pack: more open than Brazil, less open than Uruguay or Chile. 55+ year institutional track record with a methodology that tilts toward identification/debunking — the most skeptically-oriented official program in Latin America. Three strong documentary pillars (Trancas 1963, Necochea 1962, Bariloche 1995).",
+      "reasoning": "Argentina's CIAE under Lianza is explicitly identification-focused with a 98% prosaic-explanation resolution rate. The 2% unresolved are described as 'not yet explained' rather than genuinely anomalous — a philosophical difference from Chile's willingness to conclude 'not made by man.' This raises the question of whether the program represents rigorous analysis or institutional reluctance to acknowledge anomalous findings. Uses France's GEIPAN as its methodological model, employs specialized French photo/video analysis software. Part of the informal Latin American cooperation network but has not signed formal data-sharing agreements like the Chile-Uruguay 2012 pact. No comprehensive public online database. Historical cases were not proactively declassified — some emerged through CEFORA civilian advocacy.",
+      "last_updated": "2026-05-09"
+    },
+    "source_ids": []
+  },
+  {
+    "id": "japan",
+    "name": "Japan",
+    "investigating_body": "No standing UAP office yet. JSDF reporting protocol established September 2020. 80+ member Parliamentary League for UAP Clarification founded June 2024. Proposed UAP office under Deputy Chief Cabinet Secretary for Crisis Management (March 2026, not yet established).",
+    "disclosure_posture": "cooperative",
+    "disclosure_timeline": [
+      { "year": 2007, "event": "Chief Cabinet Secretary Machimura: 'I definitely believe [UFOs] exist.' Defense Minister Ishiba: 'There are no grounds for us to deny there are unidentified flying objects and some life-form that control them.' Personal statements, not policy.", "evidence_quality": "documented" },
+      { "year": 2020, "event": "Defense Minister Taro Kono establishes first-ever JSDF UFO reporting protocol after discussing UAP with U.S. SecDef Esper in Guam. SDF members must record, photograph, and analyze all unidentified aerial objects.", "evidence_quality": "documented" },
+      { "year": 2023, "event": "AARO identifies western Japan as a global UAP 'hotspot' — largest concentration in their 1996-2023 dataset. Sightings clustered near Hiroshima and Nagasaki.", "evidence_quality": "documented" },
+      { "year": 2024, "event": "June 6: 80+ Diet members launch Parliamentary League for UAP Clarification. Chaired by former Defense Minister Yasukazu Hamada, secretary general Shinjiro Koizumi, former PM Shigeru Ishiba as adviser.", "evidence_quality": "documented" },
+      { "year": 2025, "event": "May: Parliamentary league delivers formal proposal to Defense Minister Nakatani. July: Genkai Nuclear Power Plant incident — three unidentified lights over nuclear facility, NRA walks back 'drone' designation. League holds closed-door hearings citing 'irreconcilable contradictions' in official records.", "evidence_quality": "documented" },
+      { "year": 2026, "event": "March: Parliamentary group proposes dedicated UAP office under Deputy Chief Cabinet Secretary for Crisis Management. 4th General Meeting convenes in Diet with Ishiba in attendance. May: Pentagon releases footage of UAP near Japan (football-shaped object, East China Sea, 2022).", "evidence_quality": "documented" }
+    ],
+    "released_documents": [],
+    "key_voices": ["Yasukazu Hamada (former Defense Minister, Diet UAP league chair)", "Shinjiro Koizumi (league secretary general)", "Shigeru Ishiba (former PM, league adviser)", "Taro Kono (former Defense Minister, established JSDF protocol)", "Gen Nakatani (current Defense Minister)"],
+    "narrative_frame": "threat",
+    "assessment": {
+      "summary": "Went from zero institutional engagement to an 80+ member parliamentary investigation group with prime ministerial involvement and a proposed crisis-management-level UAP office in six years (2020-2026). The acceleration is real but reactive — each Japanese step followed a U.S. action. Japan's strategic geography makes it essential to any serious Pacific UAP monitoring effort, but it is currently a consumer of U.S. UAP intelligence rather than an independent producer.",
+      "reasoning": "Japan's UAP silence is anomalous given its defense infrastructure: ~50,000 U.S. military personnel across Yokota, Kadena, Yokosuka, Misawa; one of the most sensor-rich, most-contested airspaces on earth (700+ annual scrambles against Chinese/Russian aircraft); advanced radar systems including AN/TPY-2 X-band. A country that scrambles fighters hundreds of times per year against identified threats had zero formal protocol for unidentified ones until 2020. The AARO hotspot designation embarrassed Japan into action. The Genkai nuclear plant incident (July 2025) may prove catalytic — the parliamentary league's 'irreconcilable contradictions' framing touches Japan's deepest post-Fukushima nerve. Not Five Eyes but Tier B 'focused cooperation' partner for SIGINT/cyber. Hamada's framing — 'extremely irresponsible to keep turning a blind eye' — signals deliberate stigma dismantlement from the top.",
+      "last_updated": "2026-05-09"
+    },
+    "source_ids": []
+  },
+  {
+    "id": "australia",
+    "name": "Australia",
+    "investigating_body": "No active program. RAAF handled UAP reports 1947-1996, then ceased. JIO Nuclear Branch head Harry Turner conducted classified assessment 1964-1971, concluded data suggested extraterrestrial origin — blocked by RAAF. DSTO/DST Group confirmed (November 2024) they 'are not performing UAP research.'",
+    "disclosure_posture": "reluctant",
+    "disclosure_timeline": [
+      { "year": 1954, "event": "Woomera weapons range: radar operators track circular object hovering above Canberra bomber test flight, object accelerates to ~3,600 mph before climbing into upper atmosphere and vanishing.", "evidence_quality": "documented" },
+      { "year": 1966, "event": "Westall school sighting, Melbourne: 200+ students and teachers observe silver disc descend into field. Military arrives, photos confiscated, teacher Andrew Greenwood threatened with job loss by Senior Air Force Officer if he spoke publicly.", "evidence_quality": "corroborated" },
+      { "year": 1969, "event": "JIO's Harry Turner memo proposes government investigation team with aircraft support. Backed by JIO Director Furlonger and multiple Chief Defence Scientists. Blocked by RAAF.", "evidence_quality": "documented" },
+      { "year": 1978, "event": "Frederick Valentich, 20-year-old pilot, disappears over Bass Strait. Reports object 'orbiting' above him, metallic surface and green light. Final transmission includes metallic scraping sounds. No wreckage found despite 1,000+ sq mile search.", "evidence_quality": "documented" },
+      { "year": 1996, "event": "RAAF formally ceases all UAP investigation, concluding 'no scientific or other compelling reason to continue devoting resources.'", "evidence_quality": "documented" },
+      { "year": 2011, "event": "FOI request reveals Defence cannot locate UFO files: 'the others had been destroyed.' Only one file located (Woomera report).", "evidence_quality": "documented" },
+      { "year": 2022, "event": "Air Marshal Chipman tells Senate Estimates he is 'not aware of any formal discussions' with the US on UAPs. FOI emails later prove this was false — US UAPTF confirmed 'Australia and Canada they will be here' for Five Eyes briefings.", "evidence_quality": "documented" },
+      { "year": 2023, "event": "Australian Defence attache attends AARO Five Eyes Forum at Pentagon. Defence initially denies attendance; reverses position in November 2024 Senate Estimates.", "evidence_quality": "documented" },
+      { "year": 2025, "event": "FOI release of emails exposes pattern: Air Marshal Chipman (now Vice Chief of Defence) denied UAP briefings twice while emails prove Australian participation. Canberra Times reports 'a second instance of Defence misleading senators.'", "evidence_quality": "documented" }
+    ],
+    "released_documents": [
+      { "title": "National Archives of Australia UAP holdings", "year": 1950, "description": "Over 10,000 files in 130+ folders covering 1950s-1980s. Major civilian exploration 2003-2008. Most RAAF operational files destroyed or lost per 2011 FOI." },
+      { "title": "Harry Turner JIO classified appreciation", "year": 1969, "description": "JIO Nuclear Branch head concluded RAAF data 'supported the view that certain unidentified craft had been observed behaving in ways that suggested a possible extraterrestrial origin.' Partially surfaced through researcher Bill Chalker." },
+      { "title": "Five Eyes UAP briefing correspondence", "year": 2025, "description": "FOI-released emails documenting Australian participation in Five Eyes UAP briefings that Defence had denied to senators." }
+    ],
+    "key_voices": ["Harry Turner (JIO Nuclear Branch head, 1964-1974)", "Air Marshal Robert Chipman (denied UAP briefings; now Vice Chief of Defence)", "Senator Peter Whish-Wilson (Greens, primary parliamentary questioner)", "Bill Chalker (researcher, first civilian access to RAAF files 1982)", "Ross Coulthart (Australian journalist, now NewsNation)"],
+    "narrative_frame": "controlled_disclosure",
+    "assessment": {
+      "summary": "The widest gap between intelligence capability and public UAP engagement of any Five Eyes member. Hosts Pine Gap (joint CIA/NSA/NRO facility), operates advanced sensor systems, participates in classified Five Eyes UAP collaboration — while maintaining public denial. The denial pattern is not ignorance but active management of the public record.",
+      "reasoning": "Australia's posture is best understood as deliberate suppression, not indifference. Air Marshal Chipman — now Vice Chief of Defence — twice denied UAP briefings to senators while FOI emails prove participation. Defence denied attending the 2023 Five Eyes UAP forum before admitting it. This is a Five Eyes partner that participates in classified UAP collaboration while maintaining public denial. The structural explanation: Australia's intelligence dependency on the US. Pine Gap is a US-hosted facility on Australian soil. Australia's signals intelligence comes through Five Eyes channels. Challenging the US narrative on UAP risks the intelligence-sharing relationship that underpins Australian national security. This makes Australia's silence structurally different from Belgium's transparency or France's openness — it may be the price of the alliance. Harry Turner's 1969-1971 work is the smoking gun: a JIO nuclear physicist, backed by the JIO Director and multiple Chief Defence Scientists, concluded the data suggested extraterrestrial origin and proposed an investigation team. The RAAF killed it. Most RAAF files were subsequently destroyed. The institutional pattern — investigate, conclude something anomalous, suppress, destroy records — has persisted for 50+ years.",
+      "last_updated": "2026-05-09"
+    },
+    "source_ids": []
+  }
+]

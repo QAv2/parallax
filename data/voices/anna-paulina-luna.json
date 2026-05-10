@@ -1,0 +1,50 @@
+{
+  "id": "anna-paulina-luna",
+  "name": "Anna Paulina Luna",
+  "aliases": "Rep. Luna",
+  "status": "active",
+  "bio": "Republican Representative for Florida's 13th district. Chairs the House Oversight Committee's Task Force on Declassification of Federal Secrets. Co-organized the July 2023 UAP hearing and organized subsequent hearings in November 2024 and September 2025. Demanded 46 UAP videos from the Pentagon with a deadline the DoD missed. One of the most aggressive congressional advocates for UAP transparency.",
+  "credentials": {
+    "academic": [],
+    "military": [],
+    "intelligence": [],
+    "private_sector": [],
+    "government": ["U.S. Representative, FL-13 (2023-present)", "Chair, Oversight Committee Task Force on Declassification of Federal Secrets", "UAP Caucus member"]
+  },
+  "ic_connection": {
+    "depth": "none_documented",
+    "evidence_basis": "Elected official with oversight authority, not IC affiliated. Her power comes from committee position and subpoena authority, not insider access.",
+    "agencies": []
+  },
+  "legitimacy_tier": "legislator",
+  "narrative_frames": ["whistleblower", "controlled_disclosure"],
+  "claims": [
+    {
+      "claim": "Organized multiple congressional UAP hearings and demanded 46 UAP videos from Pentagon",
+      "evidence_quality": "documented",
+      "evidence_detail": "Co-organized July 2023 hearing (Grusch/Fravor/Graves). Organized November 2024 hearing 'Exposing the Truth' and September 2025 hearing on transparency and whistleblower protection. March 2025 letter to Defense Secretary Hegseth demanding 46 UAP videos with April 14 deadline — Pentagon missed it.",
+      "source_ids": []
+    },
+    {
+      "claim": "Will 'address information of nonhuman origin'",
+      "evidence_quality": "testimony_only",
+      "evidence_detail": "Public statement suggesting she has received or expects to receive evidence of NHI. The statement's specificity is notable but no evidence has been produced publicly.",
+      "source_ids": []
+    }
+  ],
+  "financial_interests": {
+    "capture_level": "none",
+    "details": []
+  },
+  "campaign_funding": {
+    "defense_sector_total": "Not a leading industry donor (~$1.98M total raised 2024 cycle)",
+    "top_defense_donors": [],
+    "conflict_note": "FL-13 (Pinellas County) is not a major defense contractor hub. Low defense sector funding means low structural conflict of interest — she can push disclosure without threatening her donor base."
+  },
+  "assessment": {
+    "summary": "Most aggressive House advocate for UAP transparency. Chairs the declassification task force, organized multiple hearings, and directly confronted the Pentagon on video releases. Low defense sector funding means low conflict of interest.",
+    "reasoning": "Luna's position as declassification task force chair gives her institutional authority beyond individual advocacy. She has organized three UAP hearings and directly challenged the Pentagon with specific document demands — a level of operational pressure that most congressional advocates haven't matched. Her low defense sector funding is significant: she can push for disclosure without threatening her campaign finance. Her district is not a defense contractor hub. The question is whether her pressure will produce results or whether the Pentagon's institutional resistance (as demonstrated by missing her video deadline) will outlast congressional attention spans.",
+    "last_updated": "2026-05-09"
+  },
+  "source_ids": []
+}

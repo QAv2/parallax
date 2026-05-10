@@ -1,0 +1,158 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Voice",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "legitimacy_tier", "narrative_frames", "claims", "assessment"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "name": { "type": "string" },
+    "aliases": { "type": "string" },
+    "status": {
+      "type": "string",
+      "enum": ["active", "deceased", "retired", "unknown"]
+    },
+    "photo": { "type": "string" },
+    "bio": { "type": "string" },
+    "credentials": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "academic": { "type": "array", "items": { "type": "string" } },
+        "military": { "type": "array", "items": { "type": "string" } },
+        "intelligence": { "type": "array", "items": { "type": "string" } },
+        "private_sector": { "type": "array", "items": { "type": "string" } },
+        "government": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "ic_connection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["depth", "evidence_basis"],
+      "properties": {
+        "depth": {
+          "type": "string",
+          "enum": ["none_documented", "peripheral", "moderate", "deep", "active"]
+        },
+        "evidence_basis": { "type": "string" },
+        "agencies": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "legitimacy_tier": {
+      "type": "string",
+      "enum": [
+        "credentialed_insider",
+        "academic_researcher",
+        "journalist_investigator",
+        "whistleblower",
+        "experiencer",
+        "spiritual_authority",
+        "commercial_promoter",
+        "debunker",
+        "legislator",
+        "military_witness"
+      ]
+    },
+    "narrative_frames": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "threat", "consciousness", "scientific", "spiritual",
+          "whistleblower", "ancient", "breakaway", "debunk",
+          "controlled_disclosure", "spiritual_capture", "commercial"
+        ]
+      },
+      "minItems": 1
+    },
+    "claims": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/claim" }
+    },
+    "financial_interests": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "capture_level": {
+          "type": "string",
+          "enum": ["none", "low", "moderate", "high", "primary_business"]
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["type", "description"],
+            "properties": {
+              "type": {
+                "type": "string",
+                "enum": ["book", "speaking", "gaia_contract", "organization",
+                         "merch", "retreat", "subscription", "consulting", "other"]
+              },
+              "description": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "campaign_funding": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "defense_sector_total": { "type": "string" },
+        "top_defense_donors": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["name", "amount"],
+            "properties": {
+              "name": { "type": "string" },
+              "amount": { "type": "string" },
+              "cycle": { "type": "string" },
+              "notes": { "type": "string" }
+            }
+          }
+        },
+        "conflict_note": { "type": "string" }
+      }
+    },
+    "assessment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["summary", "reasoning"],
+      "properties": {
+        "summary": { "type": "string" },
+        "reasoning": { "type": "string" },
+        "last_updated": { "type": "string", "format": "date" }
+      }
+    },
+    "source_ids": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^[a-z0-9-]+$" }
+    }
+  },
+  "$defs": {
+    "claim": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["claim", "evidence_quality"],
+      "properties": {
+        "claim": { "type": "string" },
+        "evidence_quality": {
+          "type": "string",
+          "enum": ["documented", "corroborated", "testimony_only",
+                   "mixed", "debunked", "unfalsifiable"]
+        },
+        "evidence_detail": { "type": "string" },
+        "source_ids": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Connection",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "source_id", "source_type", "target_id", "target_type",
+               "relationship_type", "evidence_tier"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "source_id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "source_type": {
+      "type": "string",
+      "enum": ["voice", "program", "event", "country", "spiritual_domain", "narrative"]
+    },
+    "target_id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "target_type": {
+      "type": "string",
+      "enum": ["voice", "program", "event", "country", "spiritual_domain", "narrative"]
+    },
+    "relationship_type": {
+      "type": "string",
+      "enum": [
+        "colleague", "mentor", "protege", "adversary", "co_witness",
+        "co_author", "employs", "employed_by", "funds", "funded_by",
+        "promotes", "debunks", "investigated_by", "participant_in",
+        "originated_from", "manages", "testifies_about", "connected_to"
+      ]
+    },
+    "evidence_tier": {
+      "type": "string",
+      "enum": ["documented", "credible", "inference", "speculative"]
+    },
+    "description": { "type": "string" },
+    "year_start": { "type": ["integer", "null"] },
+    "year_end": { "type": ["integer", "null"] },
+    "source_ids": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}

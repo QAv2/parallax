@@ -1,0 +1,60 @@
+{
+  "id": "eric-davis",
+  "name": "Eric Davis",
+  "aliases": "Dr. Eric W. Davis",
+  "status": "active",
+  "bio": "Astrophysicist and research physicist. PhD Astrophysics, University of Arizona. Chief Science Officer at EarthTech International (2004-2019, with Hal Puthoff). Senior Scientist at The Aerospace Corporation (2019-2024, federally funded defense R&D). Authored AAWSAP Defense Intelligence Reference Documents including 'Traversable Wormholes, Stargates, and Negative Energy.' Part of the Puthoff-Davis-Green triangle of IC-connected UAP researchers. Testified before Congress May 2025.",
+  "credentials": {
+    "academic": ["PhD Astrophysics, University of Arizona (1991)", "BSc Physics & Mathematics, University of Arizona (1983)", "Adjunct Professor, Baylor University (Center for Astrophysics, Space Physics & Engineering Research)", "Fellow, British Interplanetary Society", "Associate Fellow, AIAA"],
+    "military": [],
+    "intelligence": ["DIA subcontractor via AAWSAP/BAASS (2008-2010) — authored 38 DIRDs", "Member, Association of Former Intelligence Officers"],
+    "private_sector": ["EarthTech International / Institute for Advanced Studies at Austin (2004-2019)", "The Aerospace Corporation, Senior Scientist (2019-2024)", "Cohere Technology Group, Chief Scientist (current)", "Warp Drive Metrics, CEO"],
+    "government": []
+  },
+  "ic_connection": {
+    "depth": "deep",
+    "evidence_basis": "DIA subcontractor via AAWSAP under contract HHM402-08-C-0072 — authored DIRDs that are publicly released. NIDS staff scientist (1996-2002) with Kit Green, Puthoff, Vallée, and John Alexander. Co-located with Puthoff at EarthTech for 15+ years. Subsequent employment at The Aerospace Corporation (FFRDC) continued defense-adjacent work. Testified before Congress May 2025. One of ~40 witnesses in Grusch's whistleblower complaint. Member of Association of Former Intelligence Officers.",
+    "agencies": ["DIA", "DoD (via Aerospace Corp)"]
+  },
+  "legitimacy_tier": "credentialed_insider",
+  "narrative_frames": ["scientific", "controlled_disclosure"],
+  "claims": [
+    {
+      "claim": "U.S. has recovered crashed UAP since the 1950s, materials sent to Wright-Patterson AFB",
+      "evidence_quality": "testimony_only",
+      "evidence_detail": "Testified to Congress (May 2025) under oath. Said of recovered material: 'we couldn't make it ourselves.' First-person testimony, no corroborating physical evidence publicly available.",
+      "source_ids": ["davis-congressional-2025"]
+    },
+    {
+      "claim": "Wilson-Davis memo documents a meeting with Admiral Wilson about a UAP reverse-engineering program blocked from oversight",
+      "evidence_quality": "mixed",
+      "evidence_detail": "15-page memo allegedly documenting October 16, 2002 meeting between Davis and Vice Admiral Thomas Wilson (former Deputy Director, DIA). Wilson publicly called the documents 'bogus' and denied the meeting. Davis has neither confirmed nor denied authorship. Memo entered into Congressional record (May 2022), lending procedural legitimacy without resolving authenticity. Status: high-profile, contested, officially unresolved.",
+      "source_ids": ["wilson-davis-memo"]
+    },
+    {
+      "claim": "Traversable wormholes are theoretically feasible within general relativity given exotic matter",
+      "evidence_quality": "mixed",
+      "evidence_detail": "DIRD paper argues theoretical feasibility. Legitimate theoretical physics but published as a government reference document, not a peer-reviewed journal paper. The physics is mainstream (Thorne-Morris wormholes); the implication that this relates to UAP propulsion is speculative.",
+      "source_ids": ["aawsap-dirds"]
+    },
+    {
+      "claim": "Multiple ET species types exist including 'grays,' 'Nordics,' and reptilian/insectoid beings",
+      "evidence_quality": "testimony_only",
+      "evidence_detail": "Referenced in congressional testimony (May 2025). No physical evidence or independent verification. Significant departure from his otherwise physics-based framing.",
+      "source_ids": ["davis-congressional-2025"]
+    }
+  ],
+  "financial_interests": {
+    "capture_level": "low",
+    "details": [
+      { "type": "consulting", "description": "EarthTech, Aerospace Corporation, Cohere Technology Group, Warp Drive Metrics — primary income from defense/aerospace consulting and research, not UAP-specific commercial ventures." },
+      { "type": "speaking", "description": "Conference appearances, Coast to Coast AM. No known equity in UAP commercial ventures." }
+    ]
+  },
+  "assessment": {
+    "summary": "Credentialed astrophysicist with documented DIA contractor role and deep IC connections through the Puthoff-Davis-Green network. The Wilson-Davis memo is the most contested document in UAP history — unresolved. His 2025 congressional testimony pushed further than his physics credentials support (species types).",
+    "reasoning": "Davis has genuine physics credentials (PhD, published, AIAA fellow) and documented government contractor work (AAWSAP DIRDs are publicly released). His position at The Aerospace Corporation (FFRDC) continued defense-adjacent access. The Puthoff-Davis-Green triangle represents the most persistent IC-connected research network in the UAP space — NIDS (1996), EarthTech (2004), AAWSAP (2008), and continuing. The Wilson-Davis memo is the key unresolved question: if authentic, it's the strongest documentary evidence of a concealed reverse-engineering program; if fabricated, it's sophisticated disinformation. Davis's refusal to confirm or deny is itself a data point. His 2025 congressional testimony about multiple species types represents a significant departure from his physics-based framing and pushes well beyond what his credentials support. Low financial capture — his income comes from defense research, not UAP entertainment.",
+    "last_updated": "2026-05-09"
+  },
+  "source_ids": ["aawsap-dirds", "wilson-davis-memo", "davis-congressional-2025"]
+}

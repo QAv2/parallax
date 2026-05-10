@@ -1,0 +1,69 @@
+{
+  "id": "steven-greer",
+  "name": "Steven Greer",
+  "aliases": "Dr. Steven Greer",
+  "status": "active",
+  "bio": "Emergency physician who founded CSETI (1990) and the Disclosure Project (1993). Organized the landmark 2001 National Press Club event featuring 20+ military and intelligence witnesses — the single largest organized presentation of credentialed UAP witnesses in history. Has since transitioned primarily into paid CE-5 expeditions, documentaries, and apps.",
+  "credentials": {
+    "academic": ["BS Biology, Appalachian State University (1982)", "MD, James H. Quillen College of Medicine, East Tennessee State University (1987)", "Lifetime member Alpha Omega Alpha medical honor society"],
+    "military": [],
+    "intelligence": [],
+    "private_sector": ["Chairman, Department of Emergency Medicine, Caldwell Memorial Hospital, NC"],
+    "government": []
+  },
+  "ic_connection": {
+    "depth": "peripheral",
+    "evidence_basis": "Claims to have briefed CIA Director James Woolsey (December 13, 1993) — this specific meeting is partially corroborated; Woolsey acknowledged a dinner conversation but downplayed it as informal, not a formal briefing. Claims briefings to senior Joint Chiefs staff and members of Congress (1997 onward) — referenced in Disclosure Project materials but most are self-reported only. Claims he was offered ~$2B to manage a USAP as a bribe, and that two associates were killed via induced cancer — all self-reported, no independent verification.",
+    "agencies": []
+  },
+  "legitimacy_tier": "commercial_promoter",
+  "narrative_frames": ["consciousness", "commercial", "spiritual"],
+  "claims": [
+    {
+      "claim": "2001 National Press Club event: 20+ military/intel witnesses testified publicly about UAP",
+      "evidence_quality": "documented",
+      "evidence_detail": "The event occurred, witnesses were real and credentialed, 250,000 simultaneous webcast viewers (record at the time). However, no congressional hearings or policy changes resulted. The event itself was historically significant and represents Greer's most legitimate contribution.",
+      "source_ids": ["npc-2001-disclosure"]
+    },
+    {
+      "claim": "CE-5 meditation protocols can summon UAP/ET contact",
+      "evidence_quality": "unfalsifiable",
+      "evidence_detail": "Evidence is anecdotal — participant testimonials and ambiguous lights in the sky. No controlled studies, no peer-reviewed validation. Structured in a group-belief environment conducive to confirmation bias.",
+      "source_ids": []
+    },
+    {
+      "claim": "All ET races are benevolent; hostile encounters are human false-flag operations",
+      "evidence_quality": "unfalsifiable",
+      "evidence_detail": "Doctrinal position that directly contradicts accounts from multiple military/IC witnesses (including some of his own 2001 NPC witnesses). Functions as an unfalsifiable anchor that insulates his framework from any contrary evidence.",
+      "source_ids": []
+    },
+    {
+      "claim": "Zero-point energy technology exists and has been suppressed for 100+ years",
+      "evidence_quality": "testimony_only",
+      "evidence_detail": "No working prototype ever demonstrated. Organization raised crowdfunding for energy research with no public deliverables.",
+      "source_ids": []
+    },
+    {
+      "claim": "Atacama humanoid specimen may be non-human ('Sirius' documentary, 2013)",
+      "evidence_quality": "debunked",
+      "evidence_detail": "Stanford's Dr. Garry Nolan conducted whole genome analysis — confirmed it was a human Chilean female with genetic mutations causing skeletal abnormalities. Greer initially presented it as potentially non-human, continued hedging after results rather than accepting them cleanly.",
+      "source_ids": ["nolan-atacama-2018"]
+    }
+  ],
+  "financial_interests": {
+    "capture_level": "high",
+    "details": [
+      { "type": "other", "description": "CE-5 app: $9.99 download (iOS/Android)." },
+      { "type": "retreat", "description": "CE-5 expeditions: $2,500-$3,500 per person for multi-night retreats (tuition only; lodging/food separate). Multiple events per year." },
+      { "type": "other", "description": "Documentaries: Sirius (2013), Unacknowledged (2017, Netflix), CE5 (2020), The Lost Century (2023), Battle for Disclosure (2024)." },
+      { "type": "book", "description": "Multiple books: Disclosure, Hidden Truth, Extraterrestrial Contact, Unacknowledged companion book." },
+      { "type": "speaking", "description": "Listed with professional booking agencies for paid conference appearances." }
+    ]
+  },
+  "assessment": {
+    "summary": "Trajectory case study: legitimate early credentials and a genuinely significant 2001 NPC event, followed by steady drift into commercial capture with diminishing evidence production and increasing doctrinal rigidity.",
+    "reasoning": "Greer's 2001 National Press Club event was a real contribution — 20+ credentialed military/intel witnesses testifying publicly. His medical degree is legitimate. But the trajectory since then tells the story: revenue streams multiplied (app, expeditions, documentaries, books) while evidence production stalled. CE-5 expeditions charge $2,500-$3,500/person for meditation under the sky. The Atacama specimen — his strongest physical evidence play — was debunked by Stanford genomic analysis. The 'all ETs are benevolent' doctrine functions as an unfalsifiable shield. He is increasingly isolated from the broader disclosure community: he was not involved in the 2017 AATIP/TTSA revelations or the 2023 Grusch testimony. The serious institutional disclosure pathway moved forward without him. Has publicly called other researchers 'grifters' while running his own commercial operation. The contradiction between his stated mission of free information and the paywalled access model is the clearest indicator of capture.",
+    "last_updated": "2026-05-09"
+  },
+  "source_ids": ["npc-2001-disclosure", "nolan-atacama-2018"]
+}

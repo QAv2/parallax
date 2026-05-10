@@ -1,0 +1,69 @@
+{
+  "id": "david-wilcock",
+  "name": "David Wilcock",
+  "aliases": "",
+  "status": "active",
+  "bio": "Self-described researcher, author, and lecturer who rose to prominence in the late 1990s through claims of being the reincarnation of Edgar Cayce. Pivoted to ancient civilizations, consciousness science, and secret space program narratives. One of the highest-profile figures in the New Age/alternative disclosure space through Gaia TV series, bestselling books, and prolific YouTube content.",
+  "credentials": {
+    "academic": ["BA Psychology, SUNY New Paltz (1995)"],
+    "military": [],
+    "intelligence": [],
+    "private_sector": [],
+    "government": []
+  },
+  "ic_connection": {
+    "depth": "none_documented",
+    "evidence_basis": "Claims anonymous insider sources ('Drake,' 'Daniel,' various unnamed whistleblowers) but has never produced a named, verifiable IC contact who has independently confirmed his claims. IC sourcing model is entirely trust-the-narrator — indistinguishable from fabrication without independent verification. Contrast with Elizondo (verifiable DoD career) or Mellon (verifiable OUSD(I) role).",
+    "agencies": []
+  },
+  "legitimacy_tier": "commercial_promoter",
+  "narrative_frames": ["spiritual_capture", "commercial", "ancient"],
+  "claims": [
+    {
+      "claim": "Is the reincarnation of Edgar Cayce",
+      "evidence_quality": "unfalsifiable",
+      "evidence_detail": "Based on claimed facial resemblance and dream journals. Not testable.",
+      "source_ids": []
+    },
+    {
+      "claim": "Source Field / torsion physics / DNA phantom effect represent real science",
+      "evidence_quality": "debunked",
+      "evidence_detail": "Misrepresents cited papers. 'Torsion field' physics rejected by mainstream physics. Gariaev DNA phantom effect never independently replicated. Published in 'Source Field Investigations' (2011).",
+      "source_ids": []
+    },
+    {
+      "claim": "Secret Space Program exists (via Corey Goode testimony)",
+      "evidence_quality": "testimony_only",
+      "evidence_detail": "Zero physical evidence. Dependent entirely on Goode's unverifiable accounts of Blue Avians, 20-and-back programs, etc. Wilcock amplified these claims on Gaia's Cosmic Disclosure.",
+      "source_ids": []
+    },
+    {
+      "claim": "Mass arrests / 'the Event' / Solar Flash predictions",
+      "evidence_quality": "debunked",
+      "evidence_detail": "Repeatedly predicted imminent mass arrests of 'cabal' figures between 2012-2020. None occurred. Goalposts moved each time. Pattern of failed predictions with no accountability.",
+      "source_ids": []
+    },
+    {
+      "claim": "Pineal gland activation / DNA upgrades / ancient builder race",
+      "evidence_quality": "unfalsifiable",
+      "evidence_detail": "Mixes real neuroscience vocabulary with unsubstantiated metaphysical claims. Structured to resist falsification.",
+      "source_ids": []
+    }
+  ],
+  "financial_interests": {
+    "capture_level": "high",
+    "details": [
+      { "type": "gaia_contract", "description": "Multi-year exclusive contract with Gaia TV (Cosmic Disclosure, Wisdom Teachings, other series). Likely largest single revenue stream during peak years (~2015-2020)." },
+      { "type": "book", "description": "Three NYT bestsellers via Dutton/Penguin: Source Field Investigations, Synchronicity Key, Ascension Mysteries." },
+      { "type": "retreat", "description": "Regular paid workshops and retreats at $200-500+/ticket." },
+      { "type": "subscription", "description": "Self-hosted paid content post-Gaia departure." },
+      { "type": "speaking", "description": "Regular speaker at Conscious Life Expo, Contact in the Desert, etc." }
+    ]
+  },
+  "assessment": {
+    "summary": "Spiritual capture archetype. No verified IC connections, no verified evidence for core claims, high commercial entanglement. Every major claim feeds a monetized content pipeline — the disclosure narrative is indistinguishable from the revenue model.",
+    "reasoning": "Wilcock has no scientific, military, or intelligence credentials. His BA in Psychology from SUNY New Paltz does not support the physics, biology, and archaeology claims he makes. His sources are anonymous and unverifiable. His predictions consistently fail with no accountability or retraction. The Corey Goode alliance (Cosmic Disclosure, ~2015-2018) is the clearest example of mutually reinforcing unfalsifiable testimony — each validated the other's claims with zero external evidence. Their split was financial/contractual (Goode sued Gaia), not epistemic — neither recanted the shared mythology. The entire output structure (Gaia contract, books, paid events, subscriptions) creates financial incentive to never retract or correct. He occupies the space where genuine public curiosity about consciousness and non-human intelligence gets captured into a subscription product. Useful in this database as a case study in how legitimate questions get monetized into unfalsifiable narrative ecosystems.",
+    "last_updated": "2026-05-09"
+  },
+  "source_ids": []
+}

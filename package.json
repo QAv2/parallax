@@ -1,0 +1,12 @@
+{
+  "name": "parallax",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "validate": "node scripts/validate.js",
+    "build": "node scripts/build-graph.js",
+    "prebuild": "npm run validate"
+  },
+  "license": "MIT"
+}

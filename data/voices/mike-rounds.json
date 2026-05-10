@@ -1,0 +1,56 @@
+{
+  "id": "mike-rounds",
+  "name": "Mike Rounds",
+  "aliases": "Sen. Rounds",
+  "status": "active",
+  "bio": "Republican Senator from South Dakota. Co-lead author of the UAP Disclosure Act alongside Chuck Schumer — the most ambitious UAP transparency legislation in U.S. history. Chairman of the SASC Subcommittee on Cybersecurity. Sits on both Senate Armed Services and Senate Select Committee on Intelligence (joined SSCI February 2023), giving him dual-pipeline access to both defense and IC classified UAP programs. Has received classified whistleblower testimony describing transmedium UAP capabilities. Former Governor of South Dakota (2003-2011). Lead Senate advocate for the B-21 Raider program at Ellsworth AFB. Has reintroduced the UAPDA across three consecutive NDAA cycles after being gutted each time.",
+  "credentials": {
+    "academic": ["B.S. Political Science, South Dakota State University (1977)"],
+    "military": [],
+    "intelligence": [],
+    "private_sector": ["Insurance and real estate executive (Fischer Rounds & Associates)"],
+    "government": ["U.S. Senator, South Dakota (2015-present)", "Senate Armed Services Committee — Chairman, Subcommittee on Cybersecurity", "Senate Select Committee on Intelligence (2023-present)", "Senate Appropriations Committee", "31st Governor of South Dakota (2003-2011)", "South Dakota State Senate Majority Leader (1995-2000)"]
+  },
+  "ic_connection": {
+    "depth": "none_documented",
+    "evidence_basis": "No IC career. Dual SASC + SSCI membership gives access to both defense and intelligence oversight pipelines for UAP — the same dual access as Gillibrand. Has received classified whistleblower testimony in closed settings about transmedium UAP. Has referenced seeing materials he 'cannot fully explain.'",
+    "agencies": []
+  },
+  "legitimacy_tier": "legislator",
+  "narrative_frames": ["controlled_disclosure", "whistleblower"],
+  "claims": [
+    {
+      "claim": "Co-authored and co-leads the UAP Disclosure Act across three consecutive NDAA cycles",
+      "evidence_quality": "documented",
+      "evidence_detail": "July 14, 2023: co-introduced UAPDA as SA 797 to FY2024 NDAA (with Schumer, Rubio, Gillibrand, Young, Heinrich). December 2023: after House conference stripped eminent domain and review board, conducted Senate floor colloquy with Schumer protesting the gutting. July 2024: resubmitted as SA 2610 for FY2025 NDAA ($20M authorized). Confirmed reintroduction for FY2027 cycle.",
+      "source_ids": []
+    },
+    {
+      "claim": "Received classified whistleblower testimony describing transmedium UAP",
+      "evidence_quality": "testimony_only",
+      "evidence_detail": "Has publicly stated that credible government whistleblowers provided classified testimony on transmedium UAP: 'It can be both underwater and in the air and can apparently move to very, very high altitudes in a very short period of time.' Described whistleblowers as 'brilliant individuals' who are 'not making this stuff up.'",
+      "source_ids": []
+    },
+    {
+      "claim": "Congressional oversight of UAP programs is failing",
+      "evidence_quality": "testimony_only",
+      "evidence_detail": "Public statements: 'We are lacking oversight opportunities, and we are not fulfilling our responsibilities.' Called the stripped UAPDA provisions — review board, eminent domain for recovered materials and biological remains — 'significant shortcomings.' On the general landscape: 'There are some things that we can't explain out there.'",
+      "source_ids": []
+    }
+  ],
+  "financial_interests": {
+    "capture_level": "none",
+    "details": []
+  },
+  "campaign_funding": {
+    "defense_sector_total": "Not precisely extracted (OpenSecrets paywall). PAC contributions are 47% of total receipts (~$1.76M of $3.77M in 2021-2026 cycle). Top industries skew insurance/real estate/banking consistent with pre-Senate career.",
+    "top_defense_donors": [],
+    "conflict_note": "Rounds is simultaneously the Senate's lead B-21 Raider advocate (securing $1.6B+ in Ellsworth AFB improvements, $2.3B+ in B-21 procurement for Northrop Grumman) and the Republican co-lead on legislation that could compel defense contractors to disclose UAP materials via eminent domain. This is a genuine conflict-of-interest surface. South Dakota is a small-state seat with modest fundraising — his defense sector exposure is likely lower than larger-state SASC members. No defense stock holdings in 2023 financial disclosure. His behavior to date suggests the disclosure commitment is real rather than captured: he has persisted through three consecutive NDAA cycles of having the UAPDA gutted."
+  },
+  "assessment": {
+    "summary": "One of the 3-4 most consequential pro-disclosure senators alongside Schumer, Gillibrand, and Rubio. The Republican half of the bipartisan Schumer-Rounds UAPDA axis — without his co-leadership, the legislation loses its bipartisan character and dies. Dual SASC + SSCI membership, classified whistleblower testimony, and three NDAA cycles of persistence signal genuine commitment.",
+    "reasoning": "Rounds' value is structural: the UAPDA cannot move without Republican co-leadership, and he has provided it across three consecutive NDAA cycles despite being gutted each time. This persistence is the strongest signal — he has not backed off when the political cost of reintroduction exceeds the press benefit. His dual SASC + SSCI seat gives unique leverage. He has publicly referenced classified whistleblower testimony about transmedium capabilities, going further than boilerplate 'we need transparency' language. He is not a UAP maximalist — explicitly states his support is 'driven by a desire for clarity, not by any evidence of a smoking gun' and acknowledges many sightings may be classified aircraft. This moderate framing makes him more durable politically. The Northrop Grumman/B-21 tension is real but has not visibly compromised his UAPDA advocacy. Named 6th most effective Senate member on defense/national security (March 2024).",
+    "last_updated": "2026-05-09"
+  },
+  "source_ids": []
+}

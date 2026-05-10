@@ -1,0 +1,55 @@
+{
+  "id": "richard-doty",
+  "name": "Richard Doty",
+  "aliases": "Rick Doty, Richard Charles Doty",
+  "status": "active",
+  "bio": "Former AFOSI (Air Force Office of Special Investigations) special agent who conducted documented disinformation operations against UFO researchers from Kirtland AFB, New Mexico. Admitted on camera (Mirage Men, 2013) to feeding fabricated material to civilian researchers to protect classified programs. Drove researcher Paul Bennewitz to mental breakdown through sustained psychological manipulation. The database's load-bearing entry — proof that IC disinformation operations in the UFO space are real, documented, and admitted.",
+  "credentials": {
+    "academic": [],
+    "military": ["U.S. Air Force, ~20 years service, retired Master Sergeant (October 1, 1988)", "Decertified as AFOSI agent July 1986 for misconduct during West Germany posting (unrelated to UFO operations)"],
+    "intelligence": ["Air Force Office of Special Investigations (AFOSI), District 17, Kirtland AFB, NM (May 1979-~1986)", "Intelligence training from AFOSI, DIA, and CIA courses"],
+    "private_sector": ["New Mexico State Police (post-military)"],
+    "government": []
+  },
+  "ic_connection": {
+    "depth": "deep",
+    "evidence_basis": "AFOSI is Air Force counterintelligence. Doty's assignment at Kirtland placed him adjacent to classified laser, stealth, nuclear, and advanced aerospace programs. His documented mission was to recruit UFO researchers as informants while feeding them fabricated material — textbook counterintelligence. Admitted on camera in Mirage Men (2013). The Bennewitz case is independently documented by multiple investigators.",
+    "agencies": ["AFOSI", "USAF"]
+  },
+  "legitimacy_tier": "credentialed_insider",
+  "narrative_frames": ["controlled_disclosure"],
+  "claims": [
+    {
+      "claim": "Conducted disinformation operations against UFO researcher Paul Bennewitz, deliberately driving him to mental breakdown",
+      "evidence_quality": "documented",
+      "evidence_detail": "Bennewitz intercepted classified AF electronic signals near Kirtland. Rather than tell him to stop, AFOSI tasked Doty to make Bennewitz believe in alien invasion. Doty fed fabricated documents, fake signals intelligence, and narratives about underground alien bases at Dulce, NM. Bennewitz became profoundly paranoid, was admitted to Anna Kaseman Hospital psychiatric unit (August 1988). Doty has admitted this. Multiple independent investigations corroborate.",
+      "source_ids": ["mirage-men-2013", "bennewitz-case-docs"]
+    },
+    {
+      "claim": "Showed filmmaker Linda Moulton Howe fabricated classified documents about alien contact to derail her HBO documentary",
+      "evidence_quality": "corroborated",
+      "evidence_detail": "Documented in Mirage Men. Doty promised UFO footage and alien interview that never materialized. Operation designed to discredit Howe's work. Both Doty and Howe have discussed this publicly.",
+      "source_ids": ["mirage-men-2013"]
+    },
+    {
+      "claim": "Involved in creation or distribution of the MJ-12 (Majestic 12) documents",
+      "evidence_quality": "corroborated",
+      "evidence_detail": "FBI formally declared MJ-12 documents 'completely bogus.' Doty is implicated in their creation or distribution. The documents consumed decades of UFO research energy chasing fabricated leads — which was the point.",
+      "source_ids": ["mirage-men-2013"]
+    }
+  ],
+  "financial_interests": {
+    "capture_level": "low",
+    "details": [
+      { "type": "book", "description": "Co-authored 'Exempt from Disclosure' with Robert Collins." },
+      { "type": "speaking", "description": "Appeared at Real Disclosure Conference 2025. Conference circuit speaker." },
+      { "type": "other", "description": "Appeared on Ancient Aliens (2024-2025). Film/TV projects in production." }
+    ]
+  },
+  "assessment": {
+    "summary": "The database's load-bearing entry. A documented, admitted IC disinformation agent who proves that U.S. military counterintelligence actively runs operations to shape, poison, and control the UFO narrative. Every other voice in this database must be read with Doty as background radiation.",
+    "reasoning": "Doty is not speculation — he is proof on the record. The Bennewitz case is independently documented and admitted: a U.S. intelligence agency deliberately drove an American citizen insane to protect classified programs. His methods — fabricated documents, controlled leaks, narrative seeding, psychological manipulation — are the exact template to watch for when evaluating any IC-adjacent figure who enters the disclosure space with convenient access and compelling stories. His current reinvention as a 'whistleblower' and disclosure advocate is itself a data point: the same methods of narrative control (authority, insider access, compelling stories) now deployed with reversed polarity. The question for every other voice is not whether IC manipulation of the UFO narrative happens — Doty proves it does — but whether it is happening to them or through them.",
+    "last_updated": "2026-05-09"
+  },
+  "source_ids": ["mirage-men-2013", "bennewitz-case-docs"]
+}

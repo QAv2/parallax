@@ -1,0 +1,54 @@
+{
+  "id": "ryan-graves",
+  "name": "Ryan Graves",
+  "aliases": "Lieutenant Ryan Graves",
+  "status": "active",
+  "bio": "Retired Navy Lieutenant and F/A-18F pilot who was the first active-duty pilot to go public about routine UAP encounters. His squadron (VFA-11 'Red Rippers') encountered UAP on a near-daily basis over months during 2014-2015 East Coast training operations. Founded Americans for Safe Aerospace (ASA), a pilot-led nonprofit providing confidential UAP reporting. Testified before Congress July 2023.",
+  "credentials": {
+    "academic": ["BS Mechanical/Aerospace Engineering, Worcester Polytechnic Institute (2008)"],
+    "military": ["U.S. Navy Lieutenant (O-3)", "F/A-18F Super Hornet pilot, VFA-11 'Red Rippers,' NAS Oceana", "2,000+ flight hours, primarily fighter aircraft", "Top Hook distinction at Wings of Gold"],
+    "intelligence": [],
+    "private_sector": ["Executive Director, Americans for Safe Aerospace (nonprofit)", "First chair, AIAA UAP Integration Committee"],
+    "government": []
+  },
+  "ic_connection": {
+    "depth": "none_documented",
+    "evidence_basis": "No intelligence community affiliations. Witness and advocate for flight safety reporting, not an insider.",
+    "agencies": []
+  },
+  "legitimacy_tier": "military_witness",
+  "narrative_frames": ["threat", "whistleblower"],
+  "claims": [
+    {
+      "claim": "VFA-11 pilots encountered UAP on near-daily basis over months during 2014-2015 East Coast training operations with USS Theodore Roosevelt",
+      "evidence_quality": "corroborated",
+      "evidence_detail": "Multiple pilot reports from the squadron. Radar returns from upgraded APG-79 AESA systems (the upgrade is what first made the objects visible). The 'Gimbal' and 'GoFast' FLIR videos were captured during this period and declassified by DoD. Daily frequency over months establishes a pattern, not an anomaly.",
+      "source_ids": ["dod-video-authentication", "house-oversight-uap-2023"]
+    },
+    {
+      "claim": "Pilots observed a 'dark gray or black cube inside a clear sphere' at altitude, requiring evasive action",
+      "evidence_quality": "testimony_only",
+      "evidence_detail": "Visual description from two VFA-11 pilots. No sensor data captured for this specific object. Estimated 5-15 feet in diameter. The near-miss in active military airspace is the flight safety case.",
+      "source_ids": ["house-oversight-uap-2023"]
+    },
+    {
+      "claim": "UAP stigma in military reporting is a direct threat to aircrew safety",
+      "evidence_quality": "corroborated",
+      "evidence_detail": "Corroborated by multiple pilots through ASA's confidential reporting channel. The stigma argument reframes UAP from exotic mystery to operational hazard — objects in controlled airspace with no transponders and no coordination.",
+      "source_ids": ["house-oversight-uap-2023"]
+    }
+  ],
+  "financial_interests": {
+    "capture_level": "low",
+    "details": [
+      { "type": "organization", "description": "Americans for Safe Aerospace — pilot-led 501(c)(3) nonprofit for confidential UAP reporting. Not a commercial venture." },
+      { "type": "speaking", "description": "Speaking engagements and media appearances." }
+    ]
+  },
+  "assessment": {
+    "summary": "Represents the pattern case — not a single dramatic event but sustained, routine contact over months in controlled airspace. His aerospace engineering degree provides technical grounding. ASA provides an institutional channel for pilot reporting that didn't exist before.",
+    "reasoning": "Graves reframes UAP from rare anomaly to persistent operational hazard. Daily encounters over months by multiple pilots in a fighter squadron is a fundamentally different evidence profile than a single dramatic sighting. The Gimbal and GoFast videos came from this period. His engineering background means his performance descriptions carry technical weight. ASA fills a genuine institutional gap — no confidential reporting channel for pilots existed before it. His AIAA committee chair position brings UAP into mainstream aerospace professional discourse. Low financial capture — ASA is a nonprofit, not a commercial venture. He does not make claims about programs, crash retrievals, or government secrets. He reports what his squadron experienced and advocates for the reporting infrastructure to handle it.",
+    "last_updated": "2026-05-09"
+  },
+  "source_ids": ["dod-video-authentication", "house-oversight-uap-2023"]
+}

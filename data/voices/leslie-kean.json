@@ -1,0 +1,48 @@
+{
+  "id": "leslie-kean",
+  "name": "Leslie Kean",
+  "aliases": "",
+  "status": "active",
+  "bio": "Investigative journalist who co-authored the two most consequential UAP stories in modern history: the December 2017 New York Times AATIP revelation (with Cooper and Blumenthal) and the June 2023 Debrief article that brought David Grusch's whistleblower claims public (with Blumenthal). Author of 'UFOs: Generals, Pilots, and Government Officials Go on the Record' (2010), which built the credibility foundation for the 2017 story.",
+  "credentials": {
+    "academic": [],
+    "military": [],
+    "intelligence": [],
+    "private_sector": ["Freelance investigative journalist — Boston Globe, New York Times, The Debrief", "Author, 'UFOs: Generals, Pilots, and Government Officials Go on the Record' (2010, Crown/Harmony)", "Earlier career: investigative reporting on Burma and human rights"],
+    "government": []
+  },
+  "ic_connection": {
+    "depth": "peripheral",
+    "evidence_basis": "Not IC. No government or military service. Functions as primary conduit between IC whistleblowers and the public — Elizondo's AATIP story and Grusch's ICIG-validated claims both reached the public through her. Deep sourcing network in defense and intelligence circles, built through years of trust-building. She operates from the journalist's side, but when the IC needs credible civilian disclosure, it goes through Kean.",
+    "agencies": []
+  },
+  "legitimacy_tier": "journalist_investigator",
+  "narrative_frames": ["whistleblower", "scientific"],
+  "claims": [
+    {
+      "claim": "Pentagon ran a $22M UAP investigation program (AATIP) from 2007-2012",
+      "evidence_quality": "documented",
+      "evidence_detail": "Co-authored the NYT story that revealed AATIP. Subsequently confirmed by DoD, congressional records, and IG report. The single most consequential UAP news event in decades.",
+      "source_ids": ["nyt-aatip-2017"]
+    },
+    {
+      "claim": "David Grusch's whistleblower complaint about crash retrieval programs met ICIG 'credible and urgent' threshold",
+      "evidence_quality": "documented",
+      "evidence_detail": "Co-authored The Debrief story identifying Grusch. The ICIG determination was subsequently confirmed by congressional offices. Kean and Blumenthal verified Grusch's credentials and ICIG finding before publication.",
+      "source_ids": ["debrief-grusch-2023", "icig-determination-2022"]
+    }
+  ],
+  "financial_interests": {
+    "capture_level": "low",
+    "details": [
+      { "type": "book", "description": "'UFOs' (2010) — commercial publication via Crown/Harmony. Predated AATIP story by 7 years." },
+      { "type": "other", "description": "Freelance journalism income. No defense contracts, consulting firms, or podcast empire." }
+    ]
+  },
+  "assessment": {
+    "summary": "The most consequential journalist in UAP disclosure. Her two stories (NYT 2017, Debrief 2023) changed the trajectory of public discourse and congressional action. The open question: is she a genuine investigative journalist or the preferred channel for managed IC disclosure? Both readings are compatible — they are the same reading at different altitudes.",
+    "reasoning": "Kean's 2010 book built credibility by focusing on credentialed military/government witnesses rather than abductees or contactees — a deliberate editorial choice that positioned her as the serious journalist when AATIP sources needed an outlet. The NYT 2017 story and Debrief 2023 story are the two hinges on which modern UAP disclosure turns. Her sourcing pattern is notable: IC-adjacent figures come to her, not vice versa. This could reflect earned trust (she protects sources and publishes responsibly) or managed selection (the IC chose her as a reliable conduit). These are not mutually exclusive — earned trust and managed utility coexist. Low financial capture. Avoids speculation beyond what sources provide. Does not operate in the spiritual, consciousness, or commercial frames. Her limitation is the same as her strength: she reports what credentialed sources tell her, which means her work is only as independent as those sources' motivations.",
+    "last_updated": "2026-05-09"
+  },
+  "source_ids": ["nyt-aatip-2017", "debrief-grusch-2023", "icig-determination-2022", "kean-ufos-2010"]
+}

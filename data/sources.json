@@ -1,0 +1,290 @@
+[
+  {
+    "id": "nyt-aatip-2017",
+    "title": "Glowing Auras and Black Money: The Pentagon's Mysterious U.F.O. Program",
+    "source_type": "journalism",
+    "author": "Helene Cooper, Ralph Blumenthal, Leslie Kean",
+    "year": 2017,
+    "reliability_note": "New York Times front-page investigation that broke the AATIP story. Confirmed by subsequent DoD statements and IG report."
+  },
+  {
+    "id": "dod-ig-2023-109",
+    "title": "DoD Inspector General Report DODIG-2023-109: Evaluation of DoD's Actions Regarding UAP",
+    "source_type": "government",
+    "author": "DoD Inspector General",
+    "year": 2023,
+    "reliability_note": "Official IG evaluation. Confirmed AATIP existence and Elizondo's involvement. Primary authoritative source on AATIP's institutional reality."
+  },
+  {
+    "id": "reid-letters",
+    "title": "Senator Harry Reid public letters and statements regarding AATIP",
+    "source_type": "government",
+    "author": "Harry Reid",
+    "year": 2019,
+    "reliability_note": "Former Senate Majority Leader. Authored the earmark that funded AATIP. Corroborated Elizondo's role publicly before Reid's death in 2021."
+  },
+  {
+    "id": "ttsa-sec-filings",
+    "title": "To The Stars Academy SEC Form 1-A filings",
+    "source_type": "government",
+    "author": "TTSA / SEC",
+    "year": 2017,
+    "reliability_note": "Public financial disclosures. Document Elizondo, Mellon, Puthoff roles and TTSA capitalization."
+  },
+  {
+    "id": "elizondo-imminent-2024",
+    "title": "Imminent: Inside the Pentagon's Hunt for UFOs",
+    "source_type": "book",
+    "author": "Luis Elizondo",
+    "year": 2024,
+    "reliability_note": "Commercial memoir. Claims went through DoD pre-publication review (DOPSR). Self-reported content — treat as testimony, not independent evidence."
+  },
+  {
+    "id": "dod-video-authentication",
+    "title": "DoD authentication of Navy UAP videos (FLIR1, Gimbal, GoFast)",
+    "source_type": "government",
+    "author": "Department of Defense",
+    "year": 2020,
+    "reliability_note": "Pentagon confirmed videos are authentic unclassified Navy footage. Does not confirm non-human origin — only that the footage is genuine and depicts unidentified phenomena."
+  },
+  {
+    "id": "house-oversight-uap-2023",
+    "title": "House Oversight Committee UAP Hearing, July 26, 2023",
+    "source_type": "congressional",
+    "author": "House Oversight Committee",
+    "year": 2023,
+    "reliability_note": "Sworn congressional testimony by Grusch, Graves, and Fravor. Testimony under oath carries perjury risk but is not independently verified physical evidence."
+  },
+  {
+    "id": "debrief-grusch-2023",
+    "title": "Intelligence Officials Say U.S. Has Retrieved Craft of Non-Human Origin",
+    "source_type": "journalism",
+    "author": "Leslie Kean, Ralph Blumenthal",
+    "year": 2023,
+    "reliability_note": "The Debrief article that first publicly identified Grusch. Authors are the same journalists who broke the 2017 AATIP story."
+  },
+  {
+    "id": "icig-determination-2022",
+    "title": "ICIG determination that Grusch complaint is 'credible and urgent'",
+    "source_type": "government",
+    "author": "Thomas Monheim, ICIG",
+    "year": 2022,
+    "reliability_note": "Confirmed by congressional offices. Means the IG found sufficient basis to take the complaint seriously. NOT a determination that underlying claims are true."
+  },
+  {
+    "id": "uapda-schumer-2023",
+    "title": "Unidentified Anomalous Phenomena Disclosure Act (Schumer-Rounds amendment)",
+    "source_type": "congressional",
+    "author": "Sen. Chuck Schumer, Sen. Mike Rounds",
+    "year": 2023,
+    "reliability_note": "Bipartisan legislation referencing 'non-human intelligence' and 'legacy programs.' Significantly watered down in final NDAA. Legislative language suggests congressional awareness of Grusch-type claims."
+  },
+  {
+    "id": "cia-puthoff-bio-foia",
+    "title": "CIA FOIA Biography: Harold E. Puthoff (CIA-RDP96-00788R001200300004-3)",
+    "source_type": "foia",
+    "author": "CIA",
+    "year": null,
+    "reliability_note": "Declassified CIA document confirming Puthoff's Naval Intelligence officer background and NSA assignment. Primary source for IC credentials."
+  },
+  {
+    "id": "cia-stargate-foia",
+    "title": "CIA Stargate Program FOIA Collection (12,000+ documents)",
+    "source_type": "foia",
+    "author": "CIA",
+    "year": 2017,
+    "reliability_note": "Declassified in bulk. Confirms SRI remote viewing program, Puthoff's directorship, CIA funding, and operational tasking."
+  },
+  {
+    "id": "air-review-1995",
+    "title": "American Institutes for Research Evaluation of Remote Viewing Program (1995)",
+    "source_type": "government",
+    "author": "American Institutes for Research (commissioned by CIA)",
+    "year": 1995,
+    "reliability_note": "Final evaluation that led to program termination. Concluded remote viewing was 'not reliable enough for intelligence operations.'"
+  },
+  {
+    "id": "aawsap-dirds",
+    "title": "AAWSAP Defense Intelligence Reference Documents (DIRDs)",
+    "source_type": "foia",
+    "author": "Various (including Eric Davis, Hal Puthoff)",
+    "year": 2009,
+    "reliability_note": "Technical papers produced under DIA AAWSAP contract. Publicly released via FOIA. Document Puthoff and Davis as contributors."
+  },
+  {
+    "id": "earthtech-pubs",
+    "title": "EarthTech International publications (Puthoff zero-point energy papers)",
+    "source_type": "academic",
+    "author": "Harold E. Puthoff",
+    "year": null,
+    "reliability_note": "Peer-reviewed physics publications. Theoretical work on zero-point energy. Mainstream physics community does not accept practical extraction claims."
+  },
+  {
+    "id": "aaro-metamaterials-2024",
+    "title": "AARO Metamaterials Testing Results (Oak Ridge National Lab)",
+    "source_type": "government",
+    "author": "AARO / Oak Ridge National Lab",
+    "year": 2024,
+    "reliability_note": "Testing of TTSA's Mg-Zn-Bi metamaterial sample. Concluded terrestrial origin, no anomalous waveguide properties. Effectively debunked TTSA's strongest physical evidence claim."
+  },
+  {
+    "id": "skinwalkers-pentagon-2021",
+    "title": "Skinwalkers at the Pentagon",
+    "source_type": "book",
+    "author": "James Lacatski, Colm Kelleher, George Knapp",
+    "year": 2021,
+    "reliability_note": "Co-authored by AAWSAP program manager Lacatski. Documents Green/Davis/Puthoff advisory roles. Semi-official account of AAWSAP. Treat as insider perspective, not independent verification."
+  },
+  {
+    "id": "npc-2001-disclosure",
+    "title": "Disclosure Project National Press Club Event, May 9, 2001",
+    "source_type": "testimony",
+    "author": "Steven Greer / Disclosure Project",
+    "year": 2001,
+    "reliability_note": "20+ military/FAA/intel witnesses testified publicly. Event occurred and witnesses were credentialed. No congressional hearings resulted. Historically significant as the largest organized UAP witness presentation."
+  },
+  {
+    "id": "nolan-atacama-2018",
+    "title": "Whole-genome sequencing of the Atacama skeleton (Genome Research)",
+    "source_type": "academic",
+    "author": "Bhatt et al. (including Garry Nolan)",
+    "year": 2018,
+    "reliability_note": "Peer-reviewed Stanford genomic analysis. Concluded specimen was a human Chilean female with genetic mutations causing skeletal abnormalities. Published in Genome Research."
+  },
+  {
+    "id": "mellon-blog",
+    "title": "Christopher Mellon personal blog (christophermellon.net)",
+    "source_type": "other",
+    "author": "Christopher Mellon",
+    "year": null,
+    "reliability_note": "First-person account from a former DASD. Treat as credentialed insider perspective, not independent journalism."
+  },
+  {
+    "id": "vallee-passport-magonia",
+    "title": "Passport to Magonia: From Folklore to Flying Saucers",
+    "source_type": "book",
+    "author": "Jacques Vallée",
+    "year": 1969,
+    "reliability_note": "Foundational text proposing the interdimensional hypothesis. Pattern analysis across hundreds of cases. Academic rigor unusual for the field."
+  },
+  {
+    "id": "vallee-dimensions",
+    "title": "Dimensions: A Casebook of Alien Contact",
+    "source_type": "book",
+    "author": "Jacques Vallée",
+    "year": 1988,
+    "reliability_note": "Expanded articulation of the control system / interdimensional hypothesis."
+  },
+  {
+    "id": "vallee-forbidden-science",
+    "title": "Forbidden Science (4-volume journal series)",
+    "source_type": "book",
+    "author": "Jacques Vallée",
+    "year": 1992,
+    "reliability_note": "Contemporaneous journal entries documenting Vallée's government interactions over decades. Primary-source quality — written in real time, not retrospectively."
+  },
+  {
+    "id": "nolan-vallee-pas-2022",
+    "title": "Improved Instrumental Techniques for UFO Materials Analysis (Progress in Aerospace Sciences)",
+    "source_type": "academic",
+    "author": "Garry Nolan, Jacques Vallée",
+    "year": 2022,
+    "reliability_note": "Peer-reviewed. Isotopic analysis of claimed UFO-related material samples. Published in Progress in Aerospace Sciences."
+  },
+  {
+    "id": "knapp-klas-1989",
+    "title": "George Knapp KLAS-TV reporting on Bob Lazar and Area 51",
+    "source_type": "journalism",
+    "author": "George Knapp",
+    "year": 1989,
+    "reliability_note": "Original broadcast that brought Lazar's claims public. Emmy-award winning journalist. The report that established Area 51 in public consciousness."
+  },
+  {
+    "id": "corbell-lazar-doc-2018",
+    "title": "Bob Lazar: Area 51 & Flying Saucers (documentary)",
+    "source_type": "documentary",
+    "author": "Jeremy Corbell",
+    "year": 2018,
+    "reliability_note": "Documentary presenting Lazar's account. Advocacy filmmaking, not investigative journalism. Renewed public interest via Netflix distribution and Joe Rogan appearance."
+  },
+  {
+    "id": "friedman-lazar-investigation",
+    "title": "Stanton Friedman investigation of Bob Lazar's credentials",
+    "source_type": "other",
+    "author": "Stanton Friedman",
+    "year": 1990,
+    "reliability_note": "Nuclear physicist Friedman conducted extensive checks of Lazar's claimed MIT and Caltech degrees. Found no records at either institution."
+  },
+  {
+    "id": "podesta-emails-delonge",
+    "title": "WikiLeaks Podesta Emails — Tom DeLonge correspondence",
+    "source_type": "leaked",
+    "author": "Tom DeLonge / John Podesta",
+    "year": 2016,
+    "reliability_note": "Leaked primary source material. Emails reference Major General McCasland assembling DeLonge's advisory team and Skunk Works executive Rob Weiss engaged. Authenticity confirmed by WikiLeaks provenance."
+  },
+  {
+    "id": "mirage-men-2013",
+    "title": "Mirage Men (documentary)",
+    "source_type": "documentary",
+    "author": "Mark Pilkington, John Lundberg, Roland Denning, Kypros Kyprianou",
+    "year": 2013,
+    "reliability_note": "Documentary in which Richard Doty confesses on camera to AFOSI disinformation operations against civilian UFO researchers. Primary source for the Bennewitz, Howe, and MJ-12 operations."
+  },
+  {
+    "id": "bennewitz-case-docs",
+    "title": "Paul Bennewitz case documentation",
+    "source_type": "other",
+    "author": "Various investigators",
+    "year": null,
+    "reliability_note": "Multiple independent investigations corroborate the AFOSI disinformation campaign against Paul Bennewitz. Documented hospitalization at Anna Kaseman Hospital (August 1988)."
+  },
+  {
+    "id": "west-gofast-analysis",
+    "title": "Mick West GoFast video trigonometric analysis (Metabunk)",
+    "source_type": "other",
+    "author": "Mick West",
+    "year": 2018,
+    "reliability_note": "Open-source trigonometric analysis showing GoFast object at ~13,000 ft, ~45 mph. AARO's official 2024 analysis independently confirmed the same conclusion."
+  },
+  {
+    "id": "west-gimbal-analysis",
+    "title": "Mick West Gimbal video rotation analysis (Metabunk)",
+    "source_type": "other",
+    "author": "Mick West",
+    "year": 2018,
+    "reliability_note": "Hypothesis that Gimbal rotation is ATFLIR pod glare artifact. Geometrically plausible but actively disputed. Not conclusively demonstrated."
+  },
+  {
+    "id": "kean-ufos-2010",
+    "title": "UFOs: Generals, Pilots, and Government Officials Go on the Record",
+    "source_type": "book",
+    "author": "Leslie Kean",
+    "year": 2010,
+    "reliability_note": "Built credibility by focusing on credentialed military/government witnesses. Predated the 2017 AATIP revelation by 7 years. Positioned Kean as the serious journalist in the field."
+  },
+  {
+    "id": "wilson-davis-memo",
+    "title": "Wilson-Davis Notes (alleged 2002 meeting memorandum)",
+    "source_type": "leaked",
+    "author": "Attributed to Eric Davis",
+    "year": 2002,
+    "reliability_note": "15-page memo allegedly documenting meeting between Eric Davis and Vice Admiral Thomas Wilson about a UAP reverse-engineering program. Wilson calls it 'bogus.' Davis neither confirms nor denies. Entered into Congressional record May 2022. Status: unresolved — the most contested document in UAP history."
+  },
+  {
+    "id": "davis-congressional-2025",
+    "title": "Eric Davis Congressional Testimony, May 1, 2025",
+    "source_type": "congressional",
+    "author": "Eric Davis",
+    "year": 2025,
+    "reliability_note": "Sworn testimony. Davis stated U.S. has recovered crashed UAP since 1950s and referenced multiple species types. Testimony under oath but no corroborating physical evidence made public."
+  },
+  {
+    "id": "lacatski-future-visions-2026",
+    "title": "Inside the U.S. Government Covert UFO Program: Future Visions",
+    "source_type": "book",
+    "author": "James Lacatski",
+    "year": 2026,
+    "reliability_note": "DoD-cleared for release. Second book by the AAWSAP program manager. Contains on-record craft confirmation. DoD clearance means it doesn't reveal classified info — it does not validate the claims."
+  }
+]

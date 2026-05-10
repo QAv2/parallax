@@ -1,0 +1,56 @@
+{
+  "id": "robert-garcia",
+  "name": "Robert Garcia",
+  "aliases": "Rep. Garcia",
+  "status": "active",
+  "bio": "Democratic Representative for California's 42nd district (Long Beach). Ranking Member of House Oversight and Government Reform Committee — the most important Democratic committee position for UAP oversight in the House. Former Ranking Member of the Task Force on Declassification of Federal Secrets. Co-organized the July 2023 and November 2024 UAP hearings as ranking member. Authored the Safe Airspace for Americans Act and three NDAA amendments attempting to restore the UAPDA's eminent domain provision. First openly gay, first Latino, and youngest mayor of Long Beach (2014-2022). First Peruvian American elected to Congress. No military or intelligence background — his authority comes entirely from committee position.",
+  "credentials": {
+    "academic": ["Ed.D. Educational Policy, Cal State Long Beach", "M.A. Communication Management, USC", "B.A. Communication Studies, Cal State Long Beach"],
+    "military": [],
+    "intelligence": [],
+    "private_sector": ["Founded Long Beach Post (local news website, 2007)", "Former lecturer at USC, CSULB, Long Beach City College"],
+    "government": ["U.S. Representative, CA-42 (2023-present)", "Ranking Member, House Oversight and Government Reform Committee (2025-present)", "Former Ranking Member, Task Force on Declassification of Federal Secrets (2025)", "28th Mayor of Long Beach, CA (2014-2022)", "Long Beach City Council, District 1 (2009-2014)"]
+  },
+  "ic_connection": {
+    "depth": "none_documented",
+    "evidence_basis": "No IC, military, or defense background. Institutional access only through committee position. Participated in at least two SCIF briefings: October 2023 (with Burchett, Moskowitz, Luna) and January 2024 (90-minute classified briefing with ICIG Thomas Monheim). After the January 2024 briefing stated: 'Everyone that was in the room received probably new information.'",
+    "agencies": []
+  },
+  "legitimacy_tier": "legislator",
+  "narrative_frames": ["whistleblower", "controlled_disclosure"],
+  "claims": [
+    {
+      "claim": "Authored three NDAA amendments to restore UAPDA eminent domain provision, ensure AARO intelligence access, and establish civilian UAP reporting",
+      "evidence_quality": "documented",
+      "evidence_detail": "June 2024: submitted 47-page UAPDA restoration amendment (eminent domain for recovered materials/biologics, UAP Records Review Board), Safe Airspace for Americans Act amendment (FAA civilian reporting with pilot protections), and AARO intelligence access amendment (Title 50 access + SES promotion for AARO director). All three blocked by House Rules Committee on procedural grounds — only HASC-originated amendments considered.",
+      "source_ids": []
+    },
+    {
+      "claim": "At November 2024 hearing, got all four witnesses to confirm federal government is concealing UAP evidence",
+      "evidence_quality": "documented",
+      "evidence_detail": "Asked Gallaudet, Elizondo, Shellenberger, and Gold whether they believe the federal government is knowingly concealing UAP evidence from the public. All four answered yes. Gallaudet added: 'Strong evidence that they are nonhuman, higher intelligence.'",
+      "source_ids": []
+    },
+    {
+      "claim": "Participants in classified briefings received 'new information' about UAP",
+      "evidence_quality": "testimony_only",
+      "evidence_detail": "After January 12, 2024 SCIF briefing with ICIG Monheim, Garcia stated members received 'probably new information' and called the intelligence officers 'serious professionals.' The content of the briefing remains classified.",
+      "source_ids": []
+    }
+  ],
+  "financial_interests": {
+    "capture_level": "none",
+    "details": []
+  },
+  "campaign_funding": {
+    "defense_sector_total": "No significant defense contractor PAC money in 2024 cycle (~$1.97M total raised)",
+    "top_defense_donors": [],
+    "conflict_note": "Despite representing one of the most aerospace-dense districts in the country (former Boeing C-17 production line, now SpaceX/Relativity Space/Rocket Lab hub, between Vandenberg SFB and Edwards AFB), Garcia's donor base is labor unions, progressive PACs, and professional associations. No Boeing, Northrop Grumman, Lockheed Martin, Raytheon, L3Harris, or General Dynamics PAC money in itemized FEC data. Structurally independent from the defense primes most commonly cited as having interests in UAP secrecy."
+  },
+  "assessment": {
+    "summary": "Genuine transparency advocate in the institutionalist lane — not a crusader like Burchett/Luna, but has put real legislative work on the table. Holds the most important Democratic House committee position for UAP oversight. No defense contractor money despite an aerospace-heavy district. Constrained by minority party status and competing committee priorities (DOGE, Epstein investigation).",
+    "reasoning": "Garcia separates himself from conspiracy framing while maintaining substantive engagement. His Safe Airspace Act is practical and achievable. His three blocked NDAA amendments attempted to restore the most aggressive UAPDA provisions including eminent domain — this is not performative interest. He has attended classified briefings and emerged stating members received new information. The structural question: his 2025 elevation to full Oversight Ranking Member has diluted his UAP focus — he now covers the entire committee portfolio. He did not attend the September 2025 UAP hearing, and acknowledged his replacement 'doesn't know the right questions on UAPs.' His stated interest is increasingly aspirational rather than operational. Weak cross-chamber coordination with Senate allies (admitted 'I have no idea what they're doing' re: Schumer/Rounds UAPDA efforts). Most impactful if Democrats retake the House and he becomes Oversight Chairman.",
+    "last_updated": "2026-05-09"
+  },
+  "source_ids": []
+}

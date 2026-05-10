@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Country",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "disclosure_posture"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "name": { "type": "string" },
+    "investigating_body": { "type": "string" },
+    "disclosure_posture": {
+      "type": "string",
+      "enum": ["transparent", "cooperative", "reluctant", "hostile", "silent", "mixed"]
+    },
+    "disclosure_timeline": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["year", "event"],
+        "properties": {
+          "year": { "type": "integer" },
+          "event": { "type": "string" },
+          "evidence_quality": {
+            "type": "string",
+            "enum": ["documented", "corroborated", "testimony_only", "mixed"]
+          }
+        }
+      }
+    },
+    "released_documents": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["title"],
+        "properties": {
+          "title": { "type": "string" },
+          "year": { "type": ["integer", "null"] },
+          "description": { "type": "string" },
+          "url": { "type": "string" }
+        }
+      }
+    },
+    "key_voices": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "narrative_frame": {
+      "type": "string",
+      "enum": [
+        "threat", "consciousness", "scientific", "spiritual",
+        "whistleblower", "ancient", "breakaway", "debunk",
+        "controlled_disclosure", "spiritual_capture", "commercial"
+      ]
+    },
+    "assessment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["summary"],
+      "properties": {
+        "summary": { "type": "string" },
+        "reasoning": { "type": "string" },
+        "last_updated": { "type": "string", "format": "date" }
+      }
+    },
+    "source_ids": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^[a-z0-9-]+$" }
+    }
+  }
+}

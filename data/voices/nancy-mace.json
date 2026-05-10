@@ -1,0 +1,65 @@
+{
+  "id": "nancy-mace",
+  "name": "Nancy Mace",
+  "aliases": "Rep. Mace",
+  "status": "active",
+  "bio": "Republican Representative for South Carolina's 1st district (Charleston). Chair of the House Oversight Subcommittee on Cybersecurity, Information Technology, and Government Innovation — the subcommittee gavel that convenes UAP hearings and compels testimony. Member of House Armed Services Committee (Intelligence and Special Operations, Seapower subcommittees). First woman to graduate from The Citadel's Corps of Cadets (1999). Co-chaired the November 2024 'Exposing the Truth' UAP hearing where she extracted Elizondo's on-record crash retrieval confirmation. Member of Luna's Task Force on Declassification of Federal Secrets (January 2025). Represents the most military-dense district in South Carolina — Joint Base Charleston ($11B annual economic impact), MCAS Beaufort, MCRD Parris Island.",
+  "credentials": {
+    "academic": ["B.S. Business Administration, The Citadel (magna cum laude, 1999) — first woman to graduate from Corps of Cadets", "M.A. Journalism and Mass Communication, University of Georgia (2004)"],
+    "military": [],
+    "intelligence": [],
+    "private_sector": ["Founded the Mace Group (PR firm, 2008)", "Co-owned FITSNews (SC political news site, 2007-2013)", "Author, 'In The Company of Men' (Simon & Schuster, 2001)"],
+    "government": ["U.S. Representative, SC-1 (2021-present)", "Chair, House Oversight Subcommittee on Cybersecurity, IT, and Government Innovation", "House Armed Services Committee (Intelligence & Special Operations, Seapower subcommittees)", "Member, Task Force on Declassification of Federal Secrets (2025-present)", "SC State House, District 99 (2017-2020)"]
+  },
+  "ic_connection": {
+    "depth": "none_documented",
+    "evidence_basis": "No IC employment. Armed Services subcommittee assignments (Intelligence and Special Operations) give access to classified defense/intel briefings. Has stated she knows AARO's classified budget: 'that number is classified... it's a pretty steep number.' Oversight subcommittee chairmanship gives subpoena authority over DoD and IC officials on UAP matters.",
+    "agencies": []
+  },
+  "legitimacy_tier": "legislator",
+  "narrative_frames": ["whistleblower", "controlled_disclosure"],
+  "claims": [
+    {
+      "claim": "Organized and chaired November 2024 UAP hearing over institutional resistance",
+      "evidence_quality": "documented",
+      "evidence_detail": "November 13, 2024: co-chaired 'Exposing the Truth' hearing with Rep. Grothman. Opening statement: 'there are certain individuals who didn't want this hearing to happen because they feared what might be disclosed. But we stood firm. No amount of outside pressure would ever keep me from pursuing a subject to ground come hell or high water.'",
+      "source_ids": []
+    },
+    {
+      "claim": "Extracted Grusch's 'nonhuman biologics' testimony and Elizondo's crash retrieval confirmation",
+      "evidence_quality": "documented",
+      "evidence_detail": "July 2023: asked Grusch if the U.S. has bodies of pilots from crashed UAP. Grusch: 'Biologics came with some of these recoveries... Nonhuman, and that was the assessment of people with direct knowledge.' November 2024: asked Elizondo directly about crash retrieval programs (yes) and reverse-engineering (yes). Also raised counterintelligence angle: 'If it's the private contractor, who has access? Are they Chinese spies?'",
+      "source_ids": []
+    },
+    {
+      "claim": "AARO's classified budget is 'a pretty steep number'",
+      "evidence_quality": "testimony_only",
+      "evidence_detail": "Stated she knows AARO's annual cost and future budget requests but cannot disclose because they are classified. The characterization as 'pretty steep' suggests AARO's actual budget exceeds the publicly requested amounts.",
+      "source_ids": []
+    },
+    {
+      "claim": "Pentagon is 'not getting the full picture' on UAP to the public",
+      "evidence_quality": "testimony_only",
+      "evidence_detail": "Official statement challenging AARO's credibility: 'ongoing pursuits have stoked suspicions that AARO is unable, or perhaps unwilling, to bring forward the truth.' Also questioned whether the executive branch is 'keeping the president of the United States in the dark.'",
+      "source_ids": []
+    }
+  ],
+  "financial_interests": {
+    "capture_level": "none",
+    "details": []
+  },
+  "campaign_funding": {
+    "defense_sector_total": "Standard-level defense PAC contributions consistent with Armed Services membership and military-heavy district",
+    "top_defense_donors": [
+      { "name": "Boeing PAC", "amount": "Confirmed contributor (2022 cycle)", "cycle": "2022", "notes": "Part of ~$92K PAC total that cycle. JB Charleston hosts Boeing-dependent operations." },
+      { "name": "Lockheed Martin LMEPAC", "amount": "Listed as recipient (2023 disbursements)", "cycle": "2023-2024", "notes": "Exact amount not extracted. Standard for Armed Services members." }
+    ],
+    "conflict_note": "Mace simultaneously champions JB Charleston defense spending ($357.9M in FY2026 NDAA authorizations) and criticizes Pentagon secrecy on UAP. These are not contradictory — she frames both as oversight and accountability. She is not calling to cut defense budgets; she is calling for transparency within them. The defense money she receives is structural to any SC-1 representative, not a signal of capture. Her district's economic dependence on Joint Base Charleston means she will never be adversarial to the defense sector as a whole — only to specific secrecy practices within it."
+  },
+  "assessment": {
+    "summary": "The single most operationally important House member on UAP by virtue of holding the subcommittee gavel that convenes hearings and compels testimony. Has moved from hearing participant (July 2023) to hearing convener (November 2024) to institutional player (Declassification Task Force, 2025). Frames UAP consistently as national security, technology, and government accountability — not fringe.",
+    "reasoning": "Mace's operational significance comes from her gavel, not her rhetoric. She organized the November 2024 hearing over stated resistance from unnamed officials, extracted the two most significant pieces of congressional UAP testimony (Grusch's 'nonhuman biologics' and Elizondo's crash retrieval confirmation), and publicly challenged AARO's credibility and Pentagon classification posture. Her 'come at me' posture signals willingness to accept institutional risk. Caveats: she has stated she believes aliens 'have been interacting with humanity' and cited Bob Lazar alongside Grusch, placing her further toward the believer end than most congressional advocates — this could be genuine conviction or vulnerability to confirmation bias. She has not authored standalone UAP legislation (her contribution is hearing-based, not bill-drafting). Not a co-equal to Senate principals (Schumer, Rounds, Gillibrand) who authored UAPDA, but holds the operational lever they lack — the hearing gavel.",
+    "last_updated": "2026-05-09"
+  },
+  "source_ids": []
+}

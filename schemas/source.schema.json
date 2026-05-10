@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Source",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "title", "source_type"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "title": { "type": "string" },
+    "url": { "type": "string" },
+    "source_type": {
+      "type": "string",
+      "enum": [
+        "congressional", "court", "foia", "government", "journalism",
+        "academic", "archive", "documentary", "book", "podcast",
+        "testimony", "leaked", "other"
+      ]
+    },
+    "author": { "type": "string" },
+    "year": { "type": ["integer", "null"] },
+    "reliability_note": { "type": "string" }
+  }
+}

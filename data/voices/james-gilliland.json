@@ -1,0 +1,50 @@
+{
+  "id": "james-gilliland",
+  "name": "James Gilliland",
+  "aliases": "",
+  "status": "active",
+  "bio": "Founder of ECETI (Enlightened Contact with Extraterrestrial Intelligence) ranch near Trout Lake, Washington, at the base of Mt. Adams. Claims regular UFO sightings and ET contact at the ranch. Background in real estate and construction prior to a reported near-death experience in the 1980s. Operates a pilgrimage-site model where the commercial transaction (pay to visit) is bundled with the evidential claim (you'll see things here).",
+  "credentials": {
+    "academic": [],
+    "military": [],
+    "intelligence": [],
+    "private_sector": ["Real estate and construction (pre-ECETI career)", "ECETI Ranch operator"],
+    "government": []
+  },
+  "ic_connection": {
+    "depth": "none_documented",
+    "evidence_basis": "No documented connections. No appearances in congressional testimony, AARO reporting, or FOIA releases. No corroboration from government, military, or intelligence sources.",
+    "agencies": []
+  },
+  "legitimacy_tier": "spiritual_authority",
+  "narrative_frames": ["spiritual", "consciousness", "spiritual_capture"],
+  "claims": [
+    {
+      "claim": "Regular UFO/orb sightings occur nightly at ECETI ranch near Mt. Adams",
+      "evidence_quality": "testimony_only",
+      "evidence_detail": "Visitor testimonials and ambiguous orb footage. Consistent with aircraft, satellites, and atmospheric phenomena. No controlled observation or independent verification.",
+      "source_ids": []
+    },
+    {
+      "claim": "Contact with Pleiadians, Orion Council, and other named ET civilizations through channeled entity 'Cazekiel'",
+      "evidence_quality": "unfalsifiable",
+      "evidence_detail": "Personal testimony. Consciousness-frequency model claims only sufficiently 'spiritually ready' individuals can make contact — structurally unfalsifiable.",
+      "source_ids": []
+    }
+  ],
+  "financial_interests": {
+    "capture_level": "high",
+    "details": [
+      { "type": "retreat", "description": "ECETI ranch hosts paid retreats, sky-watch events, and conferences." },
+      { "type": "book", "description": "Several self-published titles." },
+      { "type": "speaking", "description": "Conference circuit speaker." },
+      { "type": "other", "description": "YouTube/media content. Ranch is the primary revenue vehicle — the phenomenon is the product." }
+    ]
+  },
+  "assessment": {
+    "summary": "Structurally identical to Greer's CE-5 model — consciousness-based contact protocol with commercial access layer — operating at lower altitude. The ranch functions as a pilgrimage site where paying to visit is bundled with the evidential claim. Minor figure; useful as a pattern match in the spiritual capture taxonomy.",
+    "reasoning": "No verifiable credentials in any relevant field. Every claim is unfalsifiable — contact requires spiritual readiness, sightings are ambiguous orbs consistent with prosaic explanations. The ranch model bundles the commercial transaction with the evidential claim in a way that makes customer satisfaction dependent on belief rather than evidence. Classic spiritual capture pattern. Distinguished from Greer only by scale (destination rather than national brand) and from Wilcock/Goode by format (experiential rather than narrative). Zero IC connections. Useful in the database as a pattern data point in the spiritual capture taxonomy, not as an independent source of disclosure information.",
+    "last_updated": "2026-05-09"
+  },
+  "source_ids": []
+}

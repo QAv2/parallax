@@ -1,0 +1,62 @@
+{
+  "id": "hal-puthoff",
+  "name": "Harold E. Puthoff",
+  "aliases": "Hal Puthoff",
+  "status": "active",
+  "bio": "Physicist and parapsychologist who co-founded the CIA-funded remote viewing program at SRI International in 1972 and directed it until 1985. Founded EarthTech International to pursue zero-point energy and advanced propulsion research. Co-founded To The Stars Academy in 2017. One of the deepest documented IC connections in the UAP space — NSA, CIA, DIA across five decades.",
+  "credentials": {
+    "academic": ["BA + MS Electrical Engineering, University of Florida", "PhD Electrical Engineering, Stanford University (1967; thesis on stimulated Raman effect / tunable lasers)"],
+    "military": ["U.S. Navy officer, assigned to NSA (documented in CIA FOIA biography)"],
+    "intelligence": ["Civilian NSA employee (post-Navy, early 1960s)", "CIA contractor as SRI program director (1972-1985, Stargate remote viewing program)", "DIA subcontractor via EarthTech on AAWSAP (~2008-2012)"],
+    "private_sector": ["SRI International (1972-1985)", "Institute for Advanced Studies at Austin / EarthTech International (founder, 1985-present)", "To The Stars Academy (co-founder, VP Science & Technology, 2017-~2020)"],
+    "government": []
+  },
+  "ic_connection": {
+    "depth": "deep",
+    "evidence_basis": "NSA assignment confirmed in CIA FOIA biography (CIA-RDP96-00788R001200300004-3). CIA Stargate program: 12,000+ declassified FOIA documents confirm SRI contract and Puthoff's directorship. DIA AAWSAP: contract records and publicly released DIRD papers list Puthoff as author/contributor. Connections to Kit Green (CIA OSI) and Eric Davis documented in AAWSAP records and acknowledged in 'Skinwalkers at the Pentagon.' Five decades of continuous IC involvement across three agencies — the deepest documented connection in the modern UAP disclosure space.",
+    "agencies": ["NSA", "CIA", "DIA"]
+  },
+  "legitimacy_tier": "credentialed_insider",
+  "narrative_frames": ["scientific", "controlled_disclosure", "consciousness"],
+  "claims": [
+    {
+      "claim": "Remote viewing program achieved operationally useful results (65%+ accuracy, located Soviet submarine)",
+      "evidence_quality": "mixed",
+      "evidence_detail": "CIA declassified files confirm program existence and operational tasking. Accuracy claims are Puthoff's framing. The 1995 AIR review commissioned by CIA concluded RV was 'not reliable enough for intelligence operations.' Program ran 23 years, which suggests some perceived value, but formal evaluation was negative.",
+      "source_ids": ["cia-stargate-foia", "air-review-1995"]
+    },
+    {
+      "claim": "Zero-point energy is an extractable energy source",
+      "evidence_quality": "mixed",
+      "evidence_detail": "Published peer-reviewed papers through EarthTech (arxiv: 1012.5264 and others). Rejected by mainstream physics as violating thermodynamic constraints. No demonstrated device. Legitimate theoretical physics, but claims of practical extraction remain unsubstantiated.",
+      "source_ids": ["earthtech-pubs"]
+    },
+    {
+      "claim": "Metamaterials of possible non-terrestrial origin exist (Mg-Zn-Bi layered material)",
+      "evidence_quality": "debunked",
+      "evidence_detail": "TTSA's ADAM project acquired samples. 2019 CRADA with U.S. Army for testing. 2024 Oak Ridge National Lab testing (via AARO) concluded terrestrial origin, no anomalous waveguide properties.",
+      "source_ids": ["aaro-metamaterials-2024"]
+    },
+    {
+      "claim": "UAP crash retrieval and legacy programs exist",
+      "evidence_quality": "testimony_only",
+      "evidence_detail": "Public statements and interviews. David Grusch cited Puthoff as a source. Puthoff has not provided physical evidence publicly.",
+      "source_ids": []
+    }
+  ],
+  "financial_interests": {
+    "capture_level": "moderate",
+    "details": [
+      { "type": "organization", "description": "EarthTech International — founder/owner. Revenue from government contracts and consulting." },
+      { "type": "organization", "description": "TTSA — co-founder, VP Science & Technology. Public benefit corporation with Reg A+ stock offering (SEC filings public). Specific equity stake not disclosed." },
+      { "type": "consulting", "description": "Consulting for corporations, government agencies, Congress, and Executive Branch on advanced technology." },
+      { "type": "speaking", "description": "Regular conference speaker (SSE/IRVA), podcast guest, documentary participant." }
+    ]
+  },
+  "assessment": {
+    "summary": "Genuine physicist with the deepest documented IC connections in the UAP space — NSA, CIA, DIA across five decades. The central question is whether his current advocacy is independent research or an authorized disclosure channel.",
+    "reasoning": "Puthoff's credentials are beyond dispute: PhD from Stanford, published physicist, documented CIA/NSA/DIA career confirmed by FOIA records. His IC depth is unmatched in the disclosure space. This is also the source of the central ambiguity: someone this deeply embedded in the intelligence community for this long doesn't simply 'go independent.' His transition from classified program director to public TTSA co-founder to congressional briefer could represent genuine conviction that the public deserves the truth — or it could represent an authorized, managed disclosure channel. The metamaterials claim (strongest physical evidence he championed) was effectively debunked by Oak Ridge testing in 2024. The remote viewing program ran 23 years under CIA funding but was formally evaluated as unreliable. His zero-point energy work is legitimate theoretical physics that hasn't produced practical results. Notable: reached OT VII in Scientology by 1971, severed ties late 1970s. Relevant because Ingo Swann (first SRI remote viewer) was recruited through Scientology networks.",
+    "last_updated": "2026-05-09"
+  },
+  "source_ids": ["cia-puthoff-bio-foia", "cia-stargate-foia", "air-review-1995", "aawsap-dirds", "earthtech-pubs", "aaro-metamaterials-2024", "skinwalkers-pentagon-2021"]
+}

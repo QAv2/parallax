@@ -1,0 +1,56 @@
+{
+  "id": "corey-goode",
+  "name": "Corey Goode",
+  "aliases": "",
+  "status": "active",
+  "bio": "Claims recruitment into a Secret Space Program at age six through a MILAB program. Core assertions include 20-year service in a covert space fleet followed by age-regression and time-reversion, contact with 8-foot Blue Avian beings, and visits to Inner Earth civilizations. Pre-disclosure career was in IT/information security in Texas. No verifiable military, government, or academic credentials.",
+  "credentials": {
+    "academic": [],
+    "military": [],
+    "intelligence": [],
+    "private_sector": ["IT/information security (pre-disclosure career)"],
+    "government": []
+  },
+  "ic_connection": {
+    "depth": "none_documented",
+    "evidence_basis": "Entirely self-reported. No former intelligence officials, military officers, or government insiders have corroborated knowing Goode in any classified capacity. No FOIA requests have surfaced corroborating records. Claims rest entirely on self-reported recovered memories. Distinguishable from Grusch or Elizondo, who have verifiable service records and colleagues who confirm their roles.",
+    "agencies": []
+  },
+  "legitimacy_tier": "commercial_promoter",
+  "narrative_frames": ["spiritual_capture", "breakaway", "commercial"],
+  "claims": [
+    {
+      "claim": "Served 20 years in a Secret Space Program, then was age-regressed and time-reverted (20-and-back)",
+      "evidence_quality": "unfalsifiable",
+      "evidence_detail": "Age regression erases physical evidence. Memory suppression explains gaps. Classification explains absence of documentation. Structurally designed to resist any verification.",
+      "source_ids": []
+    },
+    {
+      "claim": "Contacted by Blue Avian beings delivering a message of spiritual ascension",
+      "evidence_quality": "unfalsifiable",
+      "evidence_detail": "Personal testimony only. No independent witnesses, no physical evidence. The beings' message conveniently aligns with the Law of One cosmology that Wilcock had already established as his framework.",
+      "source_ids": []
+    },
+    {
+      "claim": "Visited subterranean Inner Earth civilizations",
+      "evidence_quality": "unfalsifiable",
+      "evidence_detail": "Personal testimony only. No physical evidence, coordinates, or independent corroboration.",
+      "source_ids": []
+    }
+  ],
+  "financial_interests": {
+    "capture_level": "primary_business",
+    "details": [
+      { "type": "gaia_contract", "description": "Multi-year paid talent deal for Cosmic Disclosure on Gaia TV (NASDAQ: GAIA). Flagship show that drove significant subscriber growth." },
+      { "type": "speaking", "description": "Paid speaker at Contact in the Desert, Dimensions of Disclosure (co-organized), and numerous UFO/consciousness events. Typical fees $2,000-$10,000+ per appearance." },
+      { "type": "subscription", "description": "Exclusive content behind paywalls, donation campaigns." },
+      { "type": "other", "description": "Sued Gaia Inc. in 2021 (Texas) for defamation, tortious interference, and misappropriation. Filed additional suits against former associates and critics. Litigation used as reputation management." }
+    ]
+  },
+  "assessment": {
+    "summary": "Textbook dual capture: spiritual capture (divine/ET contact placing him as humanity's messenger) fused with commercial capture (every claim monetized across multiple platforms). The Wilcock alliance demonstrated how mutually reinforcing unfalsifiable testimony builds a self-sustaining economy.",
+    "reasoning": "Zero verifiable credentials. Every claim is structurally unfalsifiable — age regression, memory suppression, and classification each provide built-in excuses for absent evidence. The Wilcock alliance on Cosmic Disclosure was the mechanism: Wilcock asked leading questions from his existing Law of One framework; Goode confirmed them with 'testimony.' Neither challenged the other. No external evidence was introduced or required. When the financial relationship broke, the epistemic relationship broke with it — revealing that the mutual validation was financially dependent, not truth-dependent. The question for any voice in this database is: 'what would change if the claims were false?' For Goode, the answer is nothing — the system works identically either way. Goode v. Gaia Inc. (2021) and lawsuits against critics further reveal the commercial infrastructure underlying the spiritual framing.",
+    "last_updated": "2026-05-09"
+  },
+  "source_ids": []
+}

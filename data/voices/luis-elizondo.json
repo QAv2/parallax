@@ -1,0 +1,69 @@
+{
+  "id": "luis-elizondo",
+  "name": "Luis Elizondo",
+  "aliases": "Lue Elizondo",
+  "status": "active",
+  "bio": "Former U.S. Army counterintelligence officer who claims to have directed the Pentagon's Advanced Aerospace Threat Identification Program (AATIP) from approximately 2010 to 2017. Resigned from DoD in October 2017 citing bureaucratic resistance to UAP investigation. Became the most prominent public figure in the modern UAP disclosure movement.",
+  "credentials": {
+    "academic": ["B.S. Microbiology and Immunology, University of Miami"],
+    "military": ["U.S. Army, counterintelligence special agent, ~20 years service (self-reported; exact rank/dates not independently confirmed via public records)"],
+    "intelligence": ["Claimed director of AATIP under Office of the Under Secretary of Defense for Intelligence (2010-2017). DoD IG 2023 report confirmed AATIP existed and Elizondo had involvement; precise scope of authority disputed by some Pentagon spokespeople."],
+    "private_sector": ["Director of Global Security and Special Programs, To The Stars Academy (2017-2020)"],
+    "government": []
+  },
+  "ic_connection": {
+    "depth": "deep",
+    "evidence_basis": "AATIP involvement confirmed by DoD IG report DODIG-2023-109, corroborated by former Senate Majority Leader Harry Reid and former DASD Christopher Mellon. Army counterintelligence career self-described but consistent with corroborators' accounts. DoD public statements have been inconsistent — initially confirming, later qualifying his role. The inconsistency itself is notable: either bureaucratic CYA or genuine dispute about scope.",
+    "agencies": ["DIA", "DoD", "U.S. Army"]
+  },
+  "legitimacy_tier": "credentialed_insider",
+  "narrative_frames": ["whistleblower", "threat", "controlled_disclosure"],
+  "claims": [
+    {
+      "claim": "Directed the Pentagon's AATIP program (2010-2017)",
+      "evidence_quality": "mixed",
+      "evidence_detail": "Corroborated by Harry Reid, Christopher Mellon, and DoD IG report. Disputed by some Pentagon spokespeople who said he 'had no assigned responsibilities' for AATIP. Evidence leans toward confirmation but exact title/authority remains contested.",
+      "source_ids": ["dod-ig-2023-109", "nyt-aatip-2017", "reid-letters"]
+    },
+    {
+      "claim": "UAP represent technology beyond known human capability",
+      "evidence_quality": "mixed",
+      "evidence_detail": "Navy videos (FLIR1, Gimbal, GoFast) authenticated by DoD. 'Beyond known capability' is Elizondo's analytical interpretation of the sensor data, not an independently verified conclusion.",
+      "source_ids": ["dod-video-authentication"]
+    },
+    {
+      "claim": "U.S. government possesses recovered UAP materials",
+      "evidence_quality": "testimony_only",
+      "evidence_detail": "Repeated in interviews and his book 'Imminent' (2024). No independent physical evidence made public. Claims not refuted by DoD but not confirmed either.",
+      "source_ids": ["elizondo-imminent-2024"]
+    },
+    {
+      "claim": "UAP demonstrate five observables: anti-gravity lift, sudden acceleration, hypersonic velocity without signatures, transmedium travel, low observability",
+      "evidence_quality": "mixed",
+      "evidence_detail": "Framework is Elizondo's analytical construct. Some observables corroborated by Navy pilot testimony and sensor data. Others remain interpretive.",
+      "source_ids": ["nyt-aatip-2017"]
+    },
+    {
+      "claim": "Biological effects on humans from UAP encounters",
+      "evidence_quality": "testimony_only",
+      "evidence_detail": "Referenced in interviews and book. AAWSAP/BAASS reportedly collected medical data but reports remain classified.",
+      "source_ids": []
+    }
+  ],
+  "financial_interests": {
+    "capture_level": "moderate",
+    "details": [
+      { "type": "organization", "description": "To The Stars Academy — equity holder and salaried director (2017-2020). SEC filings are public." },
+      { "type": "book", "description": "Imminent (William Morrow, 2024) — commercial memoir." },
+      { "type": "speaking", "description": "Paid conference and podcast appearances; fees undisclosed." },
+      { "type": "other", "description": "Unidentified: Inside America's UFO Investigation (History Channel, 2019)." },
+      { "type": "consulting", "description": "Private consulting work acknowledged; specifics undisclosed." }
+    ]
+  },
+  "assessment": {
+    "summary": "The most prominent figure in modern UAP disclosure. Credentialed insider with confirmed AATIP involvement, though exact scope of authority remains contested between his corroborators and DoD's inconsistent public statements.",
+    "reasoning": "Elizondo's AATIP role is the single most important claim and it's genuinely mixed: the DoD IG confirmed AATIP and his connection to it, Harry Reid and Christopher Mellon corroborate his directorship, but Pentagon spokespeople have given contradictory statements. His subsequent commercial activities (TTSA, book, History Channel) don't invalidate his credentials but do create financial incentives to maintain prominence. He frames UAP primarily as a national security threat and himself as a patriotic whistleblower — this framing aligns with the Pentagon's preferred 'threat' narrative, which raises the question of whether his disclosure is independent or an authorized channel. His later engagement with consciousness themes suggests either genuine evolution in thinking or audience expansion.",
+    "last_updated": "2026-05-09"
+  },
+  "source_ids": ["nyt-aatip-2017", "dod-ig-2023-109", "reid-letters", "ttsa-sec-filings", "elizondo-imminent-2024", "dod-video-authentication"]
+}

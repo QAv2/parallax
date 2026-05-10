@@ -1,0 +1,64 @@
+{
+  "id": "ross-coulthart",
+  "name": "Ross Coulthart",
+  "aliases": "",
+  "status": "active",
+  "bio": "Australian investigative journalist turned UAP advocate. Five Walkley Awards including the Gold Walkley (highest award in Australian journalism). 30+ year career spanning corruption, war crimes, medical malpractice, and intelligence before pivoting to UAP journalism. Author of 'In Plain Sight' (2021). Conducted the first video interview with David Grusch (June 2023) — the most consequential UAP interview in the modern era. NewsNation special projects correspondent since November 2023. Hosts 'Reality Check with Ross Coulthart' (top 100 YouTube podcast). Co-hosts 'Need to Know' podcast with Bryce Zabel. Member, International Consortium of Investigative Journalists (ICIJ). His career trajectory — credentialed journalist operating increasingly in advocate mode — parallels George Knapp but at compressed timescale.",
+  "credentials": {
+    "academic": ["Law degree, Victoria University of Wellington"],
+    "military": [],
+    "intelligence": [],
+    "private_sector": ["NewsNation special projects correspondent (2023-present)", "60 Minutes Australia (2018, contract not renewed)", "Sunday program, Nine Network (1995-2009, 14 years)", "Four Corners, ABC (1992-1995)", "A Current Affair, Nine Network (1989-1992)", "New Zealand Herald (1982-1989)", "ICIJ member", "Author: 'In Plain Sight' (2021), 'Charles Bean' (2014, PM's Literary Prize 2015)"],
+    "government": []
+  },
+  "ic_connection": {
+    "depth": "peripheral",
+    "evidence_basis": "No IC service. Sourcing relationships, not professional ties. 1994 Four Corners story featured two former ASIS officers on camera — demonstrated real Australian IC sources, though the subsequent Samuels-Codd judicial inquiry found his reporting 'skewed towards the false.' Has covered Australian non-participation in Five Eyes UAP briefings (Australia initially denied attending a May 2023 Five Eyes UAP forum, then admitted attendance). Primary US IC connection runs through the Grusch relationship. Claims regular contact with Australian defence pilots. Listed on Advena Research website (UAP research organization).",
+    "agencies": []
+  },
+  "legitimacy_tier": "journalist_investigator",
+  "narrative_frames": ["whistleblower", "controlled_disclosure"],
+  "claims": [
+    {
+      "claim": "Conducted the first video interview with David Grusch revealing crash retrieval program allegations",
+      "evidence_quality": "documented",
+      "evidence_detail": "June 11, 2023: interview aired on NewsNation. Grusch alleged the US government maintains a secret UAP retrieval and reverse-engineering program with spacecraft and non-human biological remains. This interview ignited the congressional hearing cycle. Coulthart was not yet formally employed by NewsNation at the time.",
+      "source_ids": []
+    },
+    {
+      "claim": "A 'massive' non-human craft exists, too large to move, with a structure built over it",
+      "evidence_quality": "testimony_only",
+      "evidence_detail": "Repeatedly stated he knows the exact location of a very large non-human craft in a foreign country, allegedly used for a 'dual purpose.' Says revealing the location would 'put the lives of good men and women in the service of their country in jeopardy.' Unfalsifiable by design — an investigative journalist who claims to know the location of the biggest story in human history but cannot publish it has crossed into a different function.",
+      "source_ids": []
+    },
+    {
+      "claim": "Pentagon program 'Immaculate Constellation' exists to quarantine UAP data from congressional oversight",
+      "evidence_quality": "corroborated",
+      "evidence_detail": "October 2024: interviewed journalist Michael Shellenberger about a whistleblower report naming an alleged Pentagon UAP program created in 2017 after the NYT AATIP story, reportedly collecting and quarantining UAP-related IMINT and MASINT data. DoD denied having records of the program. Shellenberger subsequently testified to Congress about it.",
+      "source_ids": []
+    },
+    {
+      "claim": "Jake Barber firsthand crash retrieval testimony",
+      "evidence_quality": "corroborated",
+      "evidence_detail": "January 2025: interviewed Air Force veteran/helicopter pilot Jake Barber claiming firsthand involvement in crash retrieval of an 'egg-shaped' white object. Three named military veterans backed Barber on camera. Barber stated willingness to testify under oath. Pentagon responded: 'has not discovered any verifiable information to substantiate claims.' Coulthart and Lt. Col. Blitch vetted Barber before publication.",
+      "source_ids": []
+    }
+  ],
+  "financial_interests": {
+    "capture_level": "moderate",
+    "details": [
+      { "type": "book", "description": "'In Plain Sight' (2021, HarperCollins Australia) — bestseller, revised edition released. Revenue depends on continued UAP interest." },
+      { "type": "other", "description": "NewsNation contract as special projects correspondent (November 2023). Full-time US cable news role via Nexstar." },
+      { "type": "other", "description": "'Reality Check with Ross Coulthart' — biweekly NewsNation show/podcast, top 100 YouTube podcast charts." },
+      { "type": "other", "description": "'Need to Know' podcast with Bryce Zabel (2022-present, iHeart/Apple/Spotify)." },
+      { "type": "speaking", "description": "Keynote speaker at Contact in the Desert 2025, SCU 2024. These are paid conference appearances." },
+      { "type": "consulting", "description": "Listed on Advena Research website (UAP research organization). Role and compensation unclear." }
+    ]
+  },
+  "assessment": {
+    "summary": "Credentialed journalist operating in advocate mode. Five Walkleys and the Grusch interview are genuine achievements. But his current function is closer to Knapp than to Kean — inside the disclosure apparatus as a participant, income fully dependent on the story's continuation, makes unfalsifiable claims, and does not address debunkings. The 1994 ASIS judicial finding and 2018 Roberts-Smith PR work establish a pre-UAP pattern of aggressive source-advocacy.",
+    "reasoning": "Coulthart's credentials are real — Gold Walkley, ICIJ, 30+ years of credentialed investigative work. His Grusch interview was consequential. But the journalist-to-advocate transition is more advanced than he acknowledges. The evidence: (1) The Intercept/medical records misstatement (August 2023) was defensive advocacy for his source, not neutral reporting — NewsNation issued a correction. (2) The 'massive craft' claim is unfalsifiable by design. (3) Multiple specific claims have been debunked or found unsubstantiated (Australian outback footage recreated with LED flashlight, 'Jim's Metal Ball' with psychedelic-using witness, Area 51 patch sold on eBay) without public correction. (4) He keynotes UAP conferences as a featured figure, not a covering reporter. (5) His entire current income — NewsNation contract, both shows, speaking circuit, book sales — depends on UAP remaining a credible story. (6) The 2018 Roberts-Smith PR episode demonstrates he can operate in advocacy mode while presenting as investigative — he produced a report defending a man the Federal Court later found had committed murder of unarmed Afghan civilians, and fellow journalists publicly criticized the switch. (7) Australian Skeptics gave him the 2023 Bent Spoon Award for 'uncritical journalism.' Comparison with Kean: Kean stays within the evidentiary boundary, avoids the conference circuit, has low financial capture, and her stories have held up. Coulthart editorializes beyond his evidence. Higher capture than Kean, lower than Corbell.",
+    "last_updated": "2026-05-09"
+  },
+  "source_ids": []
+}

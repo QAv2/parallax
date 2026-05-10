@@ -1,0 +1,37 @@
+{
+  "id": "tim-burchett",
+  "name": "Tim Burchett",
+  "aliases": "Rep. Tim Burchett",
+  "status": "active",
+  "bio": "Republican Representative for Tennessee's 2nd district. Co-organized the July 2023 House Oversight UAP hearing. Co-founded and co-chairs the bipartisan Congressional UAP Caucus with Moskowitz. Introduced the UAP Whistleblower Protection Act and UAP Transparency Act. Most vocally confrontational congressional advocate — publicly accused the government of a 'concerted effort to conceal' UAP information.",
+  "credentials": {
+    "academic": [],
+    "military": [],
+    "intelligence": [],
+    "private_sector": [],
+    "government": ["U.S. Representative, TN-2", "Co-chair, Congressional UAP Caucus", "Foreign Affairs Committee; Transportation and Infrastructure Committee"]
+  },
+  "ic_connection": { "depth": "none_documented", "evidence_basis": "Elected official.", "agencies": [] },
+  "legitimacy_tier": "legislator",
+  "narrative_frames": ["whistleblower"],
+  "claims": [
+    {
+      "claim": "Co-organized the July 2023 UAP hearing and introduced whistleblower/transparency legislation",
+      "evidence_quality": "documented",
+      "evidence_detail": "July 2023 hearing (Grusch/Fravor/Graves) is public record. UAP Whistleblower Protection Act and UAP Transparency Act (H.R.1187, 119th Congress) are filed legislation. Led letter to IC Inspector General.",
+      "source_ids": ["house-oversight-uap-2023"]
+    }
+  ],
+  "financial_interests": { "capture_level": "none", "details": [] },
+  "campaign_funding": {
+    "defense_sector_total": "Low — not on Armed Services or Intel committees",
+    "top_defense_donors": [],
+    "conflict_note": "Low defense sector contributions. Not positioned on committees that receive bulk of defense PAC money. Can push disclosure without financial conflict."
+  },
+  "assessment": {
+    "summary": "Most confrontational House voice. Co-chairs the UAP Caucus, introduced protection and transparency legislation, and directly accuses the government of concealment. Low defense funding, populist framing.",
+    "reasoning": "Burchett provides the confrontational energy the disclosure fight needs — willing to publicly accuse the government of concealment in terms that other members avoid. His co-founding of the UAP Caucus with Moskowitz (D) gives the effort bipartisan credibility. Not on Armed Services or Intel, which means he lacks classified access but also lacks defense contractor funding pressure. His populist 'people's right to know' framing reaches a different audience than the national security framing of Rubio/Gillibrand.",
+    "last_updated": "2026-05-09"
+  },
+  "source_ids": ["house-oversight-uap-2023"]
+}

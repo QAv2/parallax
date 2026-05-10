@@ -1,0 +1,48 @@
+{
+  "id": "david-fravor",
+  "name": "David Fravor",
+  "aliases": "Commander David Fravor, Cmdr. Fravor",
+  "status": "active",
+  "bio": "Retired Navy Commander with 24-year career and 18 years as a fighter pilot. Commanding Officer of VFA-41 'Black Aces.' Five combat tours. Primary witness to the 2004 Nimitz 'Tic Tac' encounter — the strongest multi-sensor UAP case in the military record. Testified under oath before Congress July 2023.",
+  "credentials": {
+    "academic": [],
+    "military": ["U.S. Navy Commander (O-5), 24 years service", "Fighter/attack pilot, thousands of flight hours across multiple airframes", "Commanding Officer, Strike Fighter Squadron 41 (VFA-41), Carrier Air Wing Eleven, USS Nimitz (CVN-68)", "Five combat tours to Persian Gulf post-Desert Storm", "Enlisted USMC at 17, transferred to U.S. Naval Academy"],
+    "intelligence": [],
+    "private_sector": ["F/A-18 simulator instructor, Fidelity Technologies (post-Navy)"],
+    "government": []
+  },
+  "ic_connection": {
+    "depth": "none_documented",
+    "evidence_basis": "No intelligence community or contractor affiliations. Witness only. His credibility rests on his military career and the multi-sensor corroboration of his encounter, not on insider access.",
+    "agencies": []
+  },
+  "legitimacy_tier": "military_witness",
+  "narrative_frames": ["threat", "whistleblower"],
+  "claims": [
+    {
+      "claim": "Observed a white, featureless, ~40-foot oblong object ('Tic Tac') hovering above a subsurface ocean disturbance that mirrored his maneuvers then accelerated beyond visual range in seconds (November 14, 2004)",
+      "evidence_quality": "corroborated",
+      "evidence_detail": "Corroborated across multiple independent systems: SPY-1 radar tracks from USS Princeton (multiple operators, multi-day tracking of 100+ contacts), FLIR1 infrared video (officially released by DoD), testimony from wingman Lt. Cmdr. Alex Dietrich, and multiple radar operators. The object reappeared ~60 miles away at the CAP point moments later — confirmed by Princeton's radar. Multi-sensor, multi-witness corroboration makes this resistant to single-point-of-failure debunking.",
+      "source_ids": ["dod-video-authentication", "house-oversight-uap-2023"]
+    },
+    {
+      "claim": "The object demonstrated performance characteristics far beyond any known technology — no visible propulsion, no wings, no control surfaces, instantaneous acceleration",
+      "evidence_quality": "mixed",
+      "evidence_detail": "Fravor's visual description is testimony. The 'beyond known technology' interpretation is his assessment as an experienced combat pilot. Radar data confirms anomalous performance but specific acceleration values are calculated from witness estimates, not instrumented measurement.",
+      "source_ids": ["house-oversight-uap-2023"]
+    }
+  ],
+  "financial_interests": {
+    "capture_level": "low",
+    "details": [
+      { "type": "speaking", "description": "Speaking engagements, media appearances, podcast interviews." },
+      { "type": "other", "description": "No known organization, commercial venture, or book deal." }
+    ]
+  },
+  "assessment": {
+    "summary": "The strongest military eyewitness case in the UAP record. Multi-sensor corroboration (radar, infrared, visual by multiple pilots) makes the Nimitz encounter the most evidence-dense single event. Fravor is a witness, not an advocate — his credibility rests on his career and the data, not on claims about programs or policy.",
+    "reasoning": "Fravor's encounter is uniquely well-documented among UAP cases: SPY-1 radar tracked anomalous returns for over a week before the visual encounter, multiple pilots observed the object, FLIR captured it on infrared, and the object's reappearance at the CAP point was confirmed by radar — establishing performance characteristics that no known aircraft can match. His 24-year Navy career with squadron command and combat experience establishes credibility as an observer. He does not claim insider knowledge of programs, crash retrievals, or government secrets — he reports what he saw and what the sensors recorded. Low financial capture. His congressional testimony was under oath with perjury risk. The Nimitz case is the foundation stone of the modern UAP evidence base.",
+    "last_updated": "2026-05-09"
+  },
+  "source_ids": ["dod-video-authentication", "house-oversight-uap-2023"]
+}

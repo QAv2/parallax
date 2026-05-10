@@ -1,0 +1,61 @@
+{
+  "id": "bob-lazar",
+  "name": "Bob Lazar",
+  "aliases": "Robert Scott Lazar",
+  "status": "active",
+  "bio": "Self-described former physicist who claims to have worked at S-4 near Area 51 reverse-engineering extraterrestrial craft in 1988-89. Went public in 1989 through journalist George Knapp on KLAS-TV Las Vegas. The most recognized and most disputed figure in UAP disclosure history. Currently operates United Nuclear Scientific, a science supply company.",
+  "credentials": {
+    "academic": ["CLAIMED: MS Physics, MIT; MS Electronic Technology, Caltech. VERIFIED: Neither institution has records of his enrollment. No classmates, professors, or yearbook entries identified at either school."],
+    "military": [],
+    "intelligence": ["CLAIMED: Employed at S-4 through EG&G defense contractor. Los Alamos National Lab internal phone directory listed him (documented by George Knapp), consistent with Kirk-Mayer subcontractor employment. Displayed a W-2 from Department of Naval Intelligence — provenance questioned."],
+    "private_sector": ["United Nuclear Scientific, Laingsburg, MI (science and chemical supply company)"],
+    "government": []
+  },
+  "ic_connection": {
+    "depth": "moderate",
+    "evidence_basis": "LANL directory listing is documented and is the strongest corroborating evidence of some government-adjacent employment. EG&G contractor claim is plausible (EG&G had documented Area 51 operations). DoD/DOE have neither confirmed nor denied. The education credential dispute is the central fault line: either records were deliberately erased (extraordinary claim) or fabricated. The W-2 has been displayed but questions about provenance and formatting remain.",
+    "agencies": ["DOE (claimed, via LANL)", "DoD (claimed, via S-4)"]
+  },
+  "legitimacy_tier": "whistleblower",
+  "narrative_frames": ["whistleblower"],
+  "claims": [
+    {
+      "claim": "Worked at S-4 facility near Papoose Lake reverse-engineering one of nine alien craft",
+      "evidence_quality": "testimony_only",
+      "evidence_detail": "Entirely testimonial over 35+ years. No independent witnesses, documents, or imagery corroborate S-4 as described. Satellite imagery of the identified site shows no visible infrastructure. Testimony has remained remarkably consistent across decades, which supporters cite as evidence of truth and skeptics cite as evidence of rehearsal.",
+      "source_ids": ["knapp-klas-1989", "corbell-lazar-doc-2018"]
+    },
+    {
+      "claim": "Element 115 is the fuel source for gravity-wave propulsion",
+      "evidence_quality": "mixed",
+      "evidence_detail": "Described Element 115 in 1989; moscovium (element 115) was synthesized in 2003. Frequently cited as predictive validation. However: superheavy elements in that range were already predicted by nuclear physics. Synthesized isotopes are extremely unstable (millisecond half-lives), whereas Lazar described a stable form with exotic gravitational properties. The prediction of existence is unremarkable; the claimed properties are unverified and inconsistent with observed behavior.",
+      "source_ids": ["knapp-klas-1989"]
+    },
+    {
+      "claim": "Holds MS degrees from MIT and Caltech",
+      "evidence_quality": "debunked",
+      "evidence_detail": "Neither institution has records. Investigator Stanton Friedman conducted extensive checks and found no evidence. Lazar claims records were erased by the government — an unfalsifiable defense. No corroborating classmates or faculty have come forward in 35+ years.",
+      "source_ids": ["friedman-lazar-investigation"]
+    },
+    {
+      "claim": "Government deliberately erased his educational and employment records",
+      "evidence_quality": "unfalsifiable",
+      "evidence_detail": "The absence of records is presented as evidence of the claim itself. This is structurally unfalsifiable — there is no evidence that could disprove it.",
+      "source_ids": []
+    }
+  ],
+  "financial_interests": {
+    "capture_level": "low",
+    "details": [
+      { "type": "other", "description": "United Nuclear Scientific — ongoing science supply business (primary income, not UAP-related)." },
+      { "type": "speaking", "description": "Paid speaking appearances, though notably fewer than most disclosure figures." },
+      { "type": "other", "description": "Jeremy Corbell documentary (2018) and multiple Joe Rogan appearances renewed public interest." }
+    ]
+  },
+  "assessment": {
+    "summary": "The most divisive figure in UAP history. LANL directory listing and 35 years of consistent testimony on one side; unverifiable education credentials and unfalsifiable erasure claims on the other. The database presents both cases without adjudicating.",
+    "reasoning": "The case for Lazar: LANL directory listing is documented. His core narrative has remained consistent for 35+ years without meaningful contradictions. Element 115 was later synthesized (though its properties don't match his description). He has not aggressively monetized his story — he runs a science supply company, not a disclosure empire. He avoids the conference circuit. The case against: No verifiable education credentials from MIT or Caltech despite extensive investigation. No independent S-4 witnesses. The record-erasure claim is structurally unfalsifiable. 1990 pandering conviction raises pattern-of-credibility questions. Stanton Friedman's investigation found no supporting evidence for the academic claims. Both cases are genuine — this is not a clear-cut debunk or validation.",
+    "last_updated": "2026-05-09"
+  },
+  "source_ids": ["knapp-klas-1989", "corbell-lazar-doc-2018", "friedman-lazar-investigation"]
+}

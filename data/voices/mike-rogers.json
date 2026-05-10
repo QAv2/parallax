@@ -1,0 +1,41 @@
+{
+  "id": "mike-rogers",
+  "name": "Mike Rogers",
+  "aliases": "Rep. Mike Rogers (AL)",
+  "status": "active",
+  "bio": "Republican Representative for Alabama's 3rd district. Former Chair of the House Armed Services Committee. Partnered with Turner to strip the UAPDA's eminent domain provision. Career recipient of $143,250 from Lockheed Martin with $10,000 in 2024 alone — during the UAPDA fight.",
+  "credentials": {
+    "academic": [],
+    "military": [],
+    "intelligence": [],
+    "private_sector": [],
+    "government": ["U.S. Representative, AL-3", "Former Chair, House Armed Services Committee"]
+  },
+  "ic_connection": {
+    "depth": "none_documented",
+    "evidence_basis": "Elected official with Armed Services oversight authority.",
+    "agencies": []
+  },
+  "legitimacy_tier": "legislator",
+  "narrative_frames": ["controlled_disclosure"],
+  "claims": [],
+  "financial_interests": {
+    "capture_level": "none",
+    "details": []
+  },
+  "campaign_funding": {
+    "defense_sector_total": "Significant — Armed Services chair is a top defense funding target",
+    "top_defense_donors": [
+      { "name": "Lockheed Martin", "amount": "$143,250 career / $10,000 in 2024", "cycle": "career + 2024", "notes": "$10,000 during the year the UAPDA was being fought in conference" },
+      { "name": "Boeing", "amount": "$10,000 in 2024", "cycle": "2024" },
+      { "name": "Northrop Grumman", "amount": "$10,000 in 2024", "cycle": "2024" }
+    ],
+    "conflict_note": "Rogers partnered with Turner to kill the UAPDA's eminent domain provision. Three major defense contractors each gave him $10,000 in 2024 — the year the provision was stripped. The contractors allegedly holding recovered materials funded the Armed Services chair who blocked the law that would have compelled their return."
+  },
+  "assessment": {
+    "summary": "Turner's partner in killing the UAPDA eminent domain provision. Armed Services chair receiving $30,000 from three defense contractors in 2024 alone — the year the UAPDA was gutted. The conflict map's second anchor point.",
+    "reasoning": "Rogers completes the Turner-Rogers axis that blocked the UAPDA. As Armed Services chair, he controlled the committee that interfaces most directly with defense contractors. Three contractors (Lockheed, Boeing, Northrop) each gave him $10,000 in 2024 — synchronized giving during the year the eminent domain provision was stripped. The UAPDA's eminent domain clause would have allowed the government to reclaim materials from contractors. The contractors funded the committee chair who killed it. Pentagon's AARO office itself actively lobbied against the UAPDA, providing a 33-page line-by-line rewrite and later claiming 'We convinced Congress last year not to go down that road.' The executive branch and the contractors aligned against the legislative branch.",
+    "last_updated": "2026-05-09"
+  },
+  "source_ids": []
+}

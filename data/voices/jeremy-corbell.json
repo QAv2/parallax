@@ -1,0 +1,49 @@
+{
+  "id": "jeremy-corbell",
+  "name": "Jeremy Corbell",
+  "aliases": "Jeremy Kenyon Lockyer Corbell",
+  "status": "active",
+  "bio": "Filmmaker and documentarian who has become a primary conduit for Pentagon UAP footage reaching the public. Directed 'Bob Lazar: Area 51 & Flying Saucers' (2018, Netflix). Released USS Russell 'pyramid' night vision footage and USS Omaha 'sphere' infrared video — both confirmed authentic by the Pentagon. Co-hosts 'Weaponized' podcast with George Knapp.",
+  "credentials": {
+    "academic": ["Degree in 'Quantum Studies and Interactive Media,' UC Santa Cruz — not a hard-science credential"],
+    "military": [],
+    "intelligence": [],
+    "private_sector": ["Documentary filmmaker (Netflix distribution)", "Podcast host (Weaponized, with George Knapp)"],
+    "government": []
+  },
+  "ic_connection": {
+    "depth": "peripheral",
+    "evidence_basis": "Not IC himself. The critical question is who feeds him material. Pentagon UAP footage surfaces at classified briefings, reaches Corbell through unnamed sources, he and Knapp verify, then release publicly. Pentagon confirms authenticity after the fact. His source network connects through Knapp to the Bigelow/NIDS/Skinwalker ecosystem and through the AATIP-adjacent network. This is either genuine grassroots whistleblowing or a managed-disclosure pipeline using an entertainment figure as cutout.",
+    "agencies": []
+  },
+  "legitimacy_tier": "journalist_investigator",
+  "narrative_frames": ["whistleblower", "threat"],
+  "claims": [
+    {
+      "claim": "USS Russell 'pyramid' UAP footage shows genuine anomalous objects",
+      "evidence_quality": "mixed",
+      "evidence_detail": "Pentagon confirmed footage is authentic military material. However, widely debunked as bokeh from triangular night-vision aperture on out-of-focus aircraft lights (Mick West, Metabunk). Corbell disputes this, citing unnamed 'optics experts.' The footage is real; the interpretation is contested.",
+      "source_ids": ["west-gimbal-analysis"]
+    },
+    {
+      "claim": "USS Omaha 'sphere' video shows object entering water",
+      "evidence_quality": "mixed",
+      "evidence_detail": "Pentagon confirmed authentic. Originally shown at ONI briefing (May 2020), leaked to Corbell by anonymous source. Object's identity and behavior remain genuinely unresolved.",
+      "source_ids": []
+    }
+  ],
+  "financial_interests": {
+    "capture_level": "moderate",
+    "details": [
+      { "type": "other", "description": "Documentary filmmaking — Netflix distribution for Lazar doc. New biographical documentary 'Sleeping Dog' (2026)." },
+      { "type": "other", "description": "Weaponized podcast (all major platforms) with George Knapp." },
+      { "type": "speaking", "description": "Conference circuit, merchandise, social media presence." }
+    ]
+  },
+  "assessment": {
+    "summary": "Primary leak channel for Pentagon UAP footage. The footage he releases is confirmed authentic; his interpretations are contested. The real analytical question is his editorial function — who feeds him material, why, and how he selects/frames/times releases.",
+    "reasoning": "Corbell occupies a unique niche: entertainment figure who receives genuine classified material. His Lazar documentary renewed mainstream UAP interest but is advocacy filmmaking, not investigative journalism. The Pentagon video releases follow a consistent pattern — footage surfaces at classified briefings, reaches Corbell through unnamed sources, Pentagon confirms authenticity after public release. This pattern is consistent with both genuine whistleblowing and managed disclosure through a controlled channel. The pyramid video bokeh debunking (West/Metabunk) is strong and illustrates the risk: authentic footage with contested interpretation gets presented with maximum drama. His partnership with Knapp connects him to the Lazar/Bigelow/Skinwalker network. Moderate financial capture — his income depends on sustained UAP attention, creating incentive to present footage maximally rather than cautiously.",
+    "last_updated": "2026-05-09"
+  },
+  "source_ids": ["corbell-lazar-doc-2018"]
+}

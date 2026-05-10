@@ -1,0 +1,48 @@
+{
+  "id": "james-lacatski",
+  "name": "James Lacatski",
+  "aliases": "Dr. James T. Lacatski",
+  "status": "active",
+  "bio": "Former DIA intelligence officer who managed AAWSAP — the Pentagon's most comprehensive UAP investigation program ($22M, 2008-2010). The least publicly visible but most institutionally credentialed principal in the modern government UAP story. Co-authored 'Skinwalkers at the Pentagon' (2021, DoD-cleared) and 'Inside the U.S. Government Covert UFO Program: Future Visions' (2026). Has confirmed on the record that the U.S. possesses at least one craft of unknown origin.",
+  "credentials": {
+    "academic": ["D.Eng. Nuclear Engineering (Doctor of Engineering, not PhD)", "Expertise in fusion plasmas and directed energy weapons"],
+    "military": [],
+    "intelligence": ["DIA intelligence officer (~1999-retirement)", "AAWSAP program manager, contracting officer representative, security coordinator, and counterintelligence coordinator", "Previously headed DIA annual missile threat assessment", "Earlier career in nuclear reactor design (Duke Power) and plasma engineering"],
+    "private_sector": [],
+    "government": ["Defense Intelligence Agency"]
+  },
+  "ic_connection": {
+    "depth": "deep",
+    "evidence_basis": "Direct DIA employment confirmed. Designated as COR and government project leader in DIA's AAWSAP solicitation (August 2008). Managed the $22M contract to Bigelow's BAASS. DIA Communique (April 2009) noted his federal service anniversary. His books were cleared by DoD for public release — a DIA officer publishing about a classified program he managed is extraordinary.",
+    "agencies": ["DIA"]
+  },
+  "legitimacy_tier": "credentialed_insider",
+  "narrative_frames": ["scientific", "controlled_disclosure"],
+  "claims": [
+    {
+      "claim": "AAWSAP was the real funded program; AATIP was a smaller, informal successor",
+      "evidence_quality": "documented",
+      "evidence_detail": "As program manager, Lacatski establishes the authoritative account: AAWSAP had broader scope (including paranormal phenomena at Skinwalker Ranch), AATIP inherited AAWSAP's data but was narrower and informal. Consistent with DIA contract records and DoD IG report.",
+      "source_ids": ["skinwalkers-pentagon-2021", "dod-ig-2023-109"]
+    },
+    {
+      "claim": "U.S. possesses at least one craft of unknown origin with no intakes, exhaust, wings, control surfaces, engine, or fuel — and has gained access to its interior",
+      "evidence_quality": "testimony_only",
+      "evidence_detail": "Stated on the record in interviews and his 2026 book. As a former DIA program manager, his claim carries institutional weight, and his books were DoD-cleared for release. But no physical evidence has been made public, and DoD clearance of a book is not the same as DoD confirmation of its claims.",
+      "source_ids": ["lacatski-future-visions-2026"]
+    }
+  ],
+  "financial_interests": {
+    "capture_level": "none",
+    "details": [
+      { "type": "book", "description": "Co-authored 'Skinwalkers at the Pentagon' (2021) and 'Inside the U.S. Government Covert UFO Program: Future Visions' (2026)." },
+      { "type": "other", "description": "Extremely low public profile otherwise. No podcast circuit, speaking fees, foundation, or nonprofit." }
+    ]
+  },
+  "assessment": {
+    "summary": "The most institutionally credentialed and least commercially captured figure in UAP disclosure. Actually managed the DIA program. His on-record craft confirmation is the most significant claim by a former program manager, though physical evidence remains absent.",
+    "reasoning": "Lacatski is unique: he actually ran the program everyone else talks about. His DIA career is documented, his AAWSAP management is confirmed by contract records, and his books were DoD-cleared for release. His craft confirmation is the single most significant on-record claim by a former government program manager — but 'DoD-cleared' is not 'DoD-confirmed.' The clearance means the publication doesn't reveal classified information by DoD's assessment; it doesn't validate the claims. His extremely low public profile (no conference circuit, no podcast, no commercial ventures beyond two books) gives him the cleanest incentive structure of any disclosure figure who has made specific claims about recovered craft. The AAWSAP/AATIP distinction he establishes is critical: it reveals that the broader program (which included paranormal research) has been conflated with the narrower UAP-specific effort in public discourse.",
+    "last_updated": "2026-05-09"
+  },
+  "source_ids": ["skinwalkers-pentagon-2021", "dod-ig-2023-109", "lacatski-future-visions-2026"]
+}

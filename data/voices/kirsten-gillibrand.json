@@ -1,0 +1,62 @@
+{
+  "id": "kirsten-gillibrand",
+  "name": "Kirsten Gillibrand",
+  "aliases": "Sen. Gillibrand",
+  "status": "active",
+  "bio": "Democratic Senator from New York. The institutional architect of UAP oversight in the Senate. Authored the Gillibrand Amendment to the FY22 NDAA that created AARO (All-domain Anomaly Resolution Office). Sits on both Senate Armed Services and Senate Select Committee on Intelligence — dual access to DoD and IC classified UAP programs. Chaired both major Senate UAP hearings (April 2023, November 2024) from her SASC Emerging Threats and Capabilities subcommittee chair. Co-sponsored the UAPDA. Led a 16-senator bipartisan letter demanding AARO funding when the Biden administration underfunded it two years running. Has pledged no corporate PAC money since 2018 — the entire period of her UAP legislative work.",
+  "credentials": {
+    "academic": ["B.A. Dartmouth College", "J.D. UCLA School of Law"],
+    "military": [],
+    "intelligence": [],
+    "private_sector": ["Attorney, Davis Polk & Wardwell (pre-Congress)"],
+    "government": ["U.S. Senator, New York (2009-present)", "Senate Armed Services Committee (senior member)", "Senate Select Committee on Intelligence (2021-present)", "Chair, SASC Subcommittee on Emerging Threats and Capabilities (118th Congress)", "Chair, SASC Personnel Subcommittee (119th Congress)", "Senate Appropriations Committee", "U.S. Representative, NY-20 (2007-2009)"]
+  },
+  "ic_connection": {
+    "depth": "none_documented",
+    "evidence_basis": "No IC career. Dual SASC + SSCI membership gives statutory access to both DoD and IC classified programs — very few senators hold both seats. Has received classified UAP briefings. Has complained about being denied access to certain SAPs: 'There's a lot of fear and so I don't know if we'll ever get to the bottom of it. I don't know if we'll ever get the information about Special Access Programs that are need to know only that Congress has not been read in on.'",
+    "agencies": []
+  },
+  "legitimacy_tier": "legislator",
+  "narrative_frames": ["controlled_disclosure", "whistleblower"],
+  "claims": [
+    {
+      "claim": "Authored the Gillibrand Amendment creating AARO",
+      "evidence_quality": "documented",
+      "evidence_detail": "December 2021: Gillibrand's amendment included in FY22 NDAA (signed into law December 27, 2021). Co-sponsors: Rubio, Graham, Heinrich, Blunt, Gallego. Established a joint office under SecDef and DNI replacing the UAP Task Force. Required centralized data repository, science plan, annual unclassified reports, classified semiannual congressional briefings. AARO stood up July 20, 2022 with Sean Kirkpatrick as first director.",
+      "source_ids": []
+    },
+    {
+      "claim": "Led bipartisan coalition to fund AARO when executive branch underfunded it",
+      "evidence_quality": "documented",
+      "evidence_detail": "February 2023: led letter signed by 16 senators (12D, 4R — including Warner, Graham, Heinrich, Sullivan) to Defense Secretary Austin demanding reprogramming for FY23 gaps. March 2023: grilled SecDef Austin in SASC hearing over budget shortfall. April 2023: criticized $11M FY24 request as inadequate. June 2023: secured full AARO funding in SASC markup.",
+      "source_ids": []
+    },
+    {
+      "claim": "Chaired both major Senate UAP hearings",
+      "evidence_quality": "documented",
+      "evidence_detail": "April 19, 2023: SASC Emerging Threats hearing with AARO Director Kirkpatrick. Demanded AARO get raw sensor data access and whistleblower protections. November 19, 2024: hearing with new AARO Director Kosloski. AARO reported reviewing 1,600+ cases from 2021-June 2024.",
+      "source_ids": []
+    },
+    {
+      "claim": "AARO's 'no evidence' finding is 'definitely not case closed'",
+      "evidence_quality": "testimony_only",
+      "evidence_detail": "When asked if AARO's March 2024 historical report denying covert UFO programs settled the matter, Gillibrand publicly stated: 'Oh, it's definitely not case closed.' Called whistleblowers 'very thoughtful, serious people.' Willing to challenge the institution she built.",
+      "source_ids": []
+    }
+  ],
+  "financial_interests": {
+    "capture_level": "none",
+    "details": []
+  },
+  "campaign_funding": {
+    "defense_sector_total": "Minimal since 2018 no-corporate-PAC pledge. Pre-2018 some defense PAC contributions. Career donor profile dominated by securities/investment, law, real estate — consistent with New York senator.",
+    "top_defense_donors": [],
+    "conflict_note": "Gillibrand pledged no corporate PAC money in February 2018, covering the entire period of her UAP legislative work (Gillibrand Amendment was 2021). Prime defense contractors cannot give PAC money. Individual employee donations are possible but capped at $3,300 per election. Her financial exposure to defense industry pressure is notably lower than most SASC members. New York has military installations (Fort Drum, Watervliet Arsenal) creating constituent-service relationships with defense spending, but her donor profile does not show defense as a top-5 industry."
+  },
+  "assessment": {
+    "summary": "The most legislatively consequential senator on UAP disclosure. Built AARO, funded it against executive branch resistance, defended it from dismantlement, held it accountable through hearings, and co-sponsored the UAPDA. Five years of sustained bipartisan effort across two administrations, three AARO directors, and multiple congresses. This is not performance — it is the strongest institutional track record in the Senate.",
+    "reasoning": "Gillibrand's record separates her from every other legislator in the UAP space. She wrote the law that created AARO. When the executive branch underfunded it, she organized 16 senators, grilled the SecDef, and secured funding through committee markup — procedural grunt work, not camera time. She chaired both major Senate UAP hearings and used them to press on sensor access, whistleblower protections, and R&D funding. She publicly challenged AARO's own conclusions while defending its institutional existence. Her dual SASC + SSCI membership gives her the broadest statutory access of any UAP-engaged senator. Her no-corporate-PAC pledge since 2018 insulates her from the most direct defense contractor influence. Her primary bipartisan partner is Rubio. The counterweights: she was not a lead UAPDA sponsor (Schumer-Rounds lead), and she maintains classified discipline — never making dramatic public claims about what she's seen. Whether that's responsible discipline or risk-averse caution depends on what she actually knows.",
+    "last_updated": "2026-05-09"
+  },
+  "source_ids": []
+}

@@ -1,0 +1,61 @@
+{
+  "id": "garry-nolan",
+  "name": "Garry Nolan",
+  "aliases": "Dr. Garry P. Nolan",
+  "status": "active",
+  "bio": "Stanford immunologist holding the Rachford and Carlota A. Harris Endowed Chair in Pathology. 330+ peer-reviewed papers, ~80,000 citations, h-index ~104. Founded multiple biotech companies including Rigel Pharmaceuticals (NASDAQ: RIGL). Entered the UAP space when the CIA approached him to analyze brain scans of intelligence officers reporting anomalous health effects after UAP encounters. The direction of contact — CIA approaching him, not vice versa — distinguishes his entry point from nearly every other disclosure figure.",
+  "credentials": {
+    "academic": ["PhD Genetics, Stanford University (trained under Leonard Herzenberg)", "Postdoc under Nobel laureate David Baltimore", "Rachford and Carlota A. Harris Endowed Chair, Department of Pathology, Stanford School of Medicine", "330+ peer-reviewed publications, ~80,000 citations, h-index ~104", "50+ US patents, named one of Stanford's top 25 inventors", "Hans Sigrist Prize 2021 (single-cell analysis)", "Pioneered CyTOF, MIBI, and CODEX platforms"],
+    "military": [],
+    "intelligence": [],
+    "private_sector": ["Founded Rigel Pharmaceuticals (NASDAQ: RIGL)", "Founded Nodality, BINA (acquired by Roche for $110M), Apprise (acquired by Roche)", "Co-founded Akoya, IonPath, Scale, Cellformatica, Health Universe", "Co-founded Sol Foundation (2023, 501(c)(3) nonprofit UAP think tank)"],
+    "government": []
+  },
+  "ic_connection": {
+    "depth": "moderate",
+    "evidence_basis": "CIA contacted Nolan (~2011) to analyze blood work and MRI brain scans of intelligence officers, military pilots, and aerospace personnel who reported anomalous health effects after UAP encounters. This is Nolan's account given in multiple public interviews (Vice 2021, Stanford Magazine, Bialik Breakdown). Direction of contact is consistently stated and not publicly contradicted. He was brought in as a subject matter expert, not recruited as an agent or contractor.",
+    "agencies": ["CIA"]
+  },
+  "legitimacy_tier": "academic_researcher",
+  "narrative_frames": ["scientific"],
+  "claims": [
+    {
+      "claim": "Atacama skeleton is conclusively human, not alien",
+      "evidence_quality": "documented",
+      "evidence_detail": "Whole-genome sequencing confirmed a human female of Chilean descent with novel mutations in 7 genes linked to skeletal dysplasia. Published in Genome Research (2018), peer-reviewed, co-authored with Atul Butte. Independently verifiable. Debunked the alien hypothesis using his own lab's analysis.",
+      "source_ids": ["nolan-atacama-2018"]
+    },
+    {
+      "claim": "Brain scans of ~100 UAP-affected individuals show 5x-15x normal neuron density in the caudate-putamen region",
+      "evidence_quality": "testimony_only",
+      "evidence_detail": "Described in public interviews and presentations. Nolan interprets this as a pre-existing trait (high 'intuition' wiring) rather than damage. No peer-reviewed publication of this specific dataset identified.",
+      "source_ids": []
+    },
+    {
+      "claim": "Metamaterials with isotopic ratios significantly deviating from natural distributions suggest engineered origin",
+      "evidence_quality": "mixed",
+      "evidence_detail": "Analyzed materials including 1957 Ubatuba magnesium sample with Jacques Vallée using atomic probe tomography. Found anomalous isotopic ratios. Published in Progress in Aerospace Sciences (2022). Peer-reviewed but contested — not independently replicated.",
+      "source_ids": ["nolan-vallee-pas-2022"]
+    },
+    {
+      "claim": "UAP are real, represent non-human intelligence, and a program to study retrieved materials exists",
+      "evidence_quality": "testimony_only",
+      "evidence_detail": "Stated publicly on Tucker Carlson Tonight (Aug 2022) and at Sol Foundation symposia. Based on his analysis work and conversations with IC contacts. His reputation and academic standing give these statements weight, but they remain testimony from a scientist outside his primary field of expertise.",
+      "source_ids": []
+    }
+  ],
+  "financial_interests": {
+    "capture_level": "none",
+    "details": [
+      { "type": "other", "description": "Primary wealth from biotech companies (Rigel IPO, two Roche acquisitions, multiple active companies). Stanford endowed chair salary." },
+      { "type": "organization", "description": "Co-founded Sol Foundation (2023, 501(c)(3) nonprofit) — a think tank, not commercial venture." },
+      { "type": "other", "description": "No paid Substack, no book deals identified, no speaking fees as primary income." }
+    ]
+  },
+  "assessment": {
+    "summary": "Mainstream Stanford professor who entered the UAP space through legitimate scientific analysis, invited by the CIA rather than seeking IC access. Independently wealthy from biotech. His scientific credentials are unimpeachable in his own field; his UAP claims range from peer-reviewed (Atacama, metamaterials) to testimony-only (NHI existence).",
+    "reasoning": "Nolan's entry point distinguishes him from nearly everyone else: a tenured Stanford professor with a massive publication record and biotech wealth, contacted by the CIA for his analytical expertise. He didn't seek the UFO community — it found him through institutional channels. His Atacama work demonstrated scientific integrity (he published results that debunked the alien hypothesis, even though confirming it would have been more sensational). His metamaterials work with Vallée is published in peer-reviewed aerospace journals. His broader claims about NHI and retrieved materials are testimony-only but carry unusual weight due to his scientific standing and the documented CIA contact. Zero commercial capture — his UAP work generates no income relative to his biotech portfolio. The Sol Foundation is a nonprofit. Main limitation: his expertise is immunology/pathology, not aerospace engineering or physics. His materials analysis is rigorous but outside his primary field.",
+    "last_updated": "2026-05-09"
+  },
+  "source_ids": ["nolan-atacama-2018", "nolan-vallee-pas-2022"]
+}

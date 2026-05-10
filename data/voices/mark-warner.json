@@ -1,0 +1,56 @@
+{
+  "id": "mark-warner",
+  "name": "Mark Warner",
+  "aliases": "Sen. Warner",
+  "status": "active",
+  "bio": "Democratic Senator from Virginia. Chairman (2021-2025) then Vice Chairman (2025-present) of the Senate Select Committee on Intelligence. Member of the Gang of Eight — the smallest circle of congressional leadership entitled to notification of covert operations and the most sensitive intelligence matters. Built the legal scaffolding for UAP transparency: co-authored the secure UAP reporting channel, co-signed AARO accountability letters, and his committee unanimously passed the 'non-earth origin material' disclosure provision. But has never made a substantive public claim about what SSCI has been briefed on. When asked about David Grusch by name in May 2025, claimed he did not recall — despite Grusch's ICIG complaint being legally required to forward to SSCI in 2022. Represents Virginia, the defense/IC contractor capital of the United States. Net worth exceeding $215 million — second-wealthiest U.S. Senator.",
+  "credentials": {
+    "academic": ["J.D. Harvard Law School (1980)", "B.A. George Washington University (1977)"],
+    "military": [],
+    "intelligence": [],
+    "private_sector": ["Founded Columbia Capital (venture capital)", "Co-founded Capital Cellular Corporation (1989)", "Early investor in Nextel — built fortune through telecom spectrum trading"],
+    "government": ["U.S. Senator, Virginia (2009-present)", "Chairman, Senate Select Committee on Intelligence (2021-2025)", "Vice Chairman, SSCI (2025-present)", "Gang of Eight member", "Vice Chair, Senate Democratic Caucus", "69th Governor of Virginia (2002-2006)", "Chair, National Governors Association (2004-2005)"]
+  },
+  "ic_connection": {
+    "depth": "peripheral",
+    "evidence_basis": "No IC career, but as SSCI Chair/Vice Chair has statutory access to the most classified intelligence programs in the U.S. government. Gang of Eight member — receives notification of all covert actions per 50 U.S.C. 3091. SSCI oversight extends to all 18 IC agencies. The ICIG's 'credible and urgent' finding on Grusch was required by law to be forwarded to SSCI. Co-authored the 72-hour notification requirement for previously undisclosed UAP-related restricted-access programs.",
+    "agencies": []
+  },
+  "legitimacy_tier": "legislator",
+  "narrative_frames": ["controlled_disclosure"],
+  "claims": [
+    {
+      "claim": "Built legal scaffolding for UAP transparency through SSCI legislation",
+      "evidence_quality": "documented",
+      "evidence_detail": "Co-authored secure UAP reporting channel with Rubio (FY2022-2023 Intelligence Authorization Acts). His committee unanimously (17-0) passed FY2024 IAA containing Section 1104 — requires holders of 'non-earth origin or exotic UAP material' to notify AARO within 60 days and make materials available within 180 days. Co-signed February 2023 AARO funding letter (14 senators) and April 2023 accountability letter to DOD/ODNI demanding compliance.",
+      "source_ids": []
+    },
+    {
+      "claim": "Demanded AARO accountability for failing congressional mandates",
+      "evidence_quality": "documented",
+      "evidence_detail": "April/May 2023: Warner-Rubio letter to SecDef Austin and DNI Haines documented specific failures — no public witness portal despite mandate, AARO Twitter with 31,000 followers and zero posts, no strategic communications, no deputy director appointed (legally required). Demanded regular congressional briefings on AARO witness interviews.",
+      "source_ids": []
+    },
+    {
+      "claim": "Claimed not to recall David Grusch when asked directly",
+      "evidence_quality": "documented",
+      "evidence_detail": "May 21, 2025: interviewed by Ask a Pol (Matt Laslo) in Capitol basement. Claimed he did not recall the name 'David Grusch.' Deflected on 'Immaculate Constellation' with humor. Office later responded: 'short answer is no comment.' This is the SSCI Vice Chairman claiming no memory of the whistleblower whose ICIG complaint was legally required to be forwarded to his committee and who was the subject of international media coverage and congressional hearings.",
+      "source_ids": []
+    }
+  ],
+  "financial_interests": {
+    "capture_level": "none",
+    "details": []
+  },
+  "campaign_funding": {
+    "defense_sector_total": "Not precisely extracted (OpenSecrets paywall). Career top industry is Securities & Investment (~$2.6M). Top visible donors skew financial services (JP Morgan Chase, Blackstone, Columbia Capital) rather than defense primes.",
+    "top_defense_donors": [],
+    "conflict_note": "Virginia is the defense/IC contractor capital of the United States. Four of the five largest global defense contractors are headquartered in Northern Virginia. 38 of the top 100 global defense companies operate in Fairfax County alone. Booz Allen Hamilton, Northrop Grumman, Peraton, SAIC, Leidos, CACI all have major Virginia presence. Any disclosure that disrupts classified programs run by these companies disrupts Virginia's largest employers. Warner's $215M personal net worth means he is less dependent on any single donor class than most senators, but the structural incentive for a cautious, procedural approach over aggressive disclosure is the strongest of any UAP-engaged senator. His defense-sector exposure as a three-term Virginia senator with SSCI chairmanship is likely substantial even if not visible in top-line donor summaries."
+  },
+  "assessment": {
+    "summary": "Institutional enabler, not champion. Builds the legal architecture for UAP transparency but never personally pushes the door open. Occupies the most structurally critical gatekeeper position in the Senate for UAP disclosure — as SSCI Chair/Vice Chair he controls which intelligence reaches the full committee. His pattern: procedural support (funding letters, reporting mandates, secure channels) without substantive public claims about what he knows.",
+    "reasoning": "Warner's record shows a split between procedural support and personal engagement. On the procedural side: he co-authored the secure reporting channel, his committee unanimously passed the 'non-earth origin material' provision, he co-signed accountability letters, he pushed AARO funding. This is real institutional work. But compare to Rubio, who publicly stated 'high-level current and former officials with firsthand knowledge' of reverse-engineering programs have spoken to the committee — Warner has said nothing comparable. His 'I do not recall' on Grusch is either genuine inattention (unlikely for a Committee Chairman) or deliberate distancing. The Virginia factor: his state is home to the defense/IC contractor ecosystem that would be most disrupted by disclosure. This does not prove capture but establishes the structural incentive for caution. His gatekeeper power is immense — he could accelerate disclosure with SSCI subpoena authority or block it simply by declining to exercise oversight. His actual pattern is the middle path: build the scaffolding, let others climb it.",
+    "last_updated": "2026-05-09"
+  },
+  "source_ids": []
+}

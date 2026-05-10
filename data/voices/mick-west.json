@@ -1,0 +1,54 @@
+{
+  "id": "mick-west",
+  "name": "Mick West",
+  "aliases": "",
+  "status": "active",
+  "bio": "British-American video game programmer turned skeptical investigator. Co-founded Neversoft Entertainment, programmed the first five Tony Hawk's Pro Skater games. Retired from games before age 40. Founded Metabunk.org (2010) as a platform for investigating conspiracy theories and UAP claims. Built Sitrec, an open-source 3D situation-recreation tool for analyzing UAP footage. Elected Fellow of the Committee for Skeptical Inquiry (2020).",
+  "credentials": {
+    "academic": [],
+    "military": [],
+    "intelligence": [],
+    "private_sector": ["Co-founder, Neversoft Entertainment (1994)", "Video game programming — Tony Hawk's Pro Skater series", "Founded Metabunk.org (2010)", "Developed Sitrec (MIT license) — open-source 3D UAP analysis tool"],
+    "government": []
+  },
+  "ic_connection": {
+    "depth": "none_documented",
+    "evidence_basis": "Independent civilian skeptic. No security clearances, government funding, or advisory roles. No IC connections of any kind.",
+    "agencies": []
+  },
+  "legitimacy_tier": "debunker",
+  "narrative_frames": ["debunk"],
+  "claims": [
+    {
+      "claim": "GoFast UAP video shows a balloon, not a fast-moving anomalous object — apparent speed is parallax from the filming jet",
+      "evidence_quality": "documented",
+      "evidence_detail": "West's trigonometric analysis showed the object was at ~13,000 ft drifting at ~45 mph consistent with wind. AARO's official 2024 analysis independently reached the same conclusion, confirming West's earlier work.",
+      "source_ids": ["west-gofast-analysis"]
+    },
+    {
+      "claim": "Gimbal UAP video shows rotating IR glare, not a physically rotating craft",
+      "evidence_quality": "mixed",
+      "evidence_detail": "Hypothesis that apparent rotation is an artifact of ATFLIR pod optics rotating to maintain track. Remains actively disputed — stabilized footage analysis suggests the rotation does not track with expected camera motion. The hypothesis is geometrically plausible but not conclusively demonstrated.",
+      "source_ids": ["west-gimbal-analysis"]
+    },
+    {
+      "claim": "Most viral UAP videos have prosaic explanations (Starlink trains, bokeh, lens flare, etc.)",
+      "evidence_quality": "mixed",
+      "evidence_detail": "Has correctly identified multiple viral videos as Starlink, bokeh artifacts, or conventional aircraft using reproducible geometric analysis. His methodology (3D reconstruction, trigonometry, camera modeling) is sound. But applying it as a universal template risks dismissing cases where the prosaic explanation is speculative.",
+      "source_ids": []
+    }
+  ],
+  "financial_interests": {
+    "capture_level": "none",
+    "details": [
+      { "type": "book", "description": "'Escaping the Rabbit Hole' (2018, revised 2023)." },
+      { "type": "other", "description": "YouTube channel, Metabunk.org. Semi-retired on video game industry wealth. States he does not need income from skepticism work." }
+    ]
+  },
+  "assessment": {
+    "summary": "The most rigorous debunker in the UAP space. His GoFast analysis was confirmed by AARO. His methodology is open-source and reproducible. His blind spot: applying asymmetric evidentiary standards (demanding extraordinary evidence for anomalous claims while offering speculative prosaic alternatives) and systematically dismissing trained military witness testimony and multi-sensor data.",
+    "reasoning": "West's inclusion is essential — a credible disclosure tool must present the debunker perspective honestly. His GoFast work proves rigorous skepticism catches real errors. His Gimbal work shows it can also overreach. His analytical tools (Sitrec) are open-source and reproducible, which is a genuine epistemic virtue. No financial capture — independently wealthy from game industry. No IC connections. His limitations: (1) analyses are video-only, systematically deprioritizing pilot testimony, radar data, and multi-sensor fusion that distinguish the strongest UAP cases from camera artifacts; (2) asymmetric evidentiary standards — prosaic hypotheses are not automatically correct simply because they are prosaic; (3) his confident claims about ATFLIR pod optics exceed his aerospace credentials, which he acknowledges. He is most useful when analyzing specific footage and least useful when dismissing entire categories of evidence he hasn't examined.",
+    "last_updated": "2026-05-09"
+  },
+  "source_ids": ["west-gofast-analysis", "west-gimbal-analysis"]
+}

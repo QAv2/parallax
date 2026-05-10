@@ -1,0 +1,55 @@
+{
+  "id": "tom-delonge",
+  "name": "Tom DeLonge",
+  "aliases": "Thomas Matthew DeLonge Jr.",
+  "status": "active",
+  "bio": "Blink-182 co-founder who pivoted to UAP disclosure advocacy circa 2015. Founded To The Stars Academy (TTSA) in October 2017, assembling former intelligence, defense, and aerospace officials to pursue what he describes as managed public disclosure. The central case study in the managed disclosure hypothesis: a rock star with no credentials who somehow recruited a former DASD, CIA scientists, and DoD insiders into a public benefit corporation.",
+  "credentials": {
+    "academic": [],
+    "military": [],
+    "intelligence": [],
+    "private_sector": ["Co-founder/guitarist, Blink-182", "Founder and CEO, To The Stars Academy of Arts & Science (2017)"],
+    "government": []
+  },
+  "ic_connection": {
+    "depth": "moderate",
+    "evidence_basis": "WikiLeaks Podesta emails (2016, primary source) document: Major General William McCasland (ret., AFRL commander, Wright-Patterson AFB) 'helped assemble' DeLonge's advisory team. Rob Weiss (EVP/GM, Lockheed Martin Skunk Works) actively emailing DeLonge for updates. Discussion of White House disclosure memo coordinating DoD, DNI, NOAA. TTSA SEC filings document recruitment of Elizondo, Mellon, Puthoff, Jim Semivan (former CIA), Steve Justice (former Lockheed ADP director). The Podesta emails are not self-reported — they are leaked primary source material. Whether DeLonge was chosen as a vehicle or managed as a useful amplifier is the open question.",
+    "agencies": ["DoD (via TTSA recruits)", "CIA (via Semivan)"]
+  },
+  "legitimacy_tier": "commercial_promoter",
+  "narrative_frames": ["controlled_disclosure", "commercial", "threat"],
+  "claims": [
+    {
+      "claim": "Senior IC/military officials chose him as a civilian vehicle for managed disclosure",
+      "evidence_quality": "mixed",
+      "evidence_detail": "Self-reported, but the Podesta emails and the caliber of TTSA recruits provide strong circumstantial support. A two-star general assembling an advisory team for a rock star is historically anomalous. Either genuinely selected or being managed.",
+      "source_ids": ["podesta-emails-delonge", "ttsa-sec-filings"]
+    },
+    {
+      "claim": "TTSA would bridge classified programs and the public",
+      "evidence_quality": "mixed",
+      "evidence_detail": "Partially validated: TTSA released the three Navy UAP videos that drove the 2017 NYT story. U.S. Army signed a CRADA with TTSA in 2019. But TTSA's serious personnel (Elizondo, Mellon, Justice) all departed, leaving DeLonge with the entertainment/publishing side.",
+      "source_ids": ["nyt-aatip-2017", "ttsa-sec-filings"]
+    },
+    {
+      "claim": "'Sekret Machines' fiction series contains real classified information disguised as narrative",
+      "evidence_quality": "unfalsifiable",
+      "evidence_detail": "Unverifiable by design. No independent confirmation that classified information was provided or is present in the fiction.",
+      "source_ids": []
+    }
+  ],
+  "financial_interests": {
+    "capture_level": "high",
+    "details": [
+      { "type": "organization", "description": "TTSA Reg A+ stock offering targeted $50M, raised ~$2.5M. SEC filings showed $37.4M stockholders' deficit by June 2018. Cash on hand: $129,534. Offering terminated September 2021." },
+      { "type": "book", "description": "Sekret Machines series (fiction and nonfiction companion volumes)." },
+      { "type": "other", "description": "History Channel show 'Unidentified,' merchandise, entertainment IP." }
+    ]
+  },
+  "assessment": {
+    "summary": "The managed disclosure case study. No personal credentials, but documented connections to a two-star general, Skunk Works executive, and successful recruitment of senior IC/DoD officials create a genuine puzzle. The serious players all eventually left TTSA.",
+    "reasoning": "The Podesta emails are the key evidence and they're not self-reported — they're leaked primary source material showing a USAF general assembling DeLonge's team and a Skunk Works executive engaged. This is not something a random celebrity obtains. TTSA did achieve real results (Navy video release, Army CRADA). But the financial trajectory ($37.4M deficit, $129K cash) and departure of all serious personnel suggest the organizational vehicle failed even if the initial connections were real. DeLonge now holds the entertainment/publishing assets. The two credible readings: (1) he was genuinely selected as a sympathetic public face for managed disclosure, and the project worked for a while before institutional resistance killed it; (2) he was managed as a useful amplifier who could be controlled and eventually sidelined. The Podesta emails support either reading. The financial capture is high — TTSA was always partly a commercial enterprise funded by public stock offering.",
+    "last_updated": "2026-05-09"
+  },
+  "source_ids": ["podesta-emails-delonge", "ttsa-sec-filings", "nyt-aatip-2017"]
+}

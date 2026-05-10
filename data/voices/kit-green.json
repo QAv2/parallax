@@ -1,0 +1,48 @@
+{
+  "id": "kit-green",
+  "name": "Kit Green",
+  "aliases": "Dr. Christopher 'Kit' Green",
+  "status": "active",
+  "bio": "Physician, neuroscientist, and former CIA officer. Spent 20+ years in the CIA's Office of Scientific Intelligence (approximately 1969-1985) as a life sciences analyst evaluating foreign biomedical intelligence and anomalous phenomena reporting. After CIA, became professor of forensic neuroimaging at Wayne State University School of Medicine. Part of the Puthoff-Davis-Green triangle — three IC-connected scientists who have circulated through overlapping UAP and consciousness research for five decades.",
+  "credentials": {
+    "academic": ["MD, Universidad Autonoma de Guadalajara (validated through US residency/board certification)", "PhD Neurosciences", "Professor, Department of Diagnostic Radiology and Psychiatry/Behavioral Neurosciences, Wayne State University School of Medicine"],
+    "military": [],
+    "intelligence": ["CIA Office of Scientific Intelligence (~1969-1985)", "Primary CIA analyst evaluating anomalous phenomena reporting during 1970s-80s", "Reviewed Soviet parapsychology intelligence", "Read into SRI remote viewing program (SCANATE/STAR GATE) as CIA's in-house scientific evaluator of Puthoff/Targ results"],
+    "private_sector": ["Consulting relationships with Bigelow-affiliated entities"],
+    "government": []
+  },
+  "ic_connection": {
+    "depth": "deep",
+    "evidence_basis": "CIA employment confirmed. Served in Office of Scientific Intelligence as life sciences analyst. Was the Agency's primary evaluator of anomalous phenomena reporting. Read into the SRI remote viewing program as CIA's in-house scientific evaluator. Advisory role in BAASS/AAWSAP documented in 'Skinwalkers at the Pentagon.' Specific access level and classified material reviewed rest primarily on his statements plus corroboration from Puthoff, Davis, and Lacatski — all members of the same network.",
+    "agencies": ["CIA"]
+  },
+  "legitimacy_tier": "credentialed_insider",
+  "narrative_frames": ["scientific", "consciousness"],
+  "claims": [
+    {
+      "claim": "Examined classified photographic and film evidence of UAP during CIA tenure",
+      "evidence_quality": "testimony_only",
+      "evidence_detail": "Green's own statement. Cannot be independently verified due to classification. Consistent with his documented role evaluating anomalous phenomena for CIA's Office of Scientific Intelligence.",
+      "source_ids": []
+    },
+    {
+      "claim": "Medical analysis of UAP-affected individuals reveals patterns of brain lesions and white matter disease",
+      "evidence_quality": "mixed",
+      "evidence_detail": "Described in professional contexts and through AAWSAP-era 'Edgewood' medical study concept. His medical credentials and Wayne State faculty position lend weight. No peer-reviewed publication of this specific UAP-related dataset identified. Parallels Garry Nolan's independent brain scan work.",
+      "source_ids": ["skinwalkers-pentagon-2021"]
+    }
+  ],
+  "financial_interests": {
+    "capture_level": "none",
+    "details": [
+      { "type": "consulting", "description": "Consulting relationships with Bigelow-affiliated entities. Academic salary at Wayne State." },
+      { "type": "other", "description": "No known commercial UAP ventures, books, or speaking circuit income." }
+    ]
+  },
+  "assessment": {
+    "summary": "Former CIA scientific intelligence officer who represents the Agency's direct involvement in UAP research through the scientific pathway. Part of the Puthoff-Davis-Green triangle — three IC scientists maintaining UAP involvement across five decades. Clinical/scientific posture, zero commercial capture.",
+    "reasoning": "Green's CIA employment is confirmed and his role evaluating anomalous phenomena is consistent with the Office of Scientific Intelligence's documented mandate. His sustained engagement over decades (CIA in the 1970s-80s, NIDS in the 1990s, BAASS/AAWSAP in the 2000s-2010s) signals either genuine scientific conviction or an authorized monitoring/participation role. The Puthoff-Davis-Green triangle is the most persistent IC-connected research network in the UAP space — they've worked together or adjacent across SRI, EarthTech, NIDS, BAASS, and AAWSAP. Green's medical approach (brain lesions, physiological effects) provides a falsifiable research pathway that most UAP claims lack. His clinical posture and zero commercial capture distinguish him from advocacy-oriented figures. Limitation: independent verification of classified-side claims is inherently limited; corroboration comes from within the same network.",
+    "last_updated": "2026-05-09"
+  },
+  "source_ids": ["skinwalkers-pentagon-2021", "cia-stargate-foia"]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "chuck-schumer",
+  "name": "Chuck Schumer",
+  "aliases": "Sen. Charles Schumer",
+  "status": "active",
+  "bio": "Democratic Senator from New York, former Senate Majority Leader. Co-author of the UAP Disclosure Act (UAPDA) of 2023 and 2024, modeled after the JFK Assassination Records Collection Act. Publicly condemned the House conference committee for gutting the UAPDA. Explicitly framed the fight as Congress versus entities that 'blocked and obfuscated disclosure for decades.'",
+  "credentials": {
+    "academic": [],
+    "military": [],
+    "intelligence": [],
+    "private_sector": [],
+    "government": ["U.S. Senator, New York (1999-present)", "Former Senate Majority Leader", "Judiciary Committee"]
+  },
+  "ic_connection": { "depth": "none_documented", "evidence_basis": "Elected official.", "agencies": [] },
+  "legitimacy_tier": "legislator",
+  "narrative_frames": ["controlled_disclosure", "whistleblower"],
+  "claims": [
+    {
+      "claim": "Authored the UAPDA to establish a presidentially appointed review board with subpoena power and presumption of public disclosure for all UAP records",
+      "evidence_quality": "documented",
+      "evidence_detail": "The UAPDA passed the Senate but was significantly watered down in House conference (Turner/Rogers). Schumer publicly condemned the gutting. Reintroduced for FY2025 NDAA with Rounds.",
+      "source_ids": ["uapda-schumer-2023"]
+    }
+  ],
+  "financial_interests": { "capture_level": "none", "details": [] },
+  "campaign_funding": {
+    "defense_sector_total": "~$387K defense sector in 2022 cycle — small share of $41M+ total",
+    "top_defense_donors": [],
+    "conflict_note": "Defense is not a top-5 industry for Schumer. His top donors are Wall Street firms. Low defense dependency means the UAPDA doesn't threaten his funding base."
+  },
+  "assessment": {
+    "summary": "The most powerful congressional voice for UAP disclosure by virtue of position. Former Majority Leader authoring JFK-Act-style disclosure legislation is unprecedented institutional weight. Low defense sector dependency.",
+    "reasoning": "Schumer's authorship of the UAPDA is the single most significant legislative action in UAP disclosure history. The bill's structure — presidential review board, subpoena power, presumption of disclosure — was explicitly designed to overcome the military-industrial blockade. His willingness to publicly condemn the House conference for gutting it signals genuine commitment rather than performative action. His $387K in defense funding is negligible against his $41M+ total — defense is not a constituency he needs to protect. The UAPDA has failed twice in House conference. Whether Schumer can find a path through the Turner/Rogers blockade remains the central legislative question.",
+    "last_updated": "2026-05-09"
+  },
+  "source_ids": ["uapda-schumer-2023"]
+}

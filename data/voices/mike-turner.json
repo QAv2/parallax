@@ -1,0 +1,40 @@
+{
+  "id": "mike-turner",
+  "name": "Mike Turner",
+  "aliases": "Rep. Mike Turner",
+  "status": "active",
+  "bio": "Republican Representative for Ohio's 10th district. Former Chair of the House Intelligence Committee. Led the coalition that gutted the UAPDA in House conference, stripping the eminent domain provision that would have compelled defense contractors to surrender recovered materials. His district includes Wright-Patterson AFB. Career recipient of $186,250 from Lockheed Martin.",
+  "credentials": {
+    "academic": [],
+    "military": [],
+    "intelligence": [],
+    "private_sector": [],
+    "government": ["U.S. Representative, OH-10", "Former Chair, House Permanent Select Committee on Intelligence"]
+  },
+  "ic_connection": {
+    "depth": "none_documented",
+    "evidence_basis": "Elected official. Intelligence Committee chair gives access to classified briefings but is an oversight role, not IC employment.",
+    "agencies": []
+  },
+  "legitimacy_tier": "legislator",
+  "narrative_frames": ["controlled_disclosure"],
+  "claims": [],
+  "financial_interests": {
+    "capture_level": "none",
+    "details": []
+  },
+  "campaign_funding": {
+    "defense_sector_total": "Significant — top defense recipient in context of UAPDA opposition",
+    "top_defense_donors": [
+      { "name": "Lockheed Martin", "amount": "$186,250", "cycle": "career", "notes": "Lockheed Martin is the most frequently named contractor alleged to hold recovered UAP materials" },
+      { "name": "Northrop Grumman", "amount": "$12,000 career / $7,500 in 2023-2024", "cycle": "career + 2024", "notes": "Spike in donations during the UAPDA fight" }
+    ],
+    "conflict_note": "Turner's district includes Wright-Patterson AFB — historically associated with UAP crash retrieval claims (Roswell debris allegedly sent there). He led the effort to strip the UAPDA's eminent domain provision, which would have compelled contractors to surrender recovered materials. The same contractors fund his campaigns. This is the clearest documented conflict of interest in the UAP disclosure fight."
+  },
+  "assessment": {
+    "summary": "The primary congressional obstacle to UAP disclosure. Led the coalition that gutted the UAPDA's eminent domain provision — the clause that would have forced defense contractors to return recovered materials. Career recipient of $186,250 from the contractor most frequently named as holding those materials.",
+    "reasoning": "Turner is the conflict map's anchor point. The UAPDA's eminent domain provision was specifically designed to address the allegation that defense contractors possess recovered materials of unknown origin and have kept them from congressional oversight. Turner stripped that provision. His career funding from Lockheed Martin ($186,250) — the contractor most frequently named in crash retrieval allegations — creates a documented financial connection between the entity blocking disclosure and the entities alleged to benefit from secrecy. His district's connection to Wright-Patterson AFB adds geographic alignment. Northrop Grumman donations spiked during the UAPDA fight ($7,500 in 2023-2024). Whether this represents corruption or genuine national security judgment is the open question — but the financial connection is documented, not speculative.",
+    "last_updated": "2026-05-09"
+  },
+  "source_ids": []
+}

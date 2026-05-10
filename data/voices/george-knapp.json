@@ -1,0 +1,48 @@
+{
+  "id": "george-knapp",
+  "name": "George Knapp",
+  "aliases": "",
+  "status": "active",
+  "bio": "Investigative journalist at KLAS-TV (CBS, Las Vegas) for four decades. Broke the Bob Lazar/Area 51 story in 1989, which became the foundational modern UAP disclosure narrative. Co-authored 'Skinwalkers at the Pentagon' (2021) with AAWSAP program manager James Lacatski. Multiple Emmy and Edward R. Murrow awards. Credentialed journalist now operating in advocate mode.",
+  "credentials": {
+    "academic": [],
+    "military": [],
+    "intelligence": [],
+    "private_sector": ["Investigative journalist, KLAS-TV Las Vegas (4 decades)", "Multiple Emmy awards for investigative journalism", "Edward R. Murrow Award recipient"],
+    "government": []
+  },
+  "ic_connection": {
+    "depth": "peripheral",
+    "evidence_basis": "Not IC himself, but has cultivated deep IC-adjacent relationships through investigative work. Co-authored with AAWSAP program manager James Lacatski (DIA). Long-term relationship with Bob Bigelow (NIDS, AAWSAP contractor, Skinwalker Ranch). Source relationship with Bob Lazar since 1989. Traveled to USSR/Russia in early 1990s to investigate Soviet UFO files. He operates from the journalist side but co-authoring with the program manager collapses the source-journalist boundary.",
+    "agencies": []
+  },
+  "legitimacy_tier": "journalist_investigator",
+  "narrative_frames": ["whistleblower", "scientific"],
+  "claims": [
+    {
+      "claim": "Bob Lazar's account of S-4/Area 51 is credible",
+      "evidence_quality": "testimony_only",
+      "evidence_detail": "Knapp staked his professional reputation on Lazar's account in 1989 and has defended it for 35+ years despite persistent credential disputes. He documented Lazar's LANL directory listing. His commitment to the narrative suggests either deep conviction based on unpublished evidence or advocacy overriding journalistic detachment.",
+      "source_ids": ["knapp-klas-1989"]
+    },
+    {
+      "claim": "AAWSAP/Skinwalker Ranch research produced anomalous evidence",
+      "evidence_quality": "mixed",
+      "evidence_detail": "Co-authored 'Skinwalkers at the Pentagon' with the DIA program manager. The program's existence and DIA funding are documented. Specific anomalous claims are primarily witness testimony from ranch personnel.",
+      "source_ids": ["skinwalkers-pentagon-2021"]
+    }
+  ],
+  "financial_interests": {
+    "capture_level": "low",
+    "details": [
+      { "type": "book", "description": "Co-authored 'Hunt for the Skinwalker' (2005) and 'Skinwalkers at the Pentagon' (2021)." },
+      { "type": "speaking", "description": "Regular Coast to Coast AM guest/fill-in host. Conference appearances." }
+    ]
+  },
+  "assessment": {
+    "summary": "Credentialed journalist who crossed from reporter to advocate. Began as investigative reporter, now co-authors with IC program managers and defends contested sources for 35+ years. The journalist-advocate tension is the central diagnostic question.",
+    "reasoning": "Knapp's journalism credentials are real — Emmys, Murrow Award, four decades at a major CBS affiliate. His 1989 Lazar story was genuine investigative work. But the trajectory shows a shift: co-authoring with the AAWSAP program manager he once would have covered as a source collapses the source-journalist boundary. Defending Lazar for 35+ years despite persistent credential challenges suggests commitment to narrative over falsifiability. His Coast to Coast AM presence places him in an entertainment context. He is now a participant in the disclosure apparatus, not solely an observer. Low financial capture (book royalties and speaking, modest compared to entertainment-tier figures), but the books depend on the story's credibility. Best classified as a credentialed journalist operating in advocate mode — the transition happened gradually and may not be fully conscious.",
+    "last_updated": "2026-05-09"
+  },
+  "source_ids": ["knapp-klas-1989", "skinwalkers-pentagon-2021"]
+}

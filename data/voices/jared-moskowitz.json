@@ -1,0 +1,64 @@
+{
+  "id": "jared-moskowitz",
+  "name": "Jared Moskowitz",
+  "aliases": "Rep. Moskowitz",
+  "status": "active",
+  "bio": "Democratic Representative for Florida's 23rd district (Broward County). Co-chair of the bipartisan Congressional UAP Caucus — the only Democrat in a leadership position. Ranking Member of the House Foreign Affairs Subcommittee on Oversight & Intelligence. Former Vice Ranking Member on House Oversight during the 118th Congress, when the landmark UAP hearings occurred. Former Director of Florida Division of Emergency Management (appointed by DeSantis — a Democrat appointed by a Republican governor). Graduate of Marjory Stoneman Douglas High School. Centrist Democrat — only Democrat to join DOGE caucus. His UAP escalation pattern is notable: from 'we should have disclosure' (July 2023) to 'many of Grusch's claims have merit' (January 2024) to 'we are definitely being lied to' (November 2024).",
+  "credentials": {
+    "academic": ["B.A. Political Science, George Washington University", "J.D. Nova Southeastern University"],
+    "military": [],
+    "intelligence": [],
+    "private_sector": ["Attorney (Florida Bar, 2008)"],
+    "government": ["U.S. Representative, FL-23 (2023-present)", "Co-chair, Congressional UAP Caucus", "Ranking Member, House Foreign Affairs Subcommittee on Oversight & Intelligence (119th Congress)", "Former Vice Ranking Member, House Oversight Subcommittee on Cybersecurity, IT, and Government Innovation (118th Congress)", "Director, Florida Division of Emergency Management (2019-2021)", "Florida House of Representatives, District 97 (2012-2019)", "Broward County Commissioner (2022)"]
+  },
+  "ic_connection": {
+    "depth": "none_documented",
+    "evidence_basis": "No IC or military background. Institutional access through committee positions. Participated in classified ICIG briefing January 12, 2024 with Inspector General Thomas Monheim. Current Ranking Member on Foreign Affairs Oversight & Intelligence subcommittee gives oversight of State Department's Bureau of Intelligence and Research. Has referenced classified briefing content in general terms while maintaining classification discipline.",
+    "agencies": []
+  },
+  "legitimacy_tier": "legislator",
+  "narrative_frames": ["whistleblower", "controlled_disclosure"],
+  "claims": [
+    {
+      "claim": "After classified ICIG briefing, stated 'many of Grusch's claims have merit'",
+      "evidence_quality": "testimony_only",
+      "evidence_detail": "January 12, 2024: after 90-minute classified briefing with ICIG Thomas Monheim, Moskowitz stated: 'Based on what we heard, many of Grusch's claims have merit.' Added: 'This is the first real briefing that we've had... this one actually moved the needle.' Among the strongest congressional validations of Grusch's crash retrieval allegations on record.",
+      "source_ids": []
+    },
+    {
+      "claim": "Members of Congress were told not to ask certain questions at their own hearings",
+      "evidence_quality": "testimony_only",
+      "evidence_detail": "November 13, 2024 hearing: Moskowitz stated 'Many of us were told not to ask some of you certain questions on certain topics.' This claim — that members of Congress were pressured to avoid specific lines of questioning at a hearing they organized — was a significant disclosure about institutional resistance to UAP transparency.",
+      "source_ids": []
+    },
+    {
+      "claim": "Used NDA paradox to argue crash retrieval programs exist",
+      "evidence_quality": "documented",
+      "evidence_detail": "November 2024 hearing: leveraging his legal background, Moskowitz noted Elizondo's NDA specifically prohibited discussing crash retrieval. His 'Fight Club' argument: if crash retrieval programs don't exist, why would a DoD NDA specifically prohibit discussing them? You can't have a rule about not talking about something if it doesn't exist.",
+      "source_ids": []
+    },
+    {
+      "claim": "'We are definitely being lied to'",
+      "evidence_quality": "testimony_only",
+      "evidence_detail": "Direct quote from November 2024 hearing, widely reported. Part of his escalating language pattern across three hearings/briefings.",
+      "source_ids": []
+    }
+  ],
+  "financial_interests": {
+    "capture_level": "none",
+    "details": []
+  },
+  "campaign_funding": {
+    "defense_sector_total": "No significant defense contractor PAC money identified (~$2.36M total raised 2024 cycle). Top donor is AIPAC ($354,598).",
+    "top_defense_donors": [
+      { "name": "SpaceX PAC", "amount": "$10,000", "cycle": "2024", "notes": "Dual-use defense/commercial — SpaceX holds DoD launch contracts" }
+    ],
+    "conflict_note": "Moskowitz's funding profile does not create an obvious conflict with his UAP transparency position. Top donor is AIPAC, not defense contractors. No Lockheed Martin, Northrop Grumman, Raytheon, or Boeing PAC money in available FEC data. The absence of defense prime funding makes him structurally independent from the industry most implicated in UAP retrieval allegations."
+  },
+  "assessment": {
+    "summary": "The Democratic anchor of bipartisan UAP transparency. Co-chairs the UAP Caucus, participated in both landmark hearings and the classified ICIG briefing, and produces the most legally precise questioning of any House member on UAP. His escalating language from 2023-2024 suggests he has received information that progressively convinced him. Not a crusader by temperament — a centrist Democrat who concluded the evidence warrants disclosure.",
+    "reasoning": "Moskowitz's credibility rests on three pillars: his centrist positioning (only Democrat in DOGE caucus, DeSantis appointee) makes him hard to dismiss as ideologically motivated; his legal training produces precise questioning (the NDA paradox, the misappropriation-of-funds line); and his escalation pattern suggests genuine conviction rather than performance. His January 2024 statement that Grusch's claims 'have merit' based on the ICIG briefing is among the strongest congressional validations on record. His November 2024 claim that members were told not to ask certain questions is either a significant disclosure about institutional resistance or a dramatic framing choice — but coming from a centrist with legal training, it carries weight. His April 2026 statements about missing/dead nuclear program personnel represent his most aggressive claims yet. The structural question: he is co-chair of the UAP Caucus alongside Burchett, meaning the caucus's bipartisan credibility depends partly on him. If Moskowitz walked away, the caucus becomes a Republican operation.",
+    "last_updated": "2026-05-09"
+  },
+  "source_ids": []
+}

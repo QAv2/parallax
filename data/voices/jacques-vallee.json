@@ -1,0 +1,60 @@
+{
+  "id": "jacques-vallee",
+  "name": "Jacques Vallée",
+  "aliases": "Jacques Fabrice Vallée",
+  "status": "active",
+  "bio": "French-American computer scientist, venture capitalist, and ufologist. Pioneered computational approaches to anomalous phenomena research across six decades. Co-developed early ARPANET infrastructure and the first computerized mapping of Mars for NASA. Maintained parallel careers in technology, venture capital, and UFO research. Widely regarded as the most intellectually rigorous researcher in the history of UFO studies.",
+  "credentials": {
+    "academic": ["BS Mathematics, Sorbonne", "MS Astrophysics, University of Lille", "PhD Computer Science, Northwestern University (1967)"],
+    "military": [],
+    "intelligence": [],
+    "private_sector": ["SRI International — network information systems (overlapped with Puthoff's remote viewing program, though Vallée was not a participant)", "Silicon Valley venture capital — principal in several firms, invested in 60+ technology startups", "NASA — co-developed first computerized Mars mapping"],
+    "government": []
+  },
+  "ic_connection": {
+    "depth": "peripheral",
+    "evidence_basis": "SRI International tenure overlapped with Puthoff/Targ remote viewing program, but Vallée describes himself as outside observer, not participant. Consulted informally with U.S. and French government officials on UAP over decades — interactions documented in contemporaneous detail in his 4-volume 'Forbidden Science' journals. No formal IC employment. This independence is a distinguishing feature.",
+    "agencies": []
+  },
+  "legitimacy_tier": "academic_researcher",
+  "narrative_frames": ["scientific"],
+  "claims": [
+    {
+      "claim": "The interdimensional hypothesis: UFO phenomena behave more like a control system or consciousness-interactive phenomenon than spacecraft from another planet",
+      "evidence_quality": "mixed",
+      "evidence_detail": "Theoretical framework supported by pattern analysis across thousands of cataloged cases. Articulated in 'Passport to Magonia' (1969) and 'Dimensions' (1988). Well-argued but unfalsifiable in its current form. Challenges both naive ET explanation and debunker dismissal.",
+      "source_ids": ["vallee-passport-magonia", "vallee-dimensions"]
+    },
+    {
+      "claim": "UFO entity behavior is inconsistent with the extraterrestrial hypothesis (too anthropomorphic, too numerous, too absurd for interstellar visitors conducting scientific survey)",
+      "evidence_quality": "mixed",
+      "evidence_detail": "Analytical argument based on case pattern analysis. Internally consistent and well-reasoned. Not a claim about physical evidence but about the interpretive framework applied to the evidence.",
+      "source_ids": ["vallee-passport-magonia"]
+    },
+    {
+      "claim": "Governments actively promote false UFO narratives as cover for classified programs and to discredit witnesses",
+      "evidence_quality": "corroborated",
+      "evidence_detail": "Documented through Vallée's own insider interactions in the 4-volume 'Forbidden Science' journal series (primary-source quality). Consistent with documented USAF/CIA disinformation campaigns (Robertson Panel, etc.).",
+      "source_ids": ["vallee-forbidden-science"]
+    },
+    {
+      "claim": "Physical metamaterials from alleged UFO events warrant scientific analysis",
+      "evidence_quality": "mixed",
+      "evidence_detail": "Participated in analysis through Council on Advanced Science. Some materials forwarded to TTSA. Physical evidence chain partially documented but peer-reviewed results remain limited.",
+      "source_ids": []
+    }
+  ],
+  "financial_interests": {
+    "capture_level": "none",
+    "details": [
+      { "type": "book", "description": "Approximately 25 books (fiction and nonfiction) across 60 years. Revenue is modest relative to his VC wealth." },
+      { "type": "other", "description": "Independently wealthy from venture capital career. No structural incentive to sensationalize." }
+    ]
+  },
+  "assessment": {
+    "summary": "The most intellectually serious researcher in UFO history. Six decades of rigorous work, independent of IC pipeline and commercial capture. His interdimensional hypothesis challenged both naive ET belief and reflexive debunking, opening a third analytical path.",
+    "reasoning": "Vallée's credentials are beyond reproach: PhD from Northwestern, ARPANET/NASA contributions, successful VC career. He is independently wealthy and has no financial need to promote UFO claims. His case database represents the largest structured collection of UFO data compiled by a single researcher. His 'Forbidden Science' journals are primary-source documentation of government interactions spanning decades. His independence from the IC disclosure pipeline (Puthoff, Elizondo, TTSA) is a feature, not a limitation — he's the only major figure who has maintained scientific rigor AND institutional independence for 60+ years. The interdimensional hypothesis, while unfalsifiable, represents genuinely original thinking that neither the threat frame nor the spiritual frame captures. Limitation: his 'Trinity' (2021) book on a 1945 New Mexico crash was criticized for relying heavily on elderly witness testimony without strong corroborating physical evidence.",
+    "last_updated": "2026-05-09"
+  },
+  "source_ids": ["vallee-passport-magonia", "vallee-dimensions", "vallee-forbidden-science"]
+}

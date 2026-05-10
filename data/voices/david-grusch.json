@@ -1,0 +1,60 @@
+{
+  "id": "david-grusch",
+  "name": "David Grusch",
+  "aliases": "David Charles Grusch",
+  "status": "active",
+  "bio": "Decorated U.S. Air Force combat veteran and former intelligence officer who became the most prominent UAP whistleblower in modern history. Filed a complaint with the Intelligence Community Inspector General in 2022 and testified under oath before Congress in July 2023. Departed federal service April 2023.",
+  "credentials": {
+    "academic": [],
+    "military": ["U.S. Air Force, Major, ~14 years service. Combat veteran (Afghanistan). Bronze Star, Combat Action Medal."],
+    "intelligence": ["National Geospatial-Intelligence Agency (NGA)", "National Reconnaissance Office (NRO)", "UAP Task Force representative (2019-2023), co-leading NGA's UAP analysis", "Top Secret/SCI clearance (publicly stated in testimony)"],
+    "private_sector": [],
+    "government": []
+  },
+  "ic_connection": {
+    "depth": "deep",
+    "evidence_basis": "NGA and NRO employment confirmed and not disputed by DoD. UAP Task Force role confirmed by multiple outlets. ICIG accepted and investigated his complaint, confirming he had standing as a credentialed insider. Specific program access claims provided in classified congressional briefings — details not public but the process is documented.",
+    "agencies": ["NGA", "NRO", "USAF", "UAP Task Force"]
+  },
+  "legitimacy_tier": "whistleblower",
+  "narrative_frames": ["whistleblower", "controlled_disclosure"],
+  "claims": [
+    {
+      "claim": "U.S. government possesses non-human craft and biologics",
+      "evidence_quality": "testimony_only",
+      "evidence_detail": "Sworn testimony before House Oversight Committee, July 2023. Based on briefings and documentation he reviewed in IC role. Provided classified specifics (locations, program names) in SCIF settings. No independently verified physical evidence made public.",
+      "source_ids": ["house-oversight-uap-2023", "debrief-grusch-2023"]
+    },
+    {
+      "claim": "Crash retrieval and reverse-engineering programs exist within the U.S. government",
+      "evidence_quality": "testimony_only",
+      "evidence_detail": "Sworn congressional testimony. Claims classified details provided to ICIG and congressional committees. Subsequent UAPDA legislation (Schumer-Rounds amendment) references 'non-human intelligence' and 'legacy programs,' suggesting congressional awareness of the claims.",
+      "source_ids": ["house-oversight-uap-2023", "uapda-schumer-2023"]
+    },
+    {
+      "claim": "ICIG found his complaint 'credible and urgent'",
+      "evidence_quality": "documented",
+      "evidence_detail": "ICIG Thomas Monheim determined the complaint met the 'credible and urgent' threshold, triggering congressional notification. Publicly confirmed. NOTE: This means the IG found sufficient basis to take the complaint seriously — it is not a determination that the underlying claims about craft/biologics are true.",
+      "source_ids": ["icig-determination-2022"]
+    },
+    {
+      "claim": "Suffered retaliation for whistleblowing",
+      "evidence_quality": "mixed",
+      "evidence_detail": "Filed formal retaliation complaint with DoD Inspector General. Some corroborating details reported (administrative actions, security clearance threats). Investigation status not fully public.",
+      "source_ids": ["debrief-grusch-2023"]
+    }
+  ],
+  "financial_interests": {
+    "capture_level": "low",
+    "details": [
+      { "type": "speaking", "description": "Paid media appearances, primarily through NewsNation. Podcast and conference appearances." },
+      { "type": "other", "description": "No confirmed book deal, consulting firm, or defense-contractor affiliation as of 2025." }
+    ]
+  },
+  "assessment": {
+    "summary": "The most credentialed recent UAP whistleblower. Deep IC background confirmed, ICIG finding documented. Core claims about non-human materials remain testimony-only — sworn under oath with legal consequences, but not independently verified with physical evidence.",
+    "reasoning": "Grusch occupies a unique position: his IC credentials are verifiable (NGA, NRO, UAP Task Force — none disputed by DoD), and the ICIG determination is the strongest documented procedural credential any UAP whistleblower has achieved. But the specific claims about craft and biologics remain in the testimony_only category. Congressional oath carries legal weight (perjury risk), which is meaningful but is not the same as physical evidence. His emergence was supported by allies within the IC and Congress who sought legislative remedies (the UAPDA), suggesting his disclosure was at least partially managed/coordinated through legal channels rather than a rogue act. Low financial capture — he hasn't built a commercial empire around his claims, which is notable compared to other figures in this space.",
+    "last_updated": "2026-05-09"
+  },
+  "source_ids": ["house-oversight-uap-2023", "debrief-grusch-2023", "icig-determination-2022", "uapda-schumer-2023"]
+}
